@@ -1,0 +1,511 @@
+{
+  "count": 126,
+  "passed": 126,
+  "failed": [],
+  "checks": [
+    {
+      "check": "320 question visible",
+      "passed": true
+    },
+    {
+      "check": "320 177 SVG world paths",
+      "passed": true
+    },
+    {
+      "check": "320 15 eligible polygons (one point fallback)",
+      "passed": true
+    },
+    {
+      "check": "320 Singapore fallback pin",
+      "passed": true
+    },
+    {
+      "check": "320 16 list candidates",
+      "passed": true
+    },
+    {
+      "check": "320 no horizontal scroll overflow",
+      "passed": true
+    },
+    {
+      "check": "320 zero JS errors: []",
+      "passed": true
+    },
+    {
+      "check": "320 roster selects US",
+      "passed": true
+    },
+    {
+      "check": "320 map selects CA",
+      "passed": true
+    },
+    {
+      "check": "320 undo last claim",
+      "passed": true
+    },
+    {
+      "check": "320 fallback roster selects SG",
+      "passed": true
+    },
+    {
+      "check": "320 move mode toggle",
+      "passed": true
+    },
+    {
+      "check": "320 move disables click-selection",
+      "passed": true
+    },
+    {
+      "check": "320 zoom in",
+      "passed": true
+    },
+    {
+      "check": "320 reset zoom",
+      "passed": true
+    },
+    {
+      "check": "320 round changes",
+      "passed": true
+    },
+    {
+      "check": "320 round clears selected places",
+      "passed": true
+    },
+    {
+      "check": "320 keyboard select roster",
+      "passed": true
+    },
+    {
+      "check": "360 question visible",
+      "passed": true
+    },
+    {
+      "check": "360 177 SVG world paths",
+      "passed": true
+    },
+    {
+      "check": "360 15 eligible polygons (one point fallback)",
+      "passed": true
+    },
+    {
+      "check": "360 Singapore fallback pin",
+      "passed": true
+    },
+    {
+      "check": "360 16 list candidates",
+      "passed": true
+    },
+    {
+      "check": "360 no horizontal scroll overflow",
+      "passed": true
+    },
+    {
+      "check": "360 zero JS errors: []",
+      "passed": true
+    },
+    {
+      "check": "360 roster selects US",
+      "passed": true
+    },
+    {
+      "check": "360 map selects CA",
+      "passed": true
+    },
+    {
+      "check": "360 undo last claim",
+      "passed": true
+    },
+    {
+      "check": "360 fallback roster selects SG",
+      "passed": true
+    },
+    {
+      "check": "360 move mode toggle",
+      "passed": true
+    },
+    {
+      "check": "360 move disables click-selection",
+      "passed": true
+    },
+    {
+      "check": "360 zoom in",
+      "passed": true
+    },
+    {
+      "check": "360 reset zoom",
+      "passed": true
+    },
+    {
+      "check": "360 round changes",
+      "passed": true
+    },
+    {
+      "check": "360 round clears selected places",
+      "passed": true
+    },
+    {
+      "check": "360 keyboard select roster",
+      "passed": true
+    },
+    {
+      "check": "390 question visible",
+      "passed": true
+    },
+    {
+      "check": "390 177 SVG world paths",
+      "passed": true
+    },
+    {
+      "check": "390 15 eligible polygons (one point fallback)",
+      "passed": true
+    },
+    {
+      "check": "390 Singapore fallback pin",
+      "passed": true
+    },
+    {
+      "check": "390 16 list candidates",
+      "passed": true
+    },
+    {
+      "check": "390 no horizontal scroll overflow",
+      "passed": true
+    },
+    {
+      "check": "390 zero JS errors: []",
+      "passed": true
+    },
+    {
+      "check": "390 roster selects US",
+      "passed": true
+    },
+    {
+      "check": "390 map selects CA",
+      "passed": true
+    },
+    {
+      "check": "390 undo last claim",
+      "passed": true
+    },
+    {
+      "check": "390 fallback roster selects SG",
+      "passed": true
+    },
+    {
+      "check": "390 move mode toggle",
+      "passed": true
+    },
+    {
+      "check": "390 move disables click-selection",
+      "passed": true
+    },
+    {
+      "check": "390 zoom in",
+      "passed": true
+    },
+    {
+      "check": "390 reset zoom",
+      "passed": true
+    },
+    {
+      "check": "390 round changes",
+      "passed": true
+    },
+    {
+      "check": "390 round clears selected places",
+      "passed": true
+    },
+    {
+      "check": "390 keyboard select roster",
+      "passed": true
+    },
+    {
+      "check": "430 question visible",
+      "passed": true
+    },
+    {
+      "check": "430 177 SVG world paths",
+      "passed": true
+    },
+    {
+      "check": "430 15 eligible polygons (one point fallback)",
+      "passed": true
+    },
+    {
+      "check": "430 Singapore fallback pin",
+      "passed": true
+    },
+    {
+      "check": "430 16 list candidates",
+      "passed": true
+    },
+    {
+      "check": "430 no horizontal scroll overflow",
+      "passed": true
+    },
+    {
+      "check": "430 zero JS errors: []",
+      "passed": true
+    },
+    {
+      "check": "430 roster selects US",
+      "passed": true
+    },
+    {
+      "check": "430 map selects CA",
+      "passed": true
+    },
+    {
+      "check": "430 undo last claim",
+      "passed": true
+    },
+    {
+      "check": "430 fallback roster selects SG",
+      "passed": true
+    },
+    {
+      "check": "430 move mode toggle",
+      "passed": true
+    },
+    {
+      "check": "430 move disables click-selection",
+      "passed": true
+    },
+    {
+      "check": "430 zoom in",
+      "passed": true
+    },
+    {
+      "check": "430 reset zoom",
+      "passed": true
+    },
+    {
+      "check": "430 round changes",
+      "passed": true
+    },
+    {
+      "check": "430 round clears selected places",
+      "passed": true
+    },
+    {
+      "check": "430 keyboard select roster",
+      "passed": true
+    },
+    {
+      "check": "768 question visible",
+      "passed": true
+    },
+    {
+      "check": "768 177 SVG world paths",
+      "passed": true
+    },
+    {
+      "check": "768 15 eligible polygons (one point fallback)",
+      "passed": true
+    },
+    {
+      "check": "768 Singapore fallback pin",
+      "passed": true
+    },
+    {
+      "check": "768 16 list candidates",
+      "passed": true
+    },
+    {
+      "check": "768 no horizontal scroll overflow",
+      "passed": true
+    },
+    {
+      "check": "768 zero JS errors: []",
+      "passed": true
+    },
+    {
+      "check": "768 roster selects US",
+      "passed": true
+    },
+    {
+      "check": "768 map selects CA",
+      "passed": true
+    },
+    {
+      "check": "768 undo last claim",
+      "passed": true
+    },
+    {
+      "check": "768 fallback roster selects SG",
+      "passed": true
+    },
+    {
+      "check": "768 move mode toggle",
+      "passed": true
+    },
+    {
+      "check": "768 move disables click-selection",
+      "passed": true
+    },
+    {
+      "check": "768 zoom in",
+      "passed": true
+    },
+    {
+      "check": "768 reset zoom",
+      "passed": true
+    },
+    {
+      "check": "768 round changes",
+      "passed": true
+    },
+    {
+      "check": "768 round clears selected places",
+      "passed": true
+    },
+    {
+      "check": "768 keyboard select roster",
+      "passed": true
+    },
+    {
+      "check": "1000 question visible",
+      "passed": true
+    },
+    {
+      "check": "1000 177 SVG world paths",
+      "passed": true
+    },
+    {
+      "check": "1000 15 eligible polygons (one point fallback)",
+      "passed": true
+    },
+    {
+      "check": "1000 Singapore fallback pin",
+      "passed": true
+    },
+    {
+      "check": "1000 16 list candidates",
+      "passed": true
+    },
+    {
+      "check": "1000 no horizontal scroll overflow",
+      "passed": true
+    },
+    {
+      "check": "1000 zero JS errors: []",
+      "passed": true
+    },
+    {
+      "check": "1000 roster selects US",
+      "passed": true
+    },
+    {
+      "check": "1000 map selects CA",
+      "passed": true
+    },
+    {
+      "check": "1000 undo last claim",
+      "passed": true
+    },
+    {
+      "check": "1000 fallback roster selects SG",
+      "passed": true
+    },
+    {
+      "check": "1000 move mode toggle",
+      "passed": true
+    },
+    {
+      "check": "1000 move disables click-selection",
+      "passed": true
+    },
+    {
+      "check": "1000 zoom in",
+      "passed": true
+    },
+    {
+      "check": "1000 reset zoom",
+      "passed": true
+    },
+    {
+      "check": "1000 round changes",
+      "passed": true
+    },
+    {
+      "check": "1000 round clears selected places",
+      "passed": true
+    },
+    {
+      "check": "1000 keyboard select roster",
+      "passed": true
+    },
+    {
+      "check": "1440 question visible",
+      "passed": true
+    },
+    {
+      "check": "1440 177 SVG world paths",
+      "passed": true
+    },
+    {
+      "check": "1440 15 eligible polygons (one point fallback)",
+      "passed": true
+    },
+    {
+      "check": "1440 Singapore fallback pin",
+      "passed": true
+    },
+    {
+      "check": "1440 16 list candidates",
+      "passed": true
+    },
+    {
+      "check": "1440 no horizontal scroll overflow",
+      "passed": true
+    },
+    {
+      "check": "1440 zero JS errors: []",
+      "passed": true
+    },
+    {
+      "check": "1440 roster selects US",
+      "passed": true
+    },
+    {
+      "check": "1440 map selects CA",
+      "passed": true
+    },
+    {
+      "check": "1440 undo last claim",
+      "passed": true
+    },
+    {
+      "check": "1440 fallback roster selects SG",
+      "passed": true
+    },
+    {
+      "check": "1440 move mode toggle",
+      "passed": true
+    },
+    {
+      "check": "1440 move disables click-selection",
+      "passed": true
+    },
+    {
+      "check": "1440 zoom in",
+      "passed": true
+    },
+    {
+      "check": "1440 reset zoom",
+      "passed": true
+    },
+    {
+      "check": "1440 round changes",
+      "passed": true
+    },
+    {
+      "check": "1440 round clears selected places",
+      "passed": true
+    },
+    {
+      "check": "1440 keyboard select roster",
+      "passed": true
+    }
+  ]
+}
