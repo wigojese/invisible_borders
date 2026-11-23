@@ -46,3 +46,34 @@ test('five skipped rounds produce a saved atlas; practice cannot overwrite it', 
   await expect(page.locator('.stage11-atlas-entry')).toHaveCount(1);
   await expect(page.locator('.stage11-atlas-entry .atlas-score')).toContainText('0');
 });
+
+test('Natural Earth polygons and small-country markers work in the compiled map', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/#/daily');
+  await expect(page.getByRole('note')).toContainText('Natural Earth 1:50m');
+  await expect(page.locator('path.geo-country')).toHaveCount(242);
+
+  const canada = page.locator('path.geo-country[data-code="CA"]');
+  const path = await canada.getAttribute('d');
+  expect(path?.match(/M/g)?.length).toBeGreaterThan(1);
+  await expect(canada).toHaveAttribute('fill-rule', 'evenodd');
+
+  const singapore = page.locator('path.geo-country[data-code="SG"]');
+  await expect(singapore).toHaveAttribute('d', /^M.*Z$/);
+  const marker = (code: string) => page.locator(`[data-marker-code="${code}"] circle`);
+  const roster = (code: string) => page.locator(`button.geo-roster-item[data-code="${code}"]`);
+  await marker('SG').click();
+  await expect(roster('SG')).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: 'MOVE', exact: true }).click();
+  await marker('SG').click();
+  await expect(roster('SG')).toHaveAttribute('aria-pressed', 'true');
+
+  await page.getByRole('button', { name: /lock the map/i }).click();
+  await expect(roster('SG')).toBeDisabled();
+  await page.getByRole('button', { name: /next round/i }).click();
+  await expect(page.getByText('ROUND 2 / 5')).toBeVisible();
+  await marker('BH').click();
+  await marker('QA').click();
+  await expect(roster('BH')).toHaveAttribute('aria-pressed', 'true');
+  await expect(roster('QA')).toHaveAttribute('aria-pressed', 'true');
+});
