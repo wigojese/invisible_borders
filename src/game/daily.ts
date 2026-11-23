@@ -18,7 +18,7 @@ function storage(): Storage | null {try {return typeof window==='undefined'?null
 export function checkpointFromRun(state: RunState, rounds: readonly PlayRound[], day: string): Checkpoint {
   return {
     edition: EDITION, day, active: state.active, phase:state.phase,
-    completed: state.results.map((r,i)=>r?{id:rounds[i].id,selected:[...r.selected],skipped:r.skipped}:null).filter((r):r is Commit => r!==null),
+    completed: state.results.map((r,i)=>r?{id:rounds[i].id,selected:[...r.selected],skipped:r.skipped}:null).filter(r => r !== null),
     claims: state.phase==='choosing'?[...state.claims]:[],
     done: state.phase==='complete'
   };
@@ -33,7 +33,7 @@ export function rehydrateCheckpoint(raw: unknown, rounds: readonly PlayRound[], 
     let state=initialRun(rounds);
     for(let i=0;i<c.completed.length;i++){
       const item=c.completed[i];
-      if(!item||item.id!==rounds[i].id||!Array.isArray(item.selected)||typeof item.skipped!=='boolean'||item.selected.some(code=>typeof code!=='string'))return null;
+      if(!item||item.id!==rounds[i].id||!Array.isArray(item.selected)||typeof item.skipped!=='boolean'||item.selected.some((code: unknown)=>typeof code!=='string'))return null;
       if(item.skipped){if(item.selected.length)return null;state=reduceRun(state,{type:'SKIP'},rounds)}
       else {if(!item.selected.length)return null;for(const code of item.selected)state=reduceRun(state,{type:'TOGGLE',code},rounds);state=reduceRun(state,{type:'LOCK'},rounds)}
       if(state.phase!=='revealed')return null;

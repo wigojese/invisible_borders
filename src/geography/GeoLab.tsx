@@ -36,12 +36,25 @@ export function GeoLab(){
     ]).then(([geo,copy])=>{
       geo.pilots.forEach(validateRound);
       if(geo.pilots.some(r=>!copy[r.id]))throw new Error('Missing verified editorial copy');
-      if(alive){setData(geo);setEditorials(copy);setRun(loadDaily(geo.pilots,day)??initialRun(geo.pilots));setError('');}
+      if(alive){
+        const today=localDay();
+        setDay(today);
+        setData(geo);
+        setEditorials(copy);
+        setRun(loadDaily(geo.pilots,today)??initialRun(geo.pilots));
+        setError('');
+      }
     }).catch(e=>{if(alive)setError(e instanceof Error?e.message:'Data load failed')});
     return ()=>{alive=false};
   },[]);
   const dispatch=(a:RunAction)=>{if(!data)return;setRun(s=>s?reduceRun(s,a,data.pilots):s)};
-  useEffect(()=>{if(data&&run&&!practice)setSaveNotice(saveDaily(run,data.pilots,day)?'Saved on this device':'Local saving is unavailable; progress may be lost');},[run,data,practice,day]);
+  useEffect(()=>{
+    if(!data||!run||practice)return;
+    const saved=saveDaily(run,data.pilots,day);
+    // The notice reflects the result of the localStorage write.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setSaveNotice(saved?'Saved on this device':'Local saving is unavailable; progress may be lost');
+  },[run,data,practice,day]);
   useEffect(()=>{const handle=()=>{const today=localDay();if(today!==day&&data){setDay(today);setRun(loadDaily(data.pilots,today)??initialRun(data.pilots));setPractice(false);}};document.addEventListener('visibilitychange',handle);return()=>document.removeEventListener('visibilitychange',handle)},[data,day]);
   if(error)return <div className="geo-error" role="alert"><h2>THE DATA IS MISSING</h2><p>{error}. We cannot safely score an unverified question.</p><button onClick={()=>window.location.reload()}>RETRY</button></div>;
   if(!data||!run||!editorials)return <div className="geo-loading" role="status">PREPARING THE MAP INSTRUMENT…</div>;
