@@ -1,0 +1,49 @@
+{
+  "name": "invisible-borders",
+  "private": true,
+  "version": "0.11.0-stage11",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc -b --pretty",
+    "lint": "eslint .",
+    "format": "prettier --write src tests *.json *.ts *.html",
+    "format:check": "prettier --check src tests *.json *.ts *.html",
+    "test": "vitest run",
+    "test:smoke": "playwright test",
+    "preview:offline": "python3 -m http.server 8808 --directory stage8_preview",
+    "geo:preview": "python3 scripts/prepare_stage9_geometry.py",
+    "geo:check": "python3 tools/validate_stage9_geography.py",
+    "test:stage10-engine": "node tools/stage10_engine_check.cjs",
+    "preview:stage10-build": "python3 tools/build_stage10_preview.py",
+    "test:stage10-browser": "python3 tools/stage10_browser_checks.py",
+    "preview:stage11-build": "python3 tools/build_stage11_preview.py",
+    "test:stage11-browser": "python3 tools/stage11_browser_checks.py",
+    "test:stage11-persistence": "node tools/stage11_persistence_check.cjs",
+    "release:inspect": "node tools/verify_release_build.mjs --inspect",
+    "release:verify-build": "node tools/verify_release_build.mjs --verify"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "globals": "^16.4.0",
+    "prettier": "^3.6.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.0",
+    "vite": "^8.0.0",
+    "vitest": "^4.0.0"
+  }
+}
