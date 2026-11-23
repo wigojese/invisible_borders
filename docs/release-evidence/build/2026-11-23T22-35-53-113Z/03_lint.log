@@ -1,0 +1,29 @@
+$ npm run lint
+
+> invisible-borders@0.11.0-stage11 lint
+> eslint .
+
+
+/workspace/work/invisible_borders/src/geography/GeoLab.tsx
+  42:5   warning  React Hook useEffect has a missing dependency: 'day'. Either include it or remove the dependency array. You can also replace multiple useState variables with useReducer if 'setRun' needs the current value of 'day'                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    react-hooks/exhaustive-deps
+  44:42  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/workspace/work/invisible_borders/src/geography/GeoLab.tsx:44:42
+  42 |   },[]);
+  43 |   const dispatch=(a:RunAction)=>{if(!data)return;setRun(s=>s?reduceRun(s,a,data.pilots):s)};
+> 44 |   useEffect(()=>{if(data&&run&&!practice)setSaveNotice(saveDaily(run,data.pilots,day)?'Saved on this device':'Local saving is unavailable; progress may be lost');},[run,data,practice,day]);
+     |                                          ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  45 |   useEffect(()=>{const handle=()=>{const today=localDay();if(today!==day&&data){setDay(today);setRun(loadDaily(data.pilots,today)??initialRun(data.pilots));setPractice(false);}};document.addEventListener('visibilitychange',handle);return()=>document.removeEventListener('visibilitychange',handle)},[data,day]);
+  46 |   if(error)return <div className="geo-error" role="alert"><h2>THE DATA IS MISSING</h2><p>{error}. We cannot safely score an unverified question.</p><button onClick={()=>window.location.reload()}>RETRY</button></div>;
+  47 |   if(!data||!run||!editorials)return <div className="geo-loading" role="status">PREPARING THE MAP INSTRUMENT…</div>;  react-hooks/set-state-in-effect
+
+✖ 2 problems (1 error, 1 warning)
+
+
+

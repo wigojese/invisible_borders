@@ -1,0 +1,46 @@
+{
+  "phase": "RELEASE_READINESS_STEP_1_BUILD",
+  "mode": "--verify",
+  "checkedAt": "2026-11-23T22:35:33.943Z",
+  "machine": {
+    "node": "v24.22.3",
+    "platform": "linux",
+    "arch": "x64",
+    "hostname": "b7b95754e85a"
+  },
+  "requiredNodeCompatible": true,
+  "files": {
+    "packageJson": true,
+    "packageLock": true,
+    "nodeModules": true,
+    "compiledDist": false,
+    "compiledSmokeSuite": true,
+    "playwrightConfig": true,
+    "unitTests": true
+  },
+  "steps": [
+    {
+      "label": "npm-clean-install",
+      "started": "2026-11-23T22:35:33.943Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "01_npm-clean-install.log",
+      "passed": true
+    },
+    {
+      "label": "typecheck",
+      "started": "2026-11-23T22:35:38.102Z",
+      "exitCode": 2,
+      "error": null,
+      "log": "02_typecheck.log",
+      "passed": false
+    },
+    {
+      "label": "pipeline",
+      "passed": false,
+      "note": "Stopped on first failure. Investigate the preceding log and rerun from clean install."
+    }
+  ],
+  "buildGate": "BLOCKED",
+  "deploymentAuthorized": false
+}

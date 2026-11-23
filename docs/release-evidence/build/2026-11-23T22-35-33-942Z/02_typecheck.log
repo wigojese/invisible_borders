@@ -1,0 +1,35 @@
+$ npm run typecheck
+
+> invisible-borders@0.11.0-stage11 typecheck
+> tsc -b --pretty
+
+[96msrc/game/daily.ts[0m:[93m21[0m:[93m5[0m - [91merror[0m[90m TS2322: [0mType '({ id: string; selected: string[]; skipped: boolean; } | null)[]' is not assignable to type 'readonly Readonly<{ id: string; selected: readonly string[]; skipped: boolean; }>[]'.
+  Type '{ id: string; selected: string[]; skipped: boolean; } | null' is not assignable to type 'Readonly<{ id: string; selected: readonly string[]; skipped: boolean; }>'.
+    Type 'null' is not assignable to type 'Readonly<{ id: string; selected: readonly string[]; skipped: boolean; }>'.
+
+[7m21[0m     completed: state.results.map((r,i)=>r?{id:rounds[i].id,selected:[...r.selected],skipped:r.skipped}:null).filter((r):r is Commit => r!==null),
+[7m  [0m [91m    ~~~~~~~~~[0m
+
+  [96msrc/game/daily.ts[0m:[93m8[0m:[93m67[0m
+    [7m8[0m export type Checkpoint = Readonly<{ edition: string; day: string; completed: readonly Commit[]; claims: readonly string[]; active: number; phase: RunState['phase']; done: boolean }>;
+    [7m [0m [96m                                                                  ~~~~~~~~~[0m
+    The expected type comes from property 'completed' which is declared here on type 'Readonly<{ edition: string; day: string; completed: readonly Readonly<{ id: string; selected: readonly string[]; skipped: boolean; }>[]; claims: readonly string[]; active: number; phase: "choosing" | "revealed" | "complete"; done: boolean; }>'
+
+[96msrc/game/daily.ts[0m:[93m21[0m:[93m126[0m - [91merror[0m[90m TS2677: [0mA type predicate's type must be assignable to its parameter's type.
+  Type 'Readonly<{ id: string; selected: readonly string[]; skipped: boolean; }>' is not assignable to type '{ id: string; selected: string[]; skipped: boolean; }'.
+    Types of property 'selected' are incompatible.
+      The type 'readonly string[]' is 'readonly' and cannot be assigned to the mutable type 'string[]'.
+
+[7m21[0m     completed: state.results.map((r,i)=>r?{id:rounds[i].id,selected:[...r.selected],skipped:r.skipped}:null).filter((r):r is Commit => r!==null),
+[7m  [0m [91m                                                                                                                             ~~~~~~[0m
+
+[96msrc/game/daily.ts[0m:[93m36[0m:[93m124[0m - [91merror[0m[90m TS7006: [0mParameter 'code' implicitly has an 'any' type.
+
+[7m36[0m       if(!item||item.id!==rounds[i].id||!Array.isArray(item.selected)||typeof item.skipped!=='boolean'||item.selected.some(code=>typeof code!=='string'))return null;
+[7m  [0m [91m                                                                                                                           ~~~~[0m
+
+
+Found 3 errors.
+
+
+
