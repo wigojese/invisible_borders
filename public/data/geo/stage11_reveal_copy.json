@@ -1,0 +1,95 @@
+{
+  "ib-cldr49-001": {
+    "revealHeadline": "The calendar does not start on the same day everywhere.",
+    "explanation": "Unicode CLDR 49 records Sunday as the default first calendar-display day for some places, and Monday for others. This does not define legal working weeks or individual preferences.",
+    "scopeNotice": "Only the marked 16 places are scored; outside areas are not classified in this round.",
+    "uncertaintyLabel": "Normative/locale data convention, not population-survey measurement",
+    "provenance": {
+      "title": "Unicode CLDR 49 — supplemental weekData.json",
+      "publisher": "Unicode, Inc.",
+      "version": "49.0.0 / CLDR 49",
+      "releaseDate": "2026-10-22",
+      "accessedDate": "2026-11-23",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
+      "license": "Unicode-3.0",
+      "sourceRange": "firstDay lines 58–209; weekendStart lines 211–230 in pinned raw file",
+      "method": "Explicit version-pinned CLDR region value match; weekendStart fallback to 001=sat",
+      "verification": "Manual line-by-line source check for all named values and fallback; NOT automated source fetch or shapefile QA"
+    }
+  },
+  "ib-cldr49-002": {
+    "revealHeadline": "Not every calendar begins on Monday or Sunday.",
+    "explanation": "CLDR 49 records a Saturday-first calendar display in some regions. A calendar setting is not necessarily a workplace schedule or a legal requirement.",
+    "scopeNotice": "Only the marked 16 places are scored; outside areas are not classified in this round.",
+    "uncertaintyLabel": "Normative/locale data convention, not population-survey measurement",
+    "provenance": {
+      "title": "Unicode CLDR 49 — supplemental weekData.json",
+      "publisher": "Unicode, Inc.",
+      "version": "49.0.0 / CLDR 49",
+      "releaseDate": "2026-10-22",
+      "accessedDate": "2026-11-23",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
+      "license": "Unicode-3.0",
+      "sourceRange": "firstDay lines 58–209; weekendStart lines 211–230 in pinned raw file",
+      "method": "Explicit version-pinned CLDR region value match; weekendStart fallback to 001=sat",
+      "verification": "Manual line-by-line source check for all named values and fallback; NOT automated source fetch or shapefile QA"
+    }
+  },
+  "ib-cldr49-003": {
+    "revealHeadline": "The weekend does not always start on Saturday.",
+    "explanation": "CLDR 49 models Friday as the default weekend start in some regions. These are software locale defaults, not a guarantee that everyone has Friday off. The source explicitly has India starting Sunday and a Saturday fallback for unspecified regions.",
+    "scopeNotice": "Only the marked 16 places are scored; outside areas are not classified in this round.",
+    "uncertaintyLabel": "Normative/locale data convention, not population-survey measurement",
+    "provenance": {
+      "title": "Unicode CLDR 49 — supplemental weekData.json",
+      "publisher": "Unicode, Inc.",
+      "version": "49.0.0 / CLDR 49",
+      "releaseDate": "2026-10-22",
+      "accessedDate": "2026-11-23",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
+      "license": "Unicode-3.0",
+      "sourceRange": "firstDay lines 58–209; weekendStart lines 211–230 in pinned raw file",
+      "method": "Explicit version-pinned CLDR region value match; weekendStart fallback to 001=sat",
+      "verification": "Manual line-by-line source check for all named values and fallback; NOT automated source fetch or shapefile QA"
+    }
+  },
+  "ib-cldr49-004": {
+    "revealHeadline": "A new year does not always start with Week 1.",
+    "explanation": "CLDR 49 uses a minimum-days rule for the first calendar week. The eight highlighted European regions use four days; the other eight use the world default of one day, except the US which also explicitly specifies one. This is a software week-numbering convention, not a universal celebration or legal requirement.",
+    "scopeNotice": "Only the 16 marked places are eligible. This measures a locale week-numbering parameter, not people’s individual calendar settings.",
+    "uncertaintyLabel": "Normative CLDR weekData.minDays values; world-default 001=1 applied where no region override exists.",
+    "provenance": {
+      "title": "Unicode CLDR 49 — supplemental weekData.minDays",
+      "publisher": "Unicode, Inc.",
+      "version": "CLDR 49 / 49.0.0",
+      "releaseDate": "2026-10-22",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
+      "verification": "Stage 13 manual cross-check against Unicode release-49 source XML; upstream file checksum and second-editor review remain outstanding.",
+      "license": "Unicode-3.0",
+      "accessedDate": "2026-11-23",
+      "method": "Explicit CLDR regional values with 001 fallback where not overridden."
+    }
+  },
+  "ib-cldr49-005": {
+    "revealHeadline": "Even the start of a weekend is a map of conventions.",
+    "explanation": "CLDR 49 defines Saturday as the default weekend start (001=sat), with regional exceptions. The eight scored Saturday places inherit that setting; the others have explicit Friday, Sunday or Thursday starts. This does not establish when all people actually stop working.",
+    "scopeNotice": "Only the 16 marked places are eligible. Saturday is the CLDR default weekend-start day for these places. This is not a statement about the first calendar day, a legal requirement, or everyone’s work schedule.",
+    "uncertaintyLabel": "Normative CLDR weekendStart convention; explicit overrides and 001=sat inheritance verified in the published tagged source.",
+    "provenance": {
+      "title": "Unicode CLDR 49 — supplemental weekData.weekendStart",
+      "publisher": "Unicode, Inc.",
+      "version": "CLDR 49 / 49.0.0",
+      "releaseDate": "2026-10-22",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
+      "verification": "Stage 13 manual cross-check against Unicode release-49 source XML; upstream file checksum and second-editor review remain outstanding.",
+      "license": "Unicode-3.0",
+      "accessedDate": "2026-11-23",
+      "method": "Explicit CLDR regional values with 001 fallback where not overridden."
+    }
+  }
+}

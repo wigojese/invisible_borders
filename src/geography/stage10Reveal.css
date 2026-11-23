@@ -1,0 +1,24 @@
+/* The evidence is geometrically exact; decorative print layers do not intercept input. */
+.stage10 .geo-country--hit{fill:#53B78A;stroke:#102521;stroke-width:1.9}
+.stage10 .geo-country--extra{fill:url(#ib-extra);stroke:#161927;stroke-width:2}
+.stage10 .geo-country--missed{fill:url(#ib-missed);stroke:#20252D;stroke-width:1.9}
+.stage10 .geo-country--ignored{fill:#D0C6AE;stroke:#252A33;stroke-width:.8}
+.stage10 .geo-canvas--revealed .geo-country{cursor:default}
+.stage10 .geo-pin--hit circle{fill:#53B78A}.stage10 .geo-pin--extra circle{fill:#EA6249}.stage10 .geo-pin--missed circle{fill:#F4C64D;stroke-dasharray:2 2}.stage10 .geo-pin--ignored circle{fill:#D0C6AE}
+.stage10 .key-hit{background:#53B78A}.stage10 .key-extra{background:repeating-linear-gradient(130deg,#EA6249 0 3px,#19252E 3px 5px)}.stage10 .key-missed{background:#F4C64D;background-image:radial-gradient(#20252D 22%,transparent 26%);background-size:5px 5px}
+.stage10 .geo-roster-item.result-hit{background:#A9DFBE}.stage10 .geo-roster-item.result-extra{background:#F6B6A8}.stage10 .geo-roster-item.result-missed{background:#FFE38A}.stage10 .geo-roster-item.result-ignored{background:#EBE6D5}
+.stage10 .geo-roster-item:disabled{color:#19232A;opacity:1;cursor:default}
+.stage10 .commit-zone{margin-top:12px;display:grid;gap:9px;border-top:3px solid var(--ink);padding-top:14px}
+.stage10 .commit-zone p{font-size:10px;font-weight:800}.stage10 .commit-button{background:#171E2A;color:#FAEED4;border:3px solid #171E2A;min-height:58px;padding:14px 12px;box-shadow:4px 4px 0 #E65B43;font-size:clamp(16px,2.1vw,21px);font-weight:1000;letter-spacing:-.02em;cursor:pointer}
+.stage10 .commit-button:hover{background:#2D3550}.stage10 .commit-button:disabled{cursor:not-allowed;opacity:.55;box-shadow:none}
+.stage10 .skip-button{border:2px solid var(--ink);background:transparent;padding:9px;min-height:46px;font-weight:800;font-size:11px;cursor:pointer}
+.stage10 .reveal-zone{display:grid;gap:10px;border-top:4px solid #151D28;padding-top:15px;margin-top:16px}
+.stage10 .reveal-zone>.mono{font-size:11px;font-weight:900}.stage10 .reveal-score{font-family:Impact,'Arial Narrow',sans-serif;font-stretch:condensed;font-size:clamp(62px,8vw,100px);font-weight:900;line-height:.95;border-bottom:3px solid #151D28}
+.stage10 .reveal-score small,.stage10 .pilot-total small{font-family:monospace;font-size:16px}
+.stage10 .reveal-counts{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.stage10 .reveal-counts span{background:#FAEED4;border:2px solid #161927;padding:8px 4px;font-family:monospace;font-size:9px;display:grid;text-align:center;gap:5px}.stage10 .reveal-counts b{font-size:28px;font-family:Impact,sans-serif}
+.stage10 .reveal-zone h3{font-size:clamp(20px,2vw,29px);font-weight:950;line-height:1.05;margin-top:7px}.stage10 .reveal-zone p{font-size:13px;line-height:1.5}.stage10 .reveal-plain{font-weight:850}.stage10 .geo-source-note{border-left:4px solid #E65B43;padding-left:9px}
+.stage10 .reveal-zone details{padding:9px;background:#FAEED4;border:2px solid #161927}.stage10 .reveal-zone details summary{cursor:pointer;font-size:12px;font-weight:900}.stage10 .reveal-zone details p{margin-top:9px}.stage10 .reveal-zone a{color:#133A89;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.stage10 .next-button{margin-top:8px;background:#E65B43;color:#151D28;box-shadow:4px 4px 0 #151D28}
+.stage10 .pilot-complete{max-width:900px;border:5px solid #151D28;box-shadow:9px 9px #E65B43;padding:clamp(15px,5vw,40px);background:#F1C744;display:grid;gap:20px}.stage10 .pilot-complete h2{font-size:clamp(40px,9vw,90px);line-height:.9}.stage10 .pilot-complete em{color:#DB4A36}.stage10 .pilot-total{font-family:Impact,sans-serif;font-size:clamp(60px,12vw,130px);line-height:1}.stage10 .pilot-complete p{max-width:600px}.stage10 .pilot-complete ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}.stage10 .pilot-complete li{background:#F9EDD5;border:2px solid #161927;padding:14px;display:flex;justify-content:space-between;gap:10px;font-weight:800}.stage10 .pilot-complete button{background:#171E2A;color:#F9EDD5;border:0;padding:14px;min-height:52px;font-weight:900;cursor:pointer}
+@media(max-width:480px){.stage10 .geo-roster-item small{font-size:9px}.stage10 .reveal-zone p{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.stage10 .geo-country{transition:none}}

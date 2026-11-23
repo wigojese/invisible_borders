@@ -1,0 +1,87 @@
+{
+  "edition": "ib-stage11-cldr49-pilot-001",
+  "verification": "Manual verification of pinned public CLDR 49 values. Original source not ingested in workspace; second editor not signed off. NOT PUBLISHABLE.",
+  "sourceUrl": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+  "positiveAnswerCounts": {
+    "ib-cldr49-001": 8,
+    "ib-cldr49-002": 8,
+    "ib-cldr49-003": 8,
+    "ib-cldr49-004": 8,
+    "ib-cldr49-005": 8
+  },
+  "newClassifications": {
+    "ib-cldr49-004": {
+      "DE": "4",
+      "FR": "4",
+      "GB": "4",
+      "IT": "4",
+      "ES": "4",
+      "SE": "4",
+      "CH": "4",
+      "PL": "4",
+      "US": "1",
+      "CA": "1",
+      "AU": "1",
+      "NZ": "1",
+      "BR": "1",
+      "IN": "1",
+      "JP": "1",
+      "GE": "1"
+    },
+    "ib-cldr49-005": {
+      "US": "sat",
+      "CA": "sat",
+      "FR": "sat",
+      "DE": "sat",
+      "JP": "sat",
+      "GE": "sat",
+      "AE": "sat",
+      "AU": "sat",
+      "BH": "fri",
+      "EG": "fri",
+      "IL": "fri",
+      "IQ": "fri",
+      "IR": "fri",
+      "JO": "fri",
+      "IN": "sun",
+      "AF": "thu"
+    }
+  },
+  "sourceChecks": {
+    "weekData.minDays": {
+      "001": "1",
+      "US": "1",
+      "explicitFour": [
+        "DE",
+        "FR",
+        "GB",
+        "IT",
+        "ES",
+        "SE",
+        "CH",
+        "PL"
+      ]
+    },
+    "weekData.weekendStart": {
+      "001": "sat",
+      "explicitExceptions": {
+        "BH": "fri",
+        "EG": "fri",
+        "IL": "fri",
+        "IQ": "fri",
+        "IR": "fri",
+        "JO": "fri",
+        "IN": "sun",
+        "AF": "thu"
+      }
+    }
+  },
+  "mandatoryBlockers": [
+    "Natural Earth official 1:50m v5.1.1 source with verified checksum",
+    "CLDR-to-Natural Earth crosswalk including disputed regions and small islands",
+    "npm production build and compiled React E2E",
+    "independent pinned Unicode source ingestion SHA256 and editorial second review",
+    "physical device and screen reader QA",
+    "new diverse verified question editions before public daily rotation"
+  ]
+}

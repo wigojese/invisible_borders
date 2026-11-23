@@ -1,0 +1,11 @@
+.stage11-save-note{display:inline-block;padding:8px 13px;background:#151d2e;color:#f5ead0;letter-spacing:.07em;font-size:11px;margin-bottom:13px;max-width:100%}
+.stage11-atlas-link{display:inline-flex;align-items:center;justify-content:center;padding:14px;background:#e65b43;border:2px solid #161927;color:#161927;text-decoration:none;min-height:52px;font-weight:950;text-align:center}
+.stage11-atlas-link:focus-visible{outline:3px solid #315bcb;outline-offset:3px}
+.stage11-atlas-entry{background:#f5e8cd;border:3px solid #161927;box-shadow:5px 5px #df5945;padding:clamp(15px,3vw,30px);display:grid;gap:14px}
+.stage11-atlas-entry h2{font-family:Impact,'Arial Narrow',sans-serif;font-size:clamp(30px,5vw,55px);line-height:1.05}
+.stage11-atlas-entry .atlas-score{font-family:Impact,'Arial Narrow',sans-serif;font-size:clamp(44px,6vw,75px);line-height:1}
+.stage11-atlas-entry ol{list-style:none;padding:0;display:grid;gap:7px}
+.stage11-atlas-entry li{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #161927;padding-top:9px;font-size:13px}
+.stage11-atlas-entry li strong{white-space:nowrap}
+.stage11-atlas-intro{font-size:15px;max-width:750px;margin-bottom:22px}
+@media(max-width:410px){.stage11-save-note{font-size:9px}.stage11-atlas-entry li{font-size:11px}}

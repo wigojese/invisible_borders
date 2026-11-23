@@ -1,0 +1,341 @@
+{
+  "format": "invisible-borders/stage3-content-fixture/v1",
+  "generatedFor": "Stage 3 editorial review, not a production deploy",
+  "sourceLibrary": {
+    "cldr-weekdata-49": {
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "version": "49.0.0",
+      "accessed": "2026-11-23",
+      "license": "Unicode-3.0"
+    }
+  },
+  "pilotQuestions": [
+    {
+      "id": "ib-cldr49-001",
+      "status": "A-content-verified / map-join-pending",
+      "language": "en",
+      "category": "Everyday Conventions",
+      "prompt": "According to Unicode CLDR 49, which of these places have SUNDAY as the default first day shown on a calendar?",
+      "instruction": "Claim the places that fit.",
+      "eligibleTerritoryCodes": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "JP",
+        "KR",
+        "IN",
+        "SG",
+        "GB",
+        "FR",
+        "DE",
+        "GE",
+        "CN",
+        "AU",
+        "NZ",
+        "AE"
+      ],
+      "answerTerritoryCodes": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "JP",
+        "KR",
+        "IN",
+        "SG"
+      ],
+      "classificationByCode": {
+        "US": "sun",
+        "CA": "sun",
+        "MX": "sun",
+        "BR": "sun",
+        "JP": "sun",
+        "KR": "sun",
+        "IN": "sun",
+        "SG": "sun",
+        "GB": "mon",
+        "FR": "mon",
+        "DE": "mon",
+        "GE": "mon",
+        "CN": "mon",
+        "AU": "mon",
+        "NZ": "mon",
+        "AE": "mon"
+      },
+      "criterion": {
+        "sourceKey": "weekData.firstDay",
+        "equals": "sun",
+        "inheritance": "For weekendStart, missing territory keys use explicit world default 001=sat; firstDay chosen entries have explicit values."
+      },
+      "unit": {
+        "type": "cldr-territory",
+        "codeSystem": "CLDR region code; first-pass ISO 3166-1 alpha-2 labels",
+        "mapGeometryJoinStatus": "PENDING: no verified Natural Earth polygon crosswalk"
+      },
+      "nEligible": 16,
+      "nPositive": 8,
+      "nNegative": 8,
+      "territoryLabels": {
+        "US": "United States",
+        "CA": "Canada",
+        "MX": "Mexico",
+        "BR": "Brazil",
+        "JP": "Japan",
+        "KR": "South Korea",
+        "IN": "India",
+        "SG": "Singapore",
+        "GB": "United Kingdom",
+        "FR": "France",
+        "DE": "Germany",
+        "GE": "Georgia",
+        "CN": "China",
+        "AU": "Australia",
+        "NZ": "New Zealand",
+        "AE": "United Arab Emirates"
+      },
+      "editorial": {
+        "revealHeadline": "The calendar does not start on the same day everywhere.",
+        "explanation": "Unicode CLDR 49 records Sunday as the default first calendar-display day for some places, and Monday for others. This does not define legal working weeks or individual preferences.",
+        "uncertaintyLabel": "Normative/locale data convention, not population-survey measurement",
+        "scopeNotice": "Only the marked 16 places are scored; outside areas are not classified in this round."
+      },
+      "provenance": {
+        "title": "Unicode CLDR 49 — supplemental weekData.json",
+        "publisher": "Unicode, Inc.",
+        "version": "49.0.0 / CLDR 49",
+        "releaseDate": "2026-10-22",
+        "accessedDate": "2026-11-23",
+        "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+        "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
+        "license": "Unicode-3.0",
+        "sourceRange": "firstDay lines 58–209; weekendStart lines 211–230 in pinned raw file",
+        "method": "Explicit version-pinned CLDR region value match; weekendStart fallback to 001=sat",
+        "verification": "Manual line-by-line source check for all named values and fallback; NOT automated source fetch or shapefile QA"
+      },
+      "publishBlockers": [
+        "Verify CLDR region-to-map geometry crosswalk and disputed/overseas representation",
+        "Independently ingest pinned source and record SHA256",
+        "Second-editor review of prompt, source semantics and answer map"
+      ]
+    },
+    {
+      "id": "ib-cldr49-002",
+      "status": "A-content-verified / map-join-pending",
+      "language": "en",
+      "category": "Everyday Conventions",
+      "prompt": "According to Unicode CLDR 49, which of these places have SATURDAY as the default first day shown on a calendar?",
+      "instruction": "Claim the places that fit.",
+      "eligibleTerritoryCodes": [
+        "AF",
+        "BH",
+        "EG",
+        "DZ",
+        "IR",
+        "JO",
+        "KW",
+        "QA",
+        "AE",
+        "SA",
+        "US",
+        "GB",
+        "FR",
+        "IN",
+        "JP",
+        "GE"
+      ],
+      "answerTerritoryCodes": [
+        "AF",
+        "BH",
+        "EG",
+        "DZ",
+        "IR",
+        "JO",
+        "KW",
+        "QA"
+      ],
+      "classificationByCode": {
+        "AF": "sat",
+        "BH": "sat",
+        "EG": "sat",
+        "DZ": "sat",
+        "IR": "sat",
+        "JO": "sat",
+        "KW": "sat",
+        "QA": "sat",
+        "AE": "mon",
+        "SA": "sun",
+        "US": "sun",
+        "GB": "mon",
+        "FR": "mon",
+        "IN": "sun",
+        "JP": "sun",
+        "GE": "mon"
+      },
+      "criterion": {
+        "sourceKey": "weekData.firstDay",
+        "equals": "sat",
+        "inheritance": "For weekendStart, missing territory keys use explicit world default 001=sat; firstDay chosen entries have explicit values."
+      },
+      "unit": {
+        "type": "cldr-territory",
+        "codeSystem": "CLDR region code; first-pass ISO 3166-1 alpha-2 labels",
+        "mapGeometryJoinStatus": "PENDING: no verified Natural Earth polygon crosswalk"
+      },
+      "nEligible": 16,
+      "nPositive": 8,
+      "nNegative": 8,
+      "territoryLabels": {
+        "AF": "Afghanistan",
+        "BH": "Bahrain",
+        "EG": "Egypt",
+        "DZ": "Algeria",
+        "IR": "Iran",
+        "JO": "Jordan",
+        "KW": "Kuwait",
+        "QA": "Qatar",
+        "AE": "United Arab Emirates",
+        "SA": "Saudi Arabia",
+        "US": "United States",
+        "GB": "United Kingdom",
+        "FR": "France",
+        "IN": "India",
+        "JP": "Japan",
+        "GE": "Georgia"
+      },
+      "editorial": {
+        "revealHeadline": "Not every calendar begins on Monday or Sunday.",
+        "explanation": "CLDR 49 records a Saturday-first calendar display in some regions. A calendar setting is not necessarily a workplace schedule or a legal requirement.",
+        "uncertaintyLabel": "Normative/locale data convention, not population-survey measurement",
+        "scopeNotice": "Only the marked 16 places are scored; outside areas are not classified in this round."
+      },
+      "provenance": {
+        "title": "Unicode CLDR 49 — supplemental weekData.json",
+        "publisher": "Unicode, Inc.",
+        "version": "49.0.0 / CLDR 49",
+        "releaseDate": "2026-10-22",
+        "accessedDate": "2026-11-23",
+        "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+        "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
+        "license": "Unicode-3.0",
+        "sourceRange": "firstDay lines 58–209; weekendStart lines 211–230 in pinned raw file",
+        "method": "Explicit version-pinned CLDR region value match; weekendStart fallback to 001=sat",
+        "verification": "Manual line-by-line source check for all named values and fallback; NOT automated source fetch or shapefile QA"
+      },
+      "publishBlockers": [
+        "Verify CLDR region-to-map geometry crosswalk and disputed/overseas representation",
+        "Independently ingest pinned source and record SHA256",
+        "Second-editor review of prompt, source semantics and answer map"
+      ]
+    },
+    {
+      "id": "ib-cldr49-003",
+      "status": "A-content-verified / map-join-pending",
+      "language": "en",
+      "category": "Everyday Conventions",
+      "prompt": "According to Unicode CLDR 49, which of these places have FRIDAY as their recorded default weekend start?",
+      "instruction": "Claim the places that fit.",
+      "eligibleTerritoryCodes": [
+        "BH",
+        "EG",
+        "IL",
+        "IQ",
+        "IR",
+        "JO",
+        "KW",
+        "QA",
+        "US",
+        "IN",
+        "DE",
+        "FR",
+        "GB",
+        "JP",
+        "AE",
+        "GE"
+      ],
+      "answerTerritoryCodes": [
+        "BH",
+        "EG",
+        "IL",
+        "IQ",
+        "IR",
+        "JO",
+        "KW",
+        "QA"
+      ],
+      "classificationByCode": {
+        "BH": "fri",
+        "EG": "fri",
+        "IL": "fri",
+        "IQ": "fri",
+        "IR": "fri",
+        "JO": "fri",
+        "KW": "fri",
+        "QA": "fri",
+        "US": "sat",
+        "IN": "sun",
+        "DE": "sat",
+        "FR": "sat",
+        "GB": "sat",
+        "JP": "sat",
+        "AE": "sat",
+        "GE": "sat"
+      },
+      "criterion": {
+        "sourceKey": "weekData.weekendStart",
+        "equals": "fri",
+        "inheritance": "For weekendStart, missing territory keys use explicit world default 001=sat; firstDay chosen entries have explicit values."
+      },
+      "unit": {
+        "type": "cldr-territory",
+        "codeSystem": "CLDR region code; first-pass ISO 3166-1 alpha-2 labels",
+        "mapGeometryJoinStatus": "PENDING: no verified Natural Earth polygon crosswalk"
+      },
+      "nEligible": 16,
+      "nPositive": 8,
+      "nNegative": 8,
+      "territoryLabels": {
+        "BH": "Bahrain",
+        "EG": "Egypt",
+        "IL": "Israel",
+        "IQ": "Iraq",
+        "IR": "Iran",
+        "JO": "Jordan",
+        "KW": "Kuwait",
+        "QA": "Qatar",
+        "US": "United States",
+        "IN": "India",
+        "DE": "Germany",
+        "FR": "France",
+        "GB": "United Kingdom",
+        "JP": "Japan",
+        "AE": "United Arab Emirates",
+        "GE": "Georgia"
+      },
+      "editorial": {
+        "revealHeadline": "The weekend does not always start on Saturday.",
+        "explanation": "CLDR 49 models Friday as the default weekend start in some regions. These are software locale defaults, not a guarantee that everyone has Friday off. The source explicitly has India starting Sunday and a Saturday fallback for unspecified regions.",
+        "uncertaintyLabel": "Normative/locale data convention, not population-survey measurement",
+        "scopeNotice": "Only the marked 16 places are scored; outside areas are not classified in this round."
+      },
+      "provenance": {
+        "title": "Unicode CLDR 49 — supplemental weekData.json",
+        "publisher": "Unicode, Inc.",
+        "version": "49.0.0 / CLDR 49",
+        "releaseDate": "2026-10-22",
+        "accessedDate": "2026-11-23",
+        "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+        "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
+        "license": "Unicode-3.0",
+        "sourceRange": "firstDay lines 58–209; weekendStart lines 211–230 in pinned raw file",
+        "method": "Explicit version-pinned CLDR region value match; weekendStart fallback to 001=sat",
+        "verification": "Manual line-by-line source check for all named values and fallback; NOT automated source fetch or shapefile QA"
+      },
+      "publishBlockers": [
+        "Verify CLDR region-to-map geometry crosswalk and disputed/overseas representation",
+        "Independently ingest pinned source and record SHA256",
+        "Second-editor review of prompt, source semantics and answer map"
+      ]
+    }
+  ]
+}

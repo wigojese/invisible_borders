@@ -1,0 +1,87 @@
+"""E2E checks for standalone Stage 10 parity preview (not React/Vite compiled app)."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json
+ROOT=Path(__file__).resolve().parents[1]
+HTML=(ROOT/'INVISIBLE_BORDERS_STAGE_10_OFFLINE_PLAYABLE.html').read_text()
+OUTPUT=ROOT/'design/stage10/previews';OUTPUT.mkdir(parents=True,exist_ok=True)
+results=[]
+def check(actual,expected,msg):
+    ok=actual==expected
+    results.append({'pass':ok,'name':msg,'expected':expected,'actual':actual})
+    if not ok: print('FAIL',msg,'expected',expected,'actual',actual)
+with sync_playwright() as playwright:
+ browser=playwright.chromium.launch(headless=True,executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+ for width in (320,360,390,430,768,1000,1440):
+    page=browser.new_page(viewport={'width':width,'height':844},device_scale_factor=1)
+    errors=[];page.on('pageerror',lambda err:errors.append(str(err)))
+    page.set_content(HTML,wait_until='load');page.evaluate("location.hash='#/daily'");page.wait_for_timeout(150)
+    check(page.locator('#question').is_visible(),True,f'{width}: question visible')
+    check(page.locator('#world-paths path').count(),177,f'{width}: genuine outline paths')
+    check(page.locator('.geo-roster-item').count(),16,f'{width}: 16 source-backed candidates')
+    check(page.locator('#lock-map').is_disabled(),True,f'{width}: empty lock disabled')
+    check(page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),True,f'{width}: no horizontal overflow')
+    check(page.locator('#reveal-zone').is_hidden(),True,f'{width}: answer initially hidden')
+    if width==390:
+      page.screenshot(path=str(OUTPUT/'stage10_selection_390.png'),full_page=True)
+    if width==390:
+      page.locator('.geo-roster-item[data-code="US"]').click()
+      page.locator('.geo-roster-item[data-code="GB"]').click()
+      check(page.locator('#lock-map').is_enabled(),True,f'{width}: lock available after selection')
+      if width==390:page.screenshot(path=str(OUTPUT/'stage10_claimed_390.png'),full_page=True)
+      page.locator('#undo').click()
+      check(page.evaluate('window.__stage10.getState().claims'),['US'],f'{width}: undo')
+      page.locator('.geo-roster-item[data-code="GB"]').focus();page.keyboard.press('Enter')
+      check(page.evaluate('window.__stage10.getState().claims'),['US','GB'],f'{width}: keyboard toggle')
+      page.locator('#move-mode').click()
+      page.locator('.geo-country--eligible[data-code="CA"]').click(force=True)
+      check(page.evaluate('window.__stage10.getState().claims'),['US','GB'],f'{width}: MOVE cannot claim')
+      page.locator('#zoom-in').click()
+      check(page.evaluate('window.__stage10.getState().windowBox.width')<900,True,f'{width}: zoom still works')
+      page.locator('#select-mode').click()
+      page.locator('#lock-map').click()
+      state=page.evaluate('window.__stage10.getState()')
+      check(state['phase'],'revealed',f'{width}: locked phase')
+      check(state['result']['tp'],1,f'{width}: one hit')
+      check(state['result']['fp'],1,f'{width}: one extra')
+      check(state['result']['fn'],7,f'{width}: seven missed')
+      check(state['result']['score'],0,f'{width}: low confidence score normalized to zero')
+      check(page.locator('.geo-country--hit').count()>0,True,f'{width}: hit map status')
+      check(page.locator('.geo-country--extra').count()>0,True,f'{width}: extra map status')
+      check(page.locator('.geo-country--missed').count()>0,True,f'{width}: missed map status')
+      check(page.locator('#reveal-zone').is_visible(),True,f'{width}: reveal visible')
+      check(page.locator('#result-source a').get_attribute('href').startswith('https://'),True,f'{width}: sourced reveal link')
+      check(page.locator('.geo-roster-item[data-code="CA"]').is_disabled(),True,f'{width}: locked list disabled')
+      check(page.locator('.geo-roster-item[data-code="SG"] small').count()>0,True,f'{width}: point fallback labelled')
+      if width==390:
+         page.locator('#toggle-list').click();page.screenshot(path=str(OUTPUT/'stage10_reveal_390.png'),full_page=True)
+      page.locator('#next-round').click()
+      check(page.evaluate('window.__stage10.getState().active'),1,f'{width}: next round')
+      check(page.evaluate('window.__stage10.getState().claims'),[],f'{width}: next claims cleared')
+      page.locator('#skip-round').click()
+      check(page.evaluate('window.__stage10.getState().result.skipped'),True,f'{width}: skip flag')
+      check(page.evaluate('window.__stage10.getState().result.score'),0,f'{width}: skip score zero')
+      page.locator('#next-round').click()
+      # Third pilot: selecting all answers yields 1000, verifying actual TS engine browser parity
+      if page.locator('#toggle-list').get_attribute('aria-expanded') == 'false': page.locator('#toggle-list').click()
+      answers=page.evaluate('window.__stage10.geo.pilots[2].answers')
+      for code in answers:page.locator('.geo-roster-item[data-code="'+code+'"]').click()
+      page.locator('#lock-map').click()
+      check(page.evaluate('window.__stage10.getState().result.score'),1000,f'{width}: perfect all true = 1000')
+      check(page.locator('#result-hits').inner_text(),'8',f'{width}: eight hits')
+      page.locator('#next-round').click()
+      check(page.evaluate('window.__stage10.getState().phase'),'complete',f'{width}: complete summary')
+      check(page.locator('#pilot-total').inner_text(),'1000',f'{width}: total of three rounds')
+      if width==390:page.screenshot(path=str(OUTPUT/'stage10_summary_390.png'),full_page=True)
+      page.locator('#reset-pilot').click()
+      check(page.evaluate('window.__stage10.getState().phase'),'choosing',f'{width}: reset')
+      check(page.evaluate('window.__stage10.getState().scores'),[None,None,None],f'{width}: unsaved reset')
+      check(len(errors),0,f'{width}: browser JS errors')
+    else:
+      check(len(errors),0,f'{width}: browser JS errors')
+    page.close()
+ browser.close()
+report={'count':len(results),'passed':sum(x['pass'] for x in results),'failed':[x for x in results if not x['pass']],'checks':results}
+(OUTPUT/'stage10_browser_checks.json').write_text(json.dumps(report,indent=2))
+print('STAGE 10 BROWSER',report['passed'],'/',report['count'])
+if report['failed']:raise SystemExit(1)
