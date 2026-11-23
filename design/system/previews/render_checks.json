@@ -1,0 +1,189 @@
+[
+  {
+    "specimen": "four_headline_compositions",
+    "scrollWidth": 1440,
+    "viewport": 1440,
+    "bodyWidth": 1440,
+    "maxHeight": 791,
+    "buttonCount": 0,
+    "buttons": [],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "specimen": "material_specimens",
+    "scrollWidth": 1440,
+    "viewport": 1440,
+    "bodyWidth": 1440,
+    "maxHeight": 875,
+    "buttonCount": 0,
+    "buttons": [],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "specimen": "functional_states_kit",
+    "scrollWidth": 1440,
+    "viewport": 1440,
+    "bodyWidth": 1440,
+    "maxHeight": 1138,
+    "buttonCount": 5,
+    "buttons": [
+      {
+        "w": 182,
+        "h": 48,
+        "label": "LOCK THE MAP \u2197",
+        "disabled": false
+      },
+      {
+        "w": 102,
+        "h": 48,
+        "label": "\u21b6 Undo",
+        "disabled": false
+      },
+      {
+        "w": 102,
+        "h": 48,
+        "label": "Inspect",
+        "disabled": false
+      },
+      {
+        "w": 85,
+        "h": 48,
+        "label": "Clear",
+        "disabled": false
+      },
+      {
+        "w": 185,
+        "h": 48,
+        "label": "LOCK (DISABLED)",
+        "disabled": true
+      }
+    ],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "specimen": "background_families",
+    "scrollWidth": 1440,
+    "viewport": 1440,
+    "bodyWidth": 1440,
+    "maxHeight": 859,
+    "buttonCount": 0,
+    "buttons": [],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "specimen": "mobile_gameplay_360",
+    "scrollWidth": 360,
+    "viewport": 360,
+    "bodyWidth": 360,
+    "maxHeight": 842,
+    "buttonCount": 2,
+    "buttons": [
+      {
+        "w": 92,
+        "h": 52,
+        "label": "\u21b6 Undo",
+        "disabled": false
+      },
+      {
+        "w": 228,
+        "h": 52,
+        "label": "LOCK THE MAP \u2197",
+        "disabled": false
+      }
+    ],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "specimen": "mobile_gameplay_390",
+    "scrollWidth": 390,
+    "viewport": 390,
+    "bodyWidth": 390,
+    "maxHeight": 852,
+    "buttonCount": 2,
+    "buttons": [
+      {
+        "w": 92,
+        "h": 52,
+        "label": "\u21b6 Undo",
+        "disabled": false
+      },
+      {
+        "w": 258,
+        "h": 52,
+        "label": "LOCK THE MAP \u2197",
+        "disabled": false
+      }
+    ],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "specimen": "game_320px",
+    "scrollWidth": 320,
+    "viewport": 320,
+    "buttons": [
+      {
+        "width": 92,
+        "height": 52
+      },
+      {
+        "width": 200,
+        "height": 52
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "specimen": "game_360px",
+    "scrollWidth": 360,
+    "viewport": 360,
+    "buttons": [
+      {
+        "width": 92,
+        "height": 52
+      },
+      {
+        "width": 228,
+        "height": 52
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "specimen": "game_390px",
+    "scrollWidth": 390,
+    "viewport": 390,
+    "buttons": [
+      {
+        "width": 92,
+        "height": 52
+      },
+      {
+        "width": 258,
+        "height": 52
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "specimen": "game_430px",
+    "scrollWidth": 430,
+    "viewport": 430,
+    "buttons": [
+      {
+        "width": 92,
+        "height": 52
+      },
+      {
+        "width": 258,
+        "height": 52
+      }
+    ],
+    "overflow": false
+  }
+]

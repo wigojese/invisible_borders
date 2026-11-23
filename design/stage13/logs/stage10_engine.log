@@ -1,0 +1,7 @@
+{
+  "checks": 589861,
+  "pass": true,
+  "fixtureCount": 3,
+  "min": 0,
+  "max": 1000
+}

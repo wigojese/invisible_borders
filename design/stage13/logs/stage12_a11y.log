@@ -1,0 +1,10 @@
+PASS Disabled commitment text visible, no opacity fade
+PASS Space selects focused country
+PASS Space deselects focused country
+PASS Result panel appears after Lock
+PASS All five rounds complete
+PASS Collected Atlas contains saved plate
+PASS Atlas scene renders as physical print
+PASS Forced colors: choices still in DOM
+PASS Forced colors: selected state still exposed via ARIA
+RESULT 9 / 9

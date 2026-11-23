@@ -1,0 +1,90 @@
+{
+  "accessible_text_pairs": {
+    "ink/paper": 12.96,
+    "ink/paperLight": 14.43,
+    "ink/yellow": 9.76,
+    "ink/coral": 4.88,
+    "chalk/cobalt": 10.71,
+    "chalk/blueMap": 9.77,
+    "chalk/teal": 6.47
+  },
+  "graphical_contrast_pairs": {
+    "coral/blueMap": 3.16,
+    "yellow/blueMap": 6.31
+  },
+  "assets": {
+    "paper": {
+      "size": [
+        640,
+        640
+      ],
+      "bytes": 123416,
+      "stddev": 10.8
+    },
+    "ink": {
+      "size": [
+        640,
+        640
+      ],
+      "bytes": 150658,
+      "stddev": 10.9
+    },
+    "gouache": {
+      "size": [
+        640,
+        640
+      ],
+      "bytes": 121392,
+      "stddev": 8.7
+    },
+    "halftone": {
+      "size": [
+        640,
+        640
+      ],
+      "bytes": 222028,
+      "stddev": 26.3
+    },
+    "pencil": {
+      "size": [
+        640,
+        640
+      ],
+      "bytes": 209936,
+      "stddev": 26.9
+    },
+    "crisp": {
+      "size": [
+        640,
+        640
+      ],
+      "bytes": 17216,
+      "stddev": 42.9
+    }
+  },
+  "structure": {
+    "headlines": 1114555,
+    "materials": 2240070,
+    "ui": 1117986,
+    "mobile": 1118527,
+    "backgrounds": 1625206
+  },
+  "font_licence_evidence": {
+    "Noto": {
+      "local_file": "/usr/share/doc/fonts-noto-core/copyright",
+      "license": "OFL-1.1",
+      "font_file_bundled": false
+    },
+    "Inter": {
+      "local_file": "/usr/share/doc/fonts-inter/copyright",
+      "license": "OFL-1.1",
+      "font_file_bundled": false
+    },
+    "EB Garamond": {
+      "local_file": "/usr/share/doc/fonts-ebgaramond-extra/copyright",
+      "license": "OFL-1.1",
+      "font_file_bundled": false
+    }
+  },
+  "render_checks_passed": 10
+}

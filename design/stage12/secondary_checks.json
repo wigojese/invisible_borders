@@ -1,0 +1,38 @@
+[
+  {
+    "pass": true,
+    "name": "Disabled commitment text visible, no opacity fade"
+  },
+  {
+    "pass": true,
+    "name": "Space selects focused country"
+  },
+  {
+    "pass": true,
+    "name": "Space deselects focused country"
+  },
+  {
+    "pass": true,
+    "name": "Result panel appears after Lock"
+  },
+  {
+    "pass": true,
+    "name": "All five rounds complete"
+  },
+  {
+    "pass": true,
+    "name": "Collected Atlas contains saved plate"
+  },
+  {
+    "pass": true,
+    "name": "Atlas scene renders as physical print"
+  },
+  {
+    "pass": true,
+    "name": "Forced colors: choices still in DOM"
+  },
+  {
+    "pass": true,
+    "name": "Forced colors: selected state still exposed via ARIA"
+  }
+]

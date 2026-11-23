@@ -1,0 +1,662 @@
+{
+  "audit_date": "2026-11-23",
+  "status": "manual official CLDR release-49 XML crosscheck; not checksum/second-editor certification",
+  "upstream_url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/supplemental/supplementalData.xml",
+  "static_reference": "weekData, <minDays>/<firstDay>/<weekendStart>, including 001 fallback",
+  "questions": 5,
+  "total_classification_checks": 80,
+  "passed": 80,
+  "candidate_iso2_total": 32,
+  "distinct_eligible_iso2": 32,
+  "point_fallbacks": [
+    "SG",
+    "BH"
+  ],
+  "rows": [
+    {
+      "question": "ib-cldr49-001",
+      "code": "US",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "CA",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "MX",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "BR",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "JP",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "KR",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "IN",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "SG",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "point-fallback",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "GB",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "FR",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "DE",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "GE",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "CN",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "AU",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "NZ",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-001",
+      "code": "AE",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "AF",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "BH",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "point-fallback",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "EG",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "DZ",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "IR",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "JO",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "KW",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "QA",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "AE",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "SA",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "US",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "GB",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "FR",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "IN",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "JP",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-002",
+      "code": "GE",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "BH",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "point-fallback",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "EG",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "IL",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "IQ",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "IR",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "JO",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "KW",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "QA",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "US",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "IN",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "DE",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "FR",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "GB",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "JP",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "AE",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-003",
+      "code": "GE",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "DE",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "FR",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "GB",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "IT",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "ES",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "SE",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "CH",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "PL",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "US",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "CA",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "AU",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "NZ",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "BR",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "IN",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "JP",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-004",
+      "code": "GE",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "US",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "CA",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "FR",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "DE",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "JP",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "GE",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "AE",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "AU",
+      "source_expected": true,
+      "game_answer": true,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "BH",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "point-fallback",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "EG",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "IL",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "IQ",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "IR",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "JO",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "IN",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    },
+    {
+      "question": "ib-cldr49-005",
+      "code": "AF",
+      "source_expected": false,
+      "game_answer": false,
+      "geometry": "polygon",
+      "passed": true
+    }
+  ],
+  "remaining": [
+    "raw upstream source checksum",
+    "second independent editorial reviewer",
+    "official 1:50m polygon and disputed-area audit"
+  ]
+}

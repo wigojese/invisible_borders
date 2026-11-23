@@ -1,0 +1,290 @@
+[
+  {
+    "pass": true,
+    "label": "320px: authored city scene appears"
+  },
+  {
+    "pass": true,
+    "label": "320px: home no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "320px: roster remains complete"
+  },
+  {
+    "pass": true,
+    "label": "320px: Daily no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "320px: illustrated category band"
+  },
+  {
+    "pass": true,
+    "label": "320px: country names explicitly dark"
+  },
+  {
+    "pass": true,
+    "label": "320px: map/list selection remains interactive"
+  },
+  {
+    "pass": true,
+    "label": "320px: source result reveals"
+  },
+  {
+    "pass": true,
+    "label": "320px: reveal scene state synced"
+  },
+  {
+    "pass": true,
+    "label": "320px: no JS exceptions"
+  },
+  {
+    "pass": true,
+    "label": "360px: authored city scene appears"
+  },
+  {
+    "pass": true,
+    "label": "360px: home no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "360px: roster remains complete"
+  },
+  {
+    "pass": true,
+    "label": "360px: Daily no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "360px: illustrated category band"
+  },
+  {
+    "pass": true,
+    "label": "360px: country names explicitly dark"
+  },
+  {
+    "pass": true,
+    "label": "360px: map/list selection remains interactive"
+  },
+  {
+    "pass": true,
+    "label": "360px: source result reveals"
+  },
+  {
+    "pass": true,
+    "label": "360px: reveal scene state synced"
+  },
+  {
+    "pass": true,
+    "label": "360px: no JS exceptions"
+  },
+  {
+    "pass": true,
+    "label": "390px: authored city scene appears"
+  },
+  {
+    "pass": true,
+    "label": "390px: home no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "390px: roster remains complete"
+  },
+  {
+    "pass": true,
+    "label": "390px: Daily no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "390px: illustrated category band"
+  },
+  {
+    "pass": true,
+    "label": "390px: country names explicitly dark"
+  },
+  {
+    "pass": true,
+    "label": "390px: map/list selection remains interactive"
+  },
+  {
+    "pass": true,
+    "label": "390px: source result reveals"
+  },
+  {
+    "pass": true,
+    "label": "390px: reveal scene state synced"
+  },
+  {
+    "pass": true,
+    "label": "390px: no JS exceptions"
+  },
+  {
+    "pass": true,
+    "label": "430px: authored city scene appears"
+  },
+  {
+    "pass": true,
+    "label": "430px: home no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "430px: roster remains complete"
+  },
+  {
+    "pass": true,
+    "label": "430px: Daily no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "430px: illustrated category band"
+  },
+  {
+    "pass": true,
+    "label": "430px: country names explicitly dark"
+  },
+  {
+    "pass": true,
+    "label": "430px: map/list selection remains interactive"
+  },
+  {
+    "pass": true,
+    "label": "430px: source result reveals"
+  },
+  {
+    "pass": true,
+    "label": "430px: reveal scene state synced"
+  },
+  {
+    "pass": true,
+    "label": "430px: no JS exceptions"
+  },
+  {
+    "pass": true,
+    "label": "854px: authored city scene appears"
+  },
+  {
+    "pass": true,
+    "label": "854px: home no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "854px: roster remains complete"
+  },
+  {
+    "pass": true,
+    "label": "854px: Daily no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "854px: illustrated category band"
+  },
+  {
+    "pass": true,
+    "label": "854px: country names explicitly dark"
+  },
+  {
+    "pass": true,
+    "label": "854px: map/list selection remains interactive"
+  },
+  {
+    "pass": true,
+    "label": "854px: source result reveals"
+  },
+  {
+    "pass": true,
+    "label": "854px: reveal scene state synced"
+  },
+  {
+    "pass": true,
+    "label": "854px: no JS exceptions"
+  },
+  {
+    "pass": true,
+    "label": "1000px: authored city scene appears"
+  },
+  {
+    "pass": true,
+    "label": "1000px: home no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "1000px: roster remains complete"
+  },
+  {
+    "pass": true,
+    "label": "1000px: Daily no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "1000px: illustrated category band"
+  },
+  {
+    "pass": true,
+    "label": "1000px: country names explicitly dark"
+  },
+  {
+    "pass": true,
+    "label": "1000px: map/list selection remains interactive"
+  },
+  {
+    "pass": true,
+    "label": "1000px: source result reveals"
+  },
+  {
+    "pass": true,
+    "label": "1000px: reveal scene state synced"
+  },
+  {
+    "pass": true,
+    "label": "1000px: no JS exceptions"
+  },
+  {
+    "pass": true,
+    "label": "1440px: authored city scene appears"
+  },
+  {
+    "pass": true,
+    "label": "1440px: home no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "1440px: roster remains complete"
+  },
+  {
+    "pass": true,
+    "label": "1440px: Daily no horizontal overflow"
+  },
+  {
+    "pass": true,
+    "label": "1440px: illustrated category band"
+  },
+  {
+    "pass": true,
+    "label": "1440px: country names explicitly dark"
+  },
+  {
+    "pass": true,
+    "label": "1440px: map/list selection remains interactive"
+  },
+  {
+    "pass": true,
+    "label": "1440px: source result reveals"
+  },
+  {
+    "pass": true,
+    "label": "1440px: reveal scene state synced"
+  },
+  {
+    "pass": true,
+    "label": "1440px: no JS exceptions"
+  },
+  {
+    "pass": true,
+    "label": "Round 3 changes illustration family to night scene"
+  },
+  {
+    "pass": true,
+    "label": "Reduced motion disables stamp animation"
+  }
+]

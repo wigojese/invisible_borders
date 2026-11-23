@@ -1,0 +1,73 @@
+PASS 320px: authored city scene appears
+PASS 320px: home no horizontal overflow
+PASS 320px: roster remains complete
+PASS 320px: Daily no horizontal overflow
+PASS 320px: illustrated category band
+PASS 320px: country names explicitly dark
+PASS 320px: map/list selection remains interactive
+PASS 320px: source result reveals
+PASS 320px: reveal scene state synced
+PASS 320px: no JS exceptions
+PASS 360px: authored city scene appears
+PASS 360px: home no horizontal overflow
+PASS 360px: roster remains complete
+PASS 360px: Daily no horizontal overflow
+PASS 360px: illustrated category band
+PASS 360px: country names explicitly dark
+PASS 360px: map/list selection remains interactive
+PASS 360px: source result reveals
+PASS 360px: reveal scene state synced
+PASS 360px: no JS exceptions
+PASS 390px: authored city scene appears
+PASS 390px: home no horizontal overflow
+PASS 390px: roster remains complete
+PASS 390px: Daily no horizontal overflow
+PASS 390px: illustrated category band
+PASS 390px: country names explicitly dark
+PASS 390px: map/list selection remains interactive
+PASS 390px: source result reveals
+PASS 390px: reveal scene state synced
+PASS 390px: no JS exceptions
+PASS 430px: authored city scene appears
+PASS 430px: home no horizontal overflow
+PASS 430px: roster remains complete
+PASS 430px: Daily no horizontal overflow
+PASS 430px: illustrated category band
+PASS 430px: country names explicitly dark
+PASS 430px: map/list selection remains interactive
+PASS 430px: source result reveals
+PASS 430px: reveal scene state synced
+PASS 430px: no JS exceptions
+PASS 854px: authored city scene appears
+PASS 854px: home no horizontal overflow
+PASS 854px: roster remains complete
+PASS 854px: Daily no horizontal overflow
+PASS 854px: illustrated category band
+PASS 854px: country names explicitly dark
+PASS 854px: map/list selection remains interactive
+PASS 854px: source result reveals
+PASS 854px: reveal scene state synced
+PASS 854px: no JS exceptions
+PASS 1000px: authored city scene appears
+PASS 1000px: home no horizontal overflow
+PASS 1000px: roster remains complete
+PASS 1000px: Daily no horizontal overflow
+PASS 1000px: illustrated category band
+PASS 1000px: country names explicitly dark
+PASS 1000px: map/list selection remains interactive
+PASS 1000px: source result reveals
+PASS 1000px: reveal scene state synced
+PASS 1000px: no JS exceptions
+PASS 1440px: authored city scene appears
+PASS 1440px: home no horizontal overflow
+PASS 1440px: roster remains complete
+PASS 1440px: Daily no horizontal overflow
+PASS 1440px: illustrated category band
+PASS 1440px: country names explicitly dark
+PASS 1440px: map/list selection remains interactive
+PASS 1440px: source result reveals
+PASS 1440px: reveal scene state synced
+PASS 1440px: no JS exceptions
+PASS Round 3 changes illustration family to night scene
+PASS Reduced motion disables stamp animation
+RESULT 72 / 72

@@ -1,0 +1,403 @@
+{
+  "test_kind": "standalone browser and synthetic storage; not compiled build",
+  "passed": 99,
+  "total": 99,
+  "results": [
+    {
+      "check": "320px home has heading",
+      "pass": true
+    },
+    {
+      "check": "320px home no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "320px round1 has 16 candidate buttons",
+      "pass": true
+    },
+    {
+      "check": "320px Daily no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "320px empty Lock disabled",
+      "pass": true
+    },
+    {
+      "check": "320px country names dark",
+      "pass": true
+    },
+    {
+      "check": "320px Undo initially disabled",
+      "pass": true
+    },
+    {
+      "check": "320px Clear initially disabled",
+      "pass": true
+    },
+    {
+      "check": "320px unselected buttons expose state",
+      "pass": true
+    },
+    {
+      "check": "320px no uncaught browser exceptions",
+      "pass": true
+    },
+    {
+      "check": "360px home has heading",
+      "pass": true
+    },
+    {
+      "check": "360px home no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "360px round1 has 16 candidate buttons",
+      "pass": true
+    },
+    {
+      "check": "360px Daily no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "360px empty Lock disabled",
+      "pass": true
+    },
+    {
+      "check": "360px country names dark",
+      "pass": true
+    },
+    {
+      "check": "360px Undo initially disabled",
+      "pass": true
+    },
+    {
+      "check": "360px Clear initially disabled",
+      "pass": true
+    },
+    {
+      "check": "360px unselected buttons expose state",
+      "pass": true
+    },
+    {
+      "check": "360px no uncaught browser exceptions",
+      "pass": true
+    },
+    {
+      "check": "390px home has heading",
+      "pass": true
+    },
+    {
+      "check": "390px home no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "390px round1 has 16 candidate buttons",
+      "pass": true
+    },
+    {
+      "check": "390px Daily no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "390px empty Lock disabled",
+      "pass": true
+    },
+    {
+      "check": "390px country names dark",
+      "pass": true
+    },
+    {
+      "check": "390px Undo initially disabled",
+      "pass": true
+    },
+    {
+      "check": "390px Clear initially disabled",
+      "pass": true
+    },
+    {
+      "check": "390px unselected buttons expose state",
+      "pass": true
+    },
+    {
+      "check": "390px no uncaught browser exceptions",
+      "pass": true
+    },
+    {
+      "check": "430px home has heading",
+      "pass": true
+    },
+    {
+      "check": "430px home no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "430px round1 has 16 candidate buttons",
+      "pass": true
+    },
+    {
+      "check": "430px Daily no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "430px empty Lock disabled",
+      "pass": true
+    },
+    {
+      "check": "430px country names dark",
+      "pass": true
+    },
+    {
+      "check": "430px Undo initially disabled",
+      "pass": true
+    },
+    {
+      "check": "430px Clear initially disabled",
+      "pass": true
+    },
+    {
+      "check": "430px unselected buttons expose state",
+      "pass": true
+    },
+    {
+      "check": "430px no uncaught browser exceptions",
+      "pass": true
+    },
+    {
+      "check": "854px home has heading",
+      "pass": true
+    },
+    {
+      "check": "854px home no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "854px round1 has 16 candidate buttons",
+      "pass": true
+    },
+    {
+      "check": "854px Daily no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "854px empty Lock disabled",
+      "pass": true
+    },
+    {
+      "check": "854px country names dark",
+      "pass": true
+    },
+    {
+      "check": "854px Undo initially disabled",
+      "pass": true
+    },
+    {
+      "check": "854px Clear initially disabled",
+      "pass": true
+    },
+    {
+      "check": "854px unselected buttons expose state",
+      "pass": true
+    },
+    {
+      "check": "854px no uncaught browser exceptions",
+      "pass": true
+    },
+    {
+      "check": "1000px home has heading",
+      "pass": true
+    },
+    {
+      "check": "1000px home no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "1000px round1 has 16 candidate buttons",
+      "pass": true
+    },
+    {
+      "check": "1000px Daily no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "1000px empty Lock disabled",
+      "pass": true
+    },
+    {
+      "check": "1000px country names dark",
+      "pass": true
+    },
+    {
+      "check": "1000px Undo initially disabled",
+      "pass": true
+    },
+    {
+      "check": "1000px Clear initially disabled",
+      "pass": true
+    },
+    {
+      "check": "1000px unselected buttons expose state",
+      "pass": true
+    },
+    {
+      "check": "1000px no uncaught browser exceptions",
+      "pass": true
+    },
+    {
+      "check": "1440px home has heading",
+      "pass": true
+    },
+    {
+      "check": "1440px home no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "1440px round1 has 16 candidate buttons",
+      "pass": true
+    },
+    {
+      "check": "1440px Daily no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "1440px empty Lock disabled",
+      "pass": true
+    },
+    {
+      "check": "1440px country names dark",
+      "pass": true
+    },
+    {
+      "check": "1440px Undo initially disabled",
+      "pass": true
+    },
+    {
+      "check": "1440px Clear initially disabled",
+      "pass": true
+    },
+    {
+      "check": "1440px unselected buttons expose state",
+      "pass": true
+    },
+    {
+      "check": "1440px no uncaught browser exceptions",
+      "pass": true
+    },
+    {
+      "check": "Perfect round contains eight claims",
+      "pass": true
+    },
+    {
+      "check": "Perfect round scores exactly 1000",
+      "pass": true
+    },
+    {
+      "check": "Eight hit markers after perfect round",
+      "pass": true
+    },
+    {
+      "check": "Undo hidden after lock",
+      "pass": true
+    },
+    {
+      "check": "Next only after committed result",
+      "pass": true
+    },
+    {
+      "check": "Skip scores zero",
+      "pass": true
+    },
+    {
+      "check": "Skip labelled clearly",
+      "pass": true
+    },
+    {
+      "check": "Claiming every country scores zero",
+      "pass": true
+    },
+    {
+      "check": "Claim-all shows eight extras",
+      "pass": true
+    },
+    {
+      "check": "Keyboard Space claims eligible country",
+      "pass": true
+    },
+    {
+      "check": "Keyboard Space twice returns to unselected",
+      "pass": true
+    },
+    {
+      "check": "One-hit round shows seven misses",
+      "pass": true
+    },
+    {
+      "check": "Small single hit may legitimately score zero under approved baseline rule",
+      "pass": true
+    },
+    {
+      "check": "Complete five-round summary visible",
+      "pass": true
+    },
+    {
+      "check": "Summary totals locked scores, 1000 example",
+      "pass": true
+    },
+    {
+      "check": "Completed test creates one atlas entry",
+      "pass": true
+    },
+    {
+      "check": "Atlas retains score",
+      "pass": true
+    },
+    {
+      "check": "Replay clearly enters unsaved practice",
+      "pass": true
+    },
+    {
+      "check": "Unsaved replay does not erase atlas",
+      "pass": true
+    },
+    {
+      "check": "Full five-round run generated no exceptions",
+      "pass": true
+    },
+    {
+      "check": "reduced: roster has accessible label",
+      "pass": true
+    },
+    {
+      "check": "reduced: toggle state accessible",
+      "pass": true
+    },
+    {
+      "check": "reduced: result announces state via ARIA",
+      "pass": true
+    },
+    {
+      "check": "prefers-reduced-motion disables reveal stamp",
+      "pass": true
+    },
+    {
+      "check": "reduced: no exceptions",
+      "pass": true
+    },
+    {
+      "check": "forced: roster has accessible label",
+      "pass": true
+    },
+    {
+      "check": "forced: toggle state accessible",
+      "pass": true
+    },
+    {
+      "check": "forced: result announces state via ARIA",
+      "pass": true
+    },
+    {
+      "check": "forced: no exceptions",
+      "pass": true
+    }
+  ]
+}

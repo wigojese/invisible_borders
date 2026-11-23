@@ -1,0 +1,74 @@
+[
+  {
+    "width": 320,
+    "target": ".geo-roster-item",
+    "contrast": 14.43,
+    "pass": true
+  },
+  {
+    "width": 320,
+    "target": ".geo-roster-item > span:last-child",
+    "contrast": 14.43,
+    "pass": true
+  },
+  {
+    "width": 320,
+    "target": ".geo-actions button",
+    "contrast": 6.52,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "target": ".geo-roster-item",
+    "contrast": 14.43,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "target": ".geo-roster-item > span:last-child",
+    "contrast": 14.43,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "target": ".geo-actions button",
+    "contrast": 6.52,
+    "pass": true
+  },
+  {
+    "width": 430,
+    "target": ".geo-roster-item",
+    "contrast": 14.43,
+    "pass": true
+  },
+  {
+    "width": 430,
+    "target": ".geo-roster-item > span:last-child",
+    "contrast": 14.43,
+    "pass": true
+  },
+  {
+    "width": 430,
+    "target": ".geo-actions button",
+    "contrast": 6.52,
+    "pass": true
+  },
+  {
+    "width": 854,
+    "target": ".geo-roster-item",
+    "contrast": 14.43,
+    "pass": true
+  },
+  {
+    "width": 854,
+    "target": ".geo-roster-item > span:last-child",
+    "contrast": 14.43,
+    "pass": true
+  },
+  {
+    "width": 854,
+    "target": ".geo-actions button",
+    "contrast": 6.52,
+    "pass": true
+  }
+]

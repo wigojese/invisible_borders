@@ -1,0 +1,190 @@
+[
+  {
+    "pass": true,
+    "name": "Daily question visible"
+  },
+  {
+    "pass": true,
+    "name": "16 candidates on screen"
+  },
+  {
+    "pass": true,
+    "name": "Five source-inspected rounds available"
+  },
+  {
+    "pass": true,
+    "name": "Empty lock disabled"
+  },
+  {
+    "pass": true,
+    "name": "No horizontal overflow at 390"
+  },
+  {
+    "pass": true,
+    "name": "Select country"
+  },
+  {
+    "pass": true,
+    "name": "Claim restored on browser refresh"
+  },
+  {
+    "pass": true,
+    "name": "Lock reveals result"
+  },
+  {
+    "pass": true,
+    "name": "Locked answer survives refresh"
+  },
+  {
+    "pass": true,
+    "name": "Locked score survives refresh exactly"
+  },
+  {
+    "pass": true,
+    "name": "Locked choices disabled"
+  },
+  {
+    "pass": true,
+    "name": "Next round increments"
+  },
+  {
+    "pass": true,
+    "name": "Next round active after refresh"
+  },
+  {
+    "pass": true,
+    "name": "Skip advances to round 3"
+  },
+  {
+    "pass": true,
+    "name": "Round 3 completes"
+  },
+  {
+    "pass": true,
+    "name": "Round 4 completes"
+  },
+  {
+    "pass": true,
+    "name": "Round 5 completes"
+  },
+  {
+    "pass": true,
+    "name": "Five-round run completes"
+  },
+  {
+    "pass": true,
+    "name": "Five-round summary visible"
+  },
+  {
+    "pass": true,
+    "name": "Summary contains five scores"
+  },
+  {
+    "pass": true,
+    "name": "Atlas records one completed local test"
+  },
+  {
+    "pass": true,
+    "name": "Atlas contains all five plate rows"
+  },
+  {
+    "pass": true,
+    "name": "Completed session retained after browser restart"
+  },
+  {
+    "pass": true,
+    "name": "Practice has separate mode"
+  },
+  {
+    "pass": true,
+    "name": "Practice starts fresh"
+  },
+  {
+    "pass": true,
+    "name": "Practice did not overwrite saved daily"
+  },
+  {
+    "pass": true,
+    "name": "Malformed saved state safely starts anew"
+  },
+  {
+    "pass": true,
+    "name": "Corrupted checkpoint does not erase atlas"
+  },
+  {
+    "pass": true,
+    "name": "No JavaScript page errors"
+  },
+  {
+    "pass": true,
+    "name": "320px: question visible"
+  },
+  {
+    "pass": true,
+    "name": "320px: no document overflow"
+  },
+  {
+    "pass": true,
+    "name": "320px: 16 candidate controls"
+  },
+  {
+    "pass": true,
+    "name": "360px: question visible"
+  },
+  {
+    "pass": true,
+    "name": "360px: no document overflow"
+  },
+  {
+    "pass": true,
+    "name": "360px: 16 candidate controls"
+  },
+  {
+    "pass": true,
+    "name": "430px: question visible"
+  },
+  {
+    "pass": true,
+    "name": "430px: no document overflow"
+  },
+  {
+    "pass": true,
+    "name": "430px: 16 candidate controls"
+  },
+  {
+    "pass": true,
+    "name": "768px: question visible"
+  },
+  {
+    "pass": true,
+    "name": "768px: no document overflow"
+  },
+  {
+    "pass": true,
+    "name": "768px: 16 candidate controls"
+  },
+  {
+    "pass": true,
+    "name": "1000px: question visible"
+  },
+  {
+    "pass": true,
+    "name": "1000px: no document overflow"
+  },
+  {
+    "pass": true,
+    "name": "1000px: 16 candidate controls"
+  },
+  {
+    "pass": true,
+    "name": "1440px: question visible"
+  },
+  {
+    "pass": true,
+    "name": "1440px: no document overflow"
+  },
+  {
+    "pass": true,
+    "name": "1440px: 16 candidate controls"
+  }
+]

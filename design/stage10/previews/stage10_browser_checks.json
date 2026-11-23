@@ -1,0 +1,487 @@
+{
+  "count": 76,
+  "passed": 76,
+  "failed": [],
+  "checks": [
+    {
+      "pass": true,
+      "name": "320: question visible",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "320: genuine outline paths",
+      "expected": 177,
+      "actual": 177
+    },
+    {
+      "pass": true,
+      "name": "320: 16 source-backed candidates",
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "pass": true,
+      "name": "320: empty lock disabled",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "320: no horizontal overflow",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "320: answer initially hidden",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "320: browser JS errors",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "pass": true,
+      "name": "360: question visible",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "360: genuine outline paths",
+      "expected": 177,
+      "actual": 177
+    },
+    {
+      "pass": true,
+      "name": "360: 16 source-backed candidates",
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "pass": true,
+      "name": "360: empty lock disabled",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "360: no horizontal overflow",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "360: answer initially hidden",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "360: browser JS errors",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "pass": true,
+      "name": "390: question visible",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: genuine outline paths",
+      "expected": 177,
+      "actual": 177
+    },
+    {
+      "pass": true,
+      "name": "390: 16 source-backed candidates",
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "pass": true,
+      "name": "390: empty lock disabled",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: no horizontal overflow",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: answer initially hidden",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: lock available after selection",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: undo",
+      "expected": [
+        "US"
+      ],
+      "actual": [
+        "US"
+      ]
+    },
+    {
+      "pass": true,
+      "name": "390: keyboard toggle",
+      "expected": [
+        "US",
+        "GB"
+      ],
+      "actual": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "pass": true,
+      "name": "390: MOVE cannot claim",
+      "expected": [
+        "US",
+        "GB"
+      ],
+      "actual": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "pass": true,
+      "name": "390: zoom still works",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: locked phase",
+      "expected": "revealed",
+      "actual": "revealed"
+    },
+    {
+      "pass": true,
+      "name": "390: one hit",
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "pass": true,
+      "name": "390: one extra",
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "pass": true,
+      "name": "390: seven missed",
+      "expected": 7,
+      "actual": 7
+    },
+    {
+      "pass": true,
+      "name": "390: low confidence score normalized to zero",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "pass": true,
+      "name": "390: hit map status",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: extra map status",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: missed map status",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: reveal visible",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: sourced reveal link",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: locked list disabled",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: point fallback labelled",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: next round",
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "pass": true,
+      "name": "390: next claims cleared",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "pass": true,
+      "name": "390: skip flag",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "390: skip score zero",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "pass": true,
+      "name": "390: perfect all true = 1000",
+      "expected": 1000,
+      "actual": 1000
+    },
+    {
+      "pass": true,
+      "name": "390: eight hits",
+      "expected": "8",
+      "actual": "8"
+    },
+    {
+      "pass": true,
+      "name": "390: complete summary",
+      "expected": "complete",
+      "actual": "complete"
+    },
+    {
+      "pass": true,
+      "name": "390: total of three rounds",
+      "expected": "1000",
+      "actual": "1000"
+    },
+    {
+      "pass": true,
+      "name": "390: reset",
+      "expected": "choosing",
+      "actual": "choosing"
+    },
+    {
+      "pass": true,
+      "name": "390: unsaved reset",
+      "expected": [
+        null,
+        null,
+        null
+      ],
+      "actual": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "pass": true,
+      "name": "390: browser JS errors",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "pass": true,
+      "name": "430: question visible",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "430: genuine outline paths",
+      "expected": 177,
+      "actual": 177
+    },
+    {
+      "pass": true,
+      "name": "430: 16 source-backed candidates",
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "pass": true,
+      "name": "430: empty lock disabled",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "430: no horizontal overflow",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "430: answer initially hidden",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "430: browser JS errors",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "pass": true,
+      "name": "768: question visible",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "768: genuine outline paths",
+      "expected": 177,
+      "actual": 177
+    },
+    {
+      "pass": true,
+      "name": "768: 16 source-backed candidates",
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "pass": true,
+      "name": "768: empty lock disabled",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "768: no horizontal overflow",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "768: answer initially hidden",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "768: browser JS errors",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "pass": true,
+      "name": "1000: question visible",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "1000: genuine outline paths",
+      "expected": 177,
+      "actual": 177
+    },
+    {
+      "pass": true,
+      "name": "1000: 16 source-backed candidates",
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "pass": true,
+      "name": "1000: empty lock disabled",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "1000: no horizontal overflow",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "1000: answer initially hidden",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "1000: browser JS errors",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "pass": true,
+      "name": "1440: question visible",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "1440: genuine outline paths",
+      "expected": 177,
+      "actual": 177
+    },
+    {
+      "pass": true,
+      "name": "1440: 16 source-backed candidates",
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "pass": true,
+      "name": "1440: empty lock disabled",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "1440: no horizontal overflow",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "1440: answer initially hidden",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "pass": true,
+      "name": "1440: browser JS errors",
+      "expected": 0,
+      "actual": 0
+    }
+  ]
+}

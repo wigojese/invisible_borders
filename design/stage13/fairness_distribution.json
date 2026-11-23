@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "n": 16,
+  "k": 8,
+  "selections": 65536,
+  "zeroScores": 49319,
+  "zeroPercent": 75.25,
+  "uniformSubsetMeanScore": 39,
+  "max": 1000,
+  "min": 0,
+  "exampleOneTrueNoExtras": 0,
+  "exampleFourTrueNoExtras": 384,
+  "exampleSevenTrueOneExtra": 689,
+  "note": "Uniform random subsets, not representative of human players. No scoring changes made."
+}
