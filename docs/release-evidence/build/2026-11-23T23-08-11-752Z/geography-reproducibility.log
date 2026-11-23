@@ -1,0 +1,8 @@
+3e98e5e8118c07be07f69575e90b0a8fbf089340
+v24.22.3
+11.19.1
+Python 3.12.14
+242 features; 32 candidates; 5 unchanged rounds; 1527428 bytes
+3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb  -
+a11913cb68d86ea892c29d8ddff6472d130f2e46f338f1885d0cbfe18dd00822  public/data/geo/natural_earth_50m_pilot.json
+a11913cb68d86ea892c29d8ddff6472d130f2e46f338f1885d0cbfe18dd00822  dist/data/geo/natural_earth_50m_pilot.json
