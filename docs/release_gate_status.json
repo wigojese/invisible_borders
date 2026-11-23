@@ -1,0 +1,46 @@
+{
+  "project": "invisible-borders",
+  "asOf": "2026-11-23",
+  "stage13OwnerApproved": true,
+  "stage14Status": "approved_for_handoff_only",
+  "publicRelease": "NO_GO",
+  "deploymentAuthorized": false,
+  "deploymentPlatform": null,
+  "p0Gates": [
+    {
+      "id": "GEO-50M",
+      "status": "blocked",
+      "evidence": null
+    },
+    {
+      "id": "BUILD",
+      "status": "blocked",
+      "evidence": null
+    },
+    {
+      "id": "CLDR-PROVENANCE",
+      "status": "blocked",
+      "evidence": null
+    },
+    {
+      "id": "EDITORIAL",
+      "status": "blocked",
+      "evidence": null
+    },
+    {
+      "id": "DEVICE-A11Y",
+      "status": "blocked",
+      "evidence": null
+    },
+    {
+      "id": "DAILY-ROTATION",
+      "status": "blocked",
+      "evidence": null
+    },
+    {
+      "id": "OWNER-PUBLISH",
+      "status": "not_granted",
+      "evidence": null
+    }
+  ]
+}

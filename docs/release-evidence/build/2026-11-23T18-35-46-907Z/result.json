@@ -1,0 +1,32 @@
+{
+  "phase": "RELEASE_READINESS_STEP_1_BUILD",
+  "mode": "--inspect",
+  "checkedAt": "2026-11-23T18:35:46.908Z",
+  "machine": {
+    "node": "v22.16.0",
+    "platform": "linux",
+    "arch": "x64",
+    "hostname": "d4068ed0c689"
+  },
+  "requiredNodeCompatible": true,
+  "files": {
+    "packageJson": true,
+    "packageLock": false,
+    "nodeModules": false,
+    "compiledDist": false,
+    "compiledSmokeSuite": true,
+    "playwrightConfig": true,
+    "unitTests": true
+  },
+  "steps": [
+    {
+      "label": "offline-preflight",
+      "passed": false,
+      "note": "This does not prove a build. Run --verify on a connected system with a committed lockfile."
+    }
+  ],
+  "buildGate": "BLOCKED",
+  "deploymentAuthorized": false,
+  "packageVersion": "0.11.0-stage11",
+  "dependencyCount": 17
+}

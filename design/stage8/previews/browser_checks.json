@@ -1,0 +1,7 @@
+{
+  "preview": "standalone HTML shell derived from C1 design; not React/Vite build",
+  "checks": 91,
+  "passed": 91,
+  "failed": [],
+  "page_errors": []
+}

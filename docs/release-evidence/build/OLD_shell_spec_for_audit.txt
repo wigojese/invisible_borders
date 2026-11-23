@@ -1,0 +1,15 @@
+import { test, expect } from '@playwright/test';
+test('shell navigation and mock-only disclosure', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: /world is divided/i })).toBeVisible();
+  await page.getByRole('link', { name: /open the atlas/i }).click();
+  await expect(page.getByText('MOCK CONTENT')).toBeVisible();
+  await expect(page.getByText(/not geographic data/i)).toBeVisible();
+  await page.getByRole('link', { name: /^Atlas$/ }).click();
+  await expect(page.getByText(/nothing collected/i)).toBeVisible();
+});
+test('no accidental fake gameplay', async ({ page }) => {
+  await page.goto('/#/daily');
+  await expect(page.getByText(/Real country boundaries \(Stage 9\)/i)).toBeVisible();
+  await expect(page.getByRole('button', { name: /lock map/i })).toHaveCount(0);
+});

@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/invisible-borders/published-round-v1.schema.json",
+  "title": "Invisible Borders Published Round v1 \u2014 architecture proposal, NOT integrated",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "category",
+    "language",
+    "promptText",
+    "instruction",
+    "eligibleCodes",
+    "answerCodes",
+    "labels",
+    "source",
+    "answerMethod",
+    "evidenceStatus",
+    "explanation",
+    "geometryBundleId"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "category": {
+      "const": "everyday-conventions"
+    },
+    "language": {
+      "const": "en"
+    },
+    "promptText": {
+      "type": "string",
+      "minLength": 12
+    },
+    "emphasis": {
+      "type": "object",
+      "required": [
+        "start",
+        "end"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "instruction": {
+      "type": "string",
+      "minLength": 8
+    },
+    "eligibleCodes": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 16,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      }
+    },
+    "answerCodes": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 9,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      }
+    },
+    "labels": {
+      "type": "object",
+      "minProperties": 12,
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "publisher",
+        "title",
+        "url",
+        "version",
+        "releaseDate",
+        "accessedDate",
+        "licence",
+        "derivation",
+        "limitations"
+      ],
+      "properties": {
+        "publisher": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "releaseDate": {
+          "type": "string",
+          "minLength": 1
+        },
+        "accessedDate": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "derivation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limitations": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "answerMethod": {
+      "type": "string",
+      "minLength": 8
+    },
+    "evidenceStatus": {
+      "const": "publishable"
+    },
+    "explanation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "headline",
+        "body",
+        "caveat"
+      ],
+      "properties": {
+        "headline": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "type": "string",
+          "minLength": 1
+        },
+        "caveat": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "geometryBundleId": {
+      "type": "string",
+      "minLength": 3
+    }
+  },
+  "$comment": "Additional cross-field checks are mandatory: answer subset of eligible, labels cover exactly eligible, <= nEligible-3 positive, map 100% joins, no fictional content, independently reviewed provenance. Schema is a Stage 7 design artifact only."
+}
