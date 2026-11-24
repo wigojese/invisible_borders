@@ -3,6 +3,7 @@ import { hashFor, type View } from '../domain/routes';
 const nav: { label: string; view: View; number: string }[] = [
   { label: 'Discover', view: 'home', number: '01' },
   { label: 'Daily', view: 'daily', number: '02' },
+  { label: 'People', view: 'people', number: '05' },
   { label: 'Atlas', view: 'atlas', number: '03' },
   { label: 'About', view: 'about', number: '04' },
 ];

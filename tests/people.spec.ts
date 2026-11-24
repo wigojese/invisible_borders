@@ -1,0 +1,34 @@
+import {expect,test} from '@playwright/test';
+import {people} from '../src/people/people';
+
+test('People opens from navigation, adds clues for new guesses and restores the puzzle',async({page})=>{
+  await page.setViewportSize({width:320,height:780});
+  await page.goto('/');
+  await page.getByRole('link',{name:/people/i}).click();
+  const clues=page.locator('.person-clues li');
+  await expect(clues).toHaveCount(3);
+  const start=await clues.allTextContents();
+  const answer=people.find(p=>p.clues.slice(0,3).join('|')===start.join('|'))!;
+  await expect(page.locator('.person-meta strong')).toHaveText(answer.category);
+  const others=people.filter(p=>p!==answer);
+  const input=page.getByLabel('Who is it?');
+  const guess=async(name:string)=>{await input.fill(name);await input.press('Enter');};
+  await guess('Unknown name');
+  await expect(clues).toHaveCount(3);
+  await guess(others[0].name);
+  await expect(clues).toHaveCount(4);
+  await guess(others[0].name);
+  await expect(clues).toHaveCount(4);
+  await page.reload();
+  await expect(clues).toHaveCount(4);
+  await expect(page.locator('.person-history li')).toHaveCount(1);
+  for(const p of others.slice(1,6))await guess(p.name);
+  await expect(clues).toHaveCount(8);
+  await expect(page.getByRole('button',{name:'Reveal answer'})).toBeVisible();
+  await guess(answer.name);
+  await expect(page.getByRole('heading',{name:answer.name})).toBeVisible();
+  await page.getByRole('button',{name:/next person/i}).click();
+  await expect(clues).toHaveCount(3);
+  expect(await clues.allTextContents()).not.toEqual(start);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320);
+});

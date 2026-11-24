@@ -199,3 +199,9 @@ The naming bank evaluates all 197 supported countries for each of the 50 rules. 
 In the timed Daily, typing a name and tapping its country on the neutral map submit to the same scoring rule and deadline. All 197 naming countries have a Natural Earth map target. Small countries have location dots and the map supports zoom and drag.
 
 The coral bar measures the player's cumulative correct guesses across that date’s five rounds. Its fixed scale spans the available points for the date. The yellow marker shows the arithmetic mean of current daily totals for browsers that started that edition on this preview server, including zero scores. Each browser profile contributes one total per date. Practice can display the benchmark and contributes no scores to it. The local Vite development and preview servers store scores in `.local/daily-average.sqlite`; separate installations maintain separate averages. Reloading or retrying a submission preserves one contribution per browser and date.
+
+## Guess the person
+
+Open People to play a separate word-clue game. Each person belongs to one category and has eight clues in a fixed order. Three are visible at the start. Each new incorrect roster guess opens one more clue. Repeated and unrecognized names leave the clue count alone. After the eighth clue, the player can continue guessing or reveal the answer.
+
+Each guess shows the guessed person’s continent of birth and birth year. Feedback compares the answer’s continent and era against the guess. A difference of up to and including 100 years is the same era. For a larger difference, earlier or later describes the answer relative to the guess. The shuffled deck contains 16 people and progress is stored in the browser.

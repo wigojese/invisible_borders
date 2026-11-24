@@ -27,7 +27,7 @@ body { min-width:0; }
 @container (max-width: 600px) {
   .site-shell { width:100%; }
   .site-header { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; padding:10px 14px; }
-  .main-nav { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); width:100%; margin:0; gap:2px; }
+  .main-nav { display:flex; flex-wrap:wrap; justify-content:space-between; width:100%; margin:0; gap:4px; }
   .main-nav a { white-space:normal; overflow-wrap:anywhere; font-size:11px; }
   .hero-type { padding:22px 16px 0; }
   .hero-word { font-size:14cqi; }
