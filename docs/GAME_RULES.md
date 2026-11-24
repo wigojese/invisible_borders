@@ -99,9 +99,9 @@ NEXT BORDER → Round 2 ... Round 5 → final 0–5000 atlas plate
 
 ### 3.3 Exact controls and interactions
 
-- **Default mode:** *SELECT*, not freehand polygon drawing. Tap eligible unit to claim; tap again to unclaim. Use a single selectable toggle per geographic identity, even if a territory has multiple island polygons.
-- **Map navigation:** explicit **MOVE MAP** control switches to pan/zoom. In SELECT, a tap claims; in MOVE, drag pans and pinch zooms. A visible mode indicator eliminates ambiguous gestures. Two-finger gestures may zoom in either mode provided they never create a claim. Don't assume exact touch behaviour until mobile UX testing (Stage 6/9).
-- **Small regions:** region-list chips and map inset have the exact same selection state and active/pressed semantics. Keyboard: Tab navigates selectable units and controls; Enter/Space toggles. On mobile targets should be at least ~44 CSS px in the accessible list, regardless of polygon footprint.
+- Click or tap a playable country to claim it. A second tap removes the claim. Each country has one selection state across all of its polygons and markers.
+- Drag with a mouse or one finger to pan a zoomed map. A drag preserves the current claims. The zoom and reset buttons are always available.
+- Small countries have location markers where needed. Tab navigates playable countries and controls. Enter or Space toggles a focused country.
 - **Undo:** reverses the most recent toggle; after reset there is an undoable clear action. No redo in v1. **Reset** clears all claims but requires no confirmation before lock; selection history remains available for one undo.
 - **Lock:** enabled only when ≥1 eligible unit is selected, with a secondary **SKIP** for empty/no-confidence rounds. A simple “X places claimed” indicator is visible before lock; do **not** show the hidden truth, target count or predicted points.
 - **Timer:** **none** in first version; no auto-submission, pace-pressure or forced animation. Optional timed variants only with separate approval later.

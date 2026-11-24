@@ -63,7 +63,7 @@ function resolveSchedule(geo: Bundle, copy: Record<string, Editorial>, schedule:
   return { geo, copy: editorials, editions, legacy: resolve(schedule.legacyEditions) };
 }
 
-type Mode='select'|'move';
+const PAN_THRESHOLD = 6; // CSS pixels of movement before a tap becomes a drag.
 const WIDTH=900,HEIGHT=452,INITIAL={x:0,y:0,width:WIDTH,height:HEIGHT};
 const labels:Record<Outcome,string>={hit:'HIT',extra:'EXTRA',missed:'MISSED',ignored:'NOT A MATCH'};
 
@@ -76,7 +76,6 @@ export function GeoLab(){
   const [content,setContent]=useState<Content|null>(null);
   const [error,setError]=useState('');
   const [run,setRun]=useState<RunState|null>(null);
-  const [mode,setMode]=useState<Mode>('select');
   const [viewport,setViewport]=useState(INITIAL);
   const [notice,setNotice]=useState('Select a country on the map.');
   const [practice,setPractice]=useState(false);
@@ -88,7 +87,8 @@ export function GeoLab(){
     window.addEventListener('storage',sync);
     return ()=>window.removeEventListener('storage',sync);
   },[]);
-  const drag=useRef<null|{x:number;y:number;origin:typeof INITIAL}>(null);
+  const drag = useRef<{id:number; x:number; y:number; origin:typeof INITIAL; target:Element} | null>(null);
+  const didPan = useRef(false);
   const revealRef = useRef<HTMLElement>(null);
   const nextPromptRef = useRef<HTMLHeadingElement>(null);
   const completeRef = useRef<HTMLElement>(null);
@@ -141,7 +141,6 @@ export function GeoLab(){
       setHintRound(readHint(today));
       setPractice(false);
       setViewport(INITIAL);
-      setMode('select');
       setNotice('A new local date has opened.');
     };
     const timer = window.setInterval(refresh, 15_000);
@@ -183,16 +182,48 @@ export function GeoLab(){
   });
   const outcome=(code:string):Outcome|undefined => revealed&&result ? result.stateByCode[code] : undefined;
   const select=(code:string)=>{
-    if(mode!=='select'||revealed||!eligible.has(code))return;
+    if(revealed||!eligible.has(code))return;
     dispatch({type:'TOGGLE',code});setNotice(`${data.roster[code].name} ${claimed.has(code)?'removed':'claimed'}.`);
   };
   const zoom=(factor:number)=>setViewport(prev=>{
     const width=Math.min(WIDTH,Math.max(WIDTH/5,prev.width/factor)),height=width*HEIGHT/WIDTH;
     return {width,height,x:Math.min(WIDTH-width,Math.max(0,prev.x+(prev.width-width)/2)),y:Math.min(HEIGHT-height,Math.max(0,prev.y+(prev.height-height)/2))};
   });
-  const pointerDown=(e:ReactPointerEvent<SVGSVGElement>)=>{if(mode!=='move')return;drag.current={x:e.clientX,y:e.clientY,origin:viewport};e.currentTarget.setPointerCapture(e.pointerId);e.preventDefault()};
-  const pointerMove=(e:ReactPointerEvent<SVGSVGElement>)=>{const d=drag.current;if(mode!=='move'||!d)return;const rect=e.currentTarget.getBoundingClientRect();const dx=(e.clientX-d.x)*d.origin.width/rect.width,dy=(e.clientY-d.y)*d.origin.height/rect.height;setViewport({...d.origin,x:Math.min(WIDTH-d.origin.width,Math.max(0,d.origin.x-dx)),y:Math.min(HEIGHT-d.origin.height,Math.max(0,d.origin.y-dy))})};
-  const advance=()=>{pendingFocus.current='next';dispatch({type:'NEXT'});setViewport(INITIAL);setMode('select');setNotice('Next round opened.');};
+  const pointerDown = (event: ReactPointerEvent<SVGSVGElement>) => {
+    if (!event.isPrimary || event.button !== 0) return;
+    didPan.current = false;
+    drag.current = {id:event.pointerId, x:event.clientX, y:event.clientY, origin:viewport, target:event.target as Element};
+    // Capture on the original country or marker so a tap retains its native click target.
+    (event.target as Element).setPointerCapture(event.pointerId);
+  };
+  const pointerMove = (event: ReactPointerEvent<SVGSVGElement>) => {
+    const gesture = drag.current;
+    if (!gesture || event.pointerId !== gesture.id) return;
+    const dx = event.clientX - gesture.x;
+    const dy = event.clientY - gesture.y;
+    if (!didPan.current && Math.hypot(dx,dy) < PAN_THRESHOLD) return;
+    didPan.current = true;
+    const rect = event.currentTarget.getBoundingClientRect();
+    const {origin} = gesture;
+    setViewport({...origin,
+      x: Math.min(WIDTH-origin.width, Math.max(0,origin.x-dx*origin.width/rect.width)),
+      y: Math.min(HEIGHT-origin.height, Math.max(0,origin.y-dy*origin.height/rect.height)),
+    });
+  };
+  const pointerUp = (event: ReactPointerEvent<SVGSVGElement>) => {
+    const gesture = drag.current;
+    if (!gesture || gesture.id !== event.pointerId) return;
+    drag.current = null;
+    if (revealed || didPan.current || Math.hypot(event.clientX-gesture.x,event.clientY-gesture.y)>=PAN_THRESHOLD) return;
+    const place = gesture.target.closest('[data-marker-code],[data-country]');
+    const code = place?.getAttribute('data-marker-code') || place?.getAttribute('data-code');
+    if (code && eligible.has(code)) select(code);
+    else if (place) setNotice(`${place.getAttribute('data-country')} is outside this puzzle’s playable map.`);
+  };
+  const endGesture = (event: ReactPointerEvent<SVGSVGElement>) => {
+    if (event.pointerId === drag.current?.id) drag.current = null;
+  };
+  const advance=()=>{pendingFocus.current='next';dispatch({type:'NEXT'});setViewport(INITIAL);setNotice('Next round opened.');};
   const nextPracticeDay = practiceRound===5
     ? content.editions[(content.editions.findIndex(item=>item.id===edition.id)+1)%content.editions.length].day
     : edition.day;
@@ -206,7 +237,7 @@ export function GeoLab(){
       <span className="mono">{ARCHIVE_DAY||practice?'PRACTICE / COMPLETE':'LOCAL DAILY TEST / COMPLETE'}</span><h2 className="display">THE LINES <em>YOU FOUND.</em></h2><strong className="pilot-total">{total}<small> / 5000</small></strong>
       <p>{ARCHIVE_DAY||practice?'Five rounds complete. Archive and practice scores are not saved.':'Five rounds complete. Your atlas plate is stored locally when browser saving is available.'}</p>
       <ol>{run.results.map((r,i)=><li key={i}>PLATE {String(i+1).padStart(2,'0')} <strong>{r?.score ?? 0} / 1000</strong>{r?.skipped?' · SKIPPED':''}</li>)}</ol>
-      <a className="stage11-atlas-link" href="#/atlas">OPEN YOUR PERSONAL ATLAS →</a><button onClick={()=>{pendingFocus.current='next';setPractice(true);setRun(initialRun(rounds));setViewport(INITIAL);setMode('select');setNotice('Unsaved practice restarted.')}}>PRACTICE AGAIN — UNSAVED ↺</button>
+      <a className="stage11-atlas-link" href="#/atlas">OPEN YOUR PERSONAL ATLAS →</a><button onClick={()=>{pendingFocus.current='next';setPractice(true);setRun(initialRun(rounds));setViewport(INITIAL);setNotice('Unsaved practice restarted.')}}>PRACTICE AGAIN — UNSAVED ↺</button>
     </section>:<div className="geo-main">
       <div className="geo-instrument">
         <div className="stage12-moodstrip" aria-hidden="true"/>
@@ -215,11 +246,15 @@ export function GeoLab(){
         {round.prompt.includes('CLDR') && <p className="term-note">CLDR is the Unicode Common Locale Data Repository, a collection of language and regional conventions.{round.prompt.includes('de facto') && ' De facto official means a language serves an official role in practice.'}</p>}
         {round.prompt.includes('km²') && <p className="term-note">Area is shown in square kilometres (km²), then square miles (mi²).</p>}
         <div className="geo-map-frame">
-          <svg className={`geo-canvas geo-canvas--${mode} ${revealed?'geo-canvas--revealed':''}`} viewBox={`${viewport.x} ${viewport.y} ${viewport.width} ${viewport.height}`} xmlns="http://www.w3.org/2000/svg" aria-label="World map. Tab to a country and press Enter or Space to claim it." onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={()=>drag.current=null} onPointerCancel={()=>drag.current=null}>
+          <svg className={`geo-canvas ${revealed?'geo-canvas--revealed':''}`} viewBox={`${viewport.x} ${viewport.y} ${viewport.width} ${viewport.height}`} xmlns="http://www.w3.org/2000/svg" aria-label="World map. Tab to a country and press Enter or Space to claim it." onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={pointerUp} onPointerCancel={endGesture} onLostPointerCapture={endGesture}
+            onClickCapture={event=>{
+              // Pointer taps are handled on release. Keep assistive-technology clicks available.
+              if (event.detail > 0) event.stopPropagation();
+            }}>
             <rect width={WIDTH} height={HEIGHT} fill="#173E85"/>
-            {data.features.map(f=>{const code=byFeatureId.get(f.id),ok=Boolean(code&&eligible.has(code)),status=code?outcome(code):undefined;return <path key={f.id} data-code={code??''} data-country={f.name} data-feature-id={f.id} d={f.path} fillRule="evenodd" className={`geo-country ${ok?'geo-country--eligible':'geo-country--context'} ${shortlist && code && !shortlist.has(code)?'hint-excluded':''} ${code&&claimed.has(code)?'geo-country--selected':''} ${status?'geo-country--'+status:''}`} onClick={!revealed&&mode==='select'?()=>{if(ok&&code)select(code);else setNotice(`${f.name} is outside this puzzle’s playable map.`);}:undefined} role={ok?'button':undefined} tabIndex={ok?0:undefined} aria-hidden={!ok || undefined}
+            {data.features.map(f=>{const code=byFeatureId.get(f.id),ok=Boolean(code&&eligible.has(code)),status=code?outcome(code):undefined;return <path key={f.id} data-code={code??''} data-country={f.name} data-feature-id={f.id} d={f.path} fillRule="evenodd" className={`geo-country ${ok?'geo-country--eligible':'geo-country--context'} ${shortlist && code && !shortlist.has(code)?'hint-excluded':''} ${code&&claimed.has(code)?'geo-country--selected':''} ${status?'geo-country--'+status:''}`} onClick={!revealed?()=>{if(ok&&code)select(code);else setNotice(`${f.name} is outside this puzzle’s playable map.`);}:undefined} role={ok?'button':undefined} tabIndex={ok?0:undefined} aria-hidden={!ok || undefined}
               aria-label={ok&&code?data.roster[code].name:undefined} aria-pressed={ok&&code?claimed.has(code):undefined}
-              aria-disabled={ok?(revealed||mode==='move'):undefined}
+              aria-disabled={ok?revealed:undefined}
               aria-description={status?labels[status]:shortlist && code && !shortlist.has(code)?'Ruled out by hint':undefined}
               onKeyDown={ok&&code?event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();select(code);}}:undefined}><title>{ok&&code?`${data.roster[code].name} — ${revealed&&status?labels[status]:claimed.has(code)?'claimed':'not claimed'}`:f.name}</title></path>})}
             {ordered.map(code=>{
@@ -246,8 +281,8 @@ export function GeoLab(){
           </svg>
           <div className="geo-legend mono">{revealed?'✓ HIT · × EXTRA · ○ MISSED':'✓ CLAIMED'}<span><i className="geo-key geo-key--disputed"/>DISPUTED BOUNDARY</span></div>
         </div>
-        <div className="geo-toolbar"><div className="geo-mode" role="group" aria-label="Map interaction mode"><button className={mode==='select'?'active':''} onClick={()=>setMode('select')} aria-pressed={mode==='select'}>SELECT</button><button className={mode==='move'?'active':''} onClick={()=>setMode('move')} aria-pressed={mode==='move'}>MOVE</button></div><div className="geo-zoom" role="group" aria-label="Map zoom"><button onClick={()=>zoom(1.8)} aria-label="Zoom in">+</button><button onClick={()=>zoom(1/1.8)} aria-label="Zoom out">−</button><button onClick={()=>setViewport(INITIAL)} aria-label="Reset map">⟲</button></div></div>
-        <p className="geo-hint mono">{revealed?'LOCKED / EXPLORE THE RESULT':'TAP A COUNTRY OR TAB TO IT AND PRESS ENTER · MOVE TO PAN'}</p>
+        <div className="geo-toolbar"><div className="geo-zoom" role="group" aria-label="Map zoom"><button onClick={()=>zoom(1.8)} aria-label="Zoom in">+</button><button onClick={()=>zoom(1/1.8)} aria-label="Zoom out">−</button><button onClick={()=>setViewport(INITIAL)} aria-label="Reset map">⟲</button></div></div>
+        <p className="geo-hint mono">{revealed?'LOCKED / EXPLORE THE RESULT':'TAP TO CLAIM · ZOOM IN AND DRAG TO EXPLORE · ENTER TO CLAIM WITH THE KEYBOARD'}</p>
       </div>
       <div className="geo-roster-panel">
         <div className="geo-count"><strong>{run.claims.length}<span>/{round.eligible.length}</span></strong><span className="mono">{revealed?'CLAIMS LOCKED':'PLACES CLAIMED'}</span></div>

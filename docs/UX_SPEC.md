@@ -47,13 +47,13 @@ The main game intentionally uses **no timer** and has no covert second answer. T
 
 ## 4. Input mechanics and interaction semantics
 
-**SELECT mode:** the explicit default. Each eligible marker is a 44px button with accessible name including code, territory label and selected/result state. Tap/Enter/Space toggles its claim, and the same `Set` of selected codes drives the mirrored **candidate list** (`min-height:47px` controls), count, lock availability and feedback. While choosing, no truth colour appears.
+Tap or click a playable country or its marker to toggle a claim. Keyboard players can focus a country and press Enter or Space. The country’s pressed state, claim count and lock button reflect that choice.
 
-**MOVE mode:** makes map pins inert while map gestures operate. Drag updates translated view; a two-pointer pinch updates zoom; plus/minus buttons operate for keyboard and alternative input. RESET returns to 100%. The list can continue to select places even when Move mode is active (explicit alternative). **Map gestures never modify claims.** `touch-action:none` is applied in Move mode, while Select mode allows normal page scrolling.
+Drag the map with a mouse or one finger to pan within the zoomed view. Movement of six CSS pixels starts a drag, even if the pointer later returns to its starting point. The zoom buttons change the scale and Reset restores the world view. The map also supports panning while inspecting locked results.
 
-**Undo:** reverts the latest toggle and restores a cleared set too. **Clear:** is intentionally undoable. **Lock:** disabled for empty selections. **Skip:** remains available when zero are selected and commits a 0-point result. **Help:** scoring details modal, Escape exit and keyboard focus trap while open. **Results:** map pins and list buttons disabled; no accidental second attempt.
+**Undo:** reverts the latest toggle and restores a cleared set too. **Clear:** is intentionally undoable. **Lock:** disabled for empty selections. **Skip:** remains available when zero are selected and commits a 0-point result. **Help:** scoring details modal, Escape exit and keyboard focus trap while open. **Results:** country claims locked; no accidental second attempt.
 
-**Microterritories:** when actual geography is integrated, the list is a mandatory alternative to polygon hits. Current schematic pins are not a substitute for geographically faithful geometry, and their 44px layout has not established usability of dense real map areas.
+**Microterritories:** Small countries have offset markers where needed. The marker and the country polygon toggle the same claim.
 
 ## 5. Visual system applied
 

@@ -72,8 +72,13 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
   const roster = (code: string) => page.locator(`path.geo-country[role=button][data-code="${code}"]`);
   await marker('SG').click();
   await expect(roster('SG')).toHaveAttribute('aria-pressed', 'true');
-  await page.getByRole('button', { name: 'MOVE', exact: true }).click();
-  await marker('SG').click();
+  const pin = await marker('SG').boundingBox();
+  const x = pin!.x + pin!.width/2, y = pin!.y + pin!.height/2;
+  await page.mouse.move(x,y);
+  await page.mouse.down();
+  await page.mouse.move(x+20,y+10,{steps:4});
+  await page.mouse.move(x,y,{steps:4});
+  await page.mouse.up();
   await expect(roster('SG')).toHaveAttribute('aria-pressed', 'true');
 
   await page.getByRole('button', { name: /lock the map/i }).click();
@@ -228,4 +233,45 @@ test('cover fits a narrow preview embedded in a wider browser', async ({ page })
     }).map(node=>node.className),width);
     expect(clipped).toEqual([]);
   }
+});
+
+test('one-finger drag pans a zoomed map without claiming the country underneath', async ({page,context})=>{
+  await page.goto('/#/daily');
+  await page.getByRole('button',{name:'Zoom in'}).click();
+  const map=page.locator('.geo-canvas');
+  await map.scrollIntoViewIfNeeded();
+  const before=await map.getAttribute('viewBox');
+  const findCountryPoint=()=>map.evaluate(svg=>{
+    const rect=svg.getBoundingClientRect();
+    for(let y=rect.top+10;y<rect.bottom-20;y+=5){
+      for(let x=rect.left+10;x<rect.right-40;x+=5){
+        const target=document.elementFromPoint(x,y);
+        const interior = [[-6,0],[6,0],[0,-6],[0,6]].every(([dx,dy])=>
+          document.elementFromPoint(x+dx,y+dy)===target);
+        if(interior && target?.matches('.geo-country--eligible'))return {x,y,code:target.getAttribute('data-code')};
+      }
+    }
+    throw Error('No playable country in viewport');
+  });
+  let point=await findCountryPoint();
+  const session=await context.newCDPSession(page);
+  const touch=(type:'touchStart'|'touchMove'|'touchEnd',offset=0)=>session.send('Input.dispatchTouchEvent',{
+    type,touchPoints:type==='touchEnd'?[]:[{x:point.x+offset,y:point.y}],
+  });
+  await touch('touchStart');
+  await touch('touchEnd');
+  const country=map.locator(`path[data-code="${point.code}"]`);
+  await expect(country).toHaveAttribute('aria-pressed','true');
+  await touch('touchStart');
+  await touch('touchMove',32);
+  await touch('touchEnd');
+  await expect(map).not.toHaveAttribute('viewBox',before!);
+  await expect(map.locator('[aria-pressed=true]')).toHaveCount(1);
+  await expect(country).toHaveAttribute('aria-pressed','true');
+  point=await findCountryPoint();
+  const nextCountry=map.locator(`path[data-code="${point.code}"]`);
+  const wasClaimed=await nextCountry.getAttribute('aria-pressed');
+  await touch('touchStart');
+  await touch('touchEnd');
+  await expect(nextCountry).toHaveAttribute('aria-pressed',wasClaimed==='true'?'false':'true');
 });
