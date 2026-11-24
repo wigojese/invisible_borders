@@ -21,3 +21,22 @@
   .hero-topline { flex-wrap: wrap; }
   .hero-bottom { padding-bottom: 22px; }
 }
+
+#root { container-type:inline-size; width:100%; min-width:0; }
+body { min-width:0; }
+@container (max-width: 600px) {
+  .site-shell { width:100%; }
+  .site-header { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; padding:10px 14px; }
+  .main-nav { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); width:100%; margin:0; gap:2px; }
+  .main-nav a { white-space:normal; overflow-wrap:anywhere; font-size:11px; }
+  .hero-type { padding:22px 16px 0; }
+  .hero-word { font-size:14cqi; }
+  .hero-word--second { align-self:flex-start; margin-left:12%; }
+  .hero-art-window:has(.stage12-world-art) { margin:14px 18px; transform:none; box-shadow:4px 5px var(--ink); }
+  .stage12-world-art {object-fit:contain}
+  .hero-bottom { display:grid;grid-template-columns:minmax(0,1fr);padding:0 18px 23px;gap:12px; }
+  .play-button { width:100%;min-width:0;transform:none; }
+  .hero-topline {flex-wrap:wrap}
+  .fine-rule {white-space:normal}
+  .top-version,.nav-number {display:none}
+}

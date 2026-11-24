@@ -720,7 +720,7 @@
     {
       "id": "field-2026-11-24-4-v1",
       "topic": "area",
-      "prompt": "Which places cover more than five million square kilometres?",
+      "prompt": "Which places cover more than 5,000,000 km² (about 1,930,511 mi²)?",
       "eligible": [
         "AE",
         "AF",
@@ -764,7 +764,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Australia (7,692,024 km²); Brazil (8,515,767 km²); Canada (9,984,670 km²); China (9,706,961 km²); United States (9,372,610 km²).",
+        "explanation": "Australia (7,692,024 km² (about 2,969,907 mi²)); Brazil (8,515,767 km² (about 3,287,956 mi²)); Canada (9,984,670 km² (about 3,855,103 mi²)); China (9,706,961 km² (about 3,747,879 mi²)); United States (9,372,610 km² (about 3,618,785 mi²)).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -822,7 +822,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Canada (en, fr); Switzerland (de, gsw, fr, it); Algeria (ar, fr); France (fr).",
+        "explanation": "Canada (English, French); Switzerland (German, Swiss German, French, Italian); Algeria (Arabic, French); France (French).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -1173,7 +1173,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Brazil (pt).",
+        "explanation": "Brazil (Portuguese).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -1229,7 +1229,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Afghanistan (IRN, PAK, TKM, UZB, TJK, CHN); India (BGD, BTN, MMR, CHN, NPL, PAK).",
+        "explanation": "Afghanistan (Iran, Pakistan, Turkmenistan, Uzbekistan, Tajikistan, China); India (Bangladesh, Bhutan, Myanmar, China, Nepal, Pakistan).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -1244,7 +1244,7 @@
     {
       "id": "field-2026-11-26-3-v1",
       "topic": "area",
-      "prompt": "Which places would fit inside 20,000 square kilometres?",
+      "prompt": "Which places would fit inside 20,000 km² (about 7,722 mi²)?",
       "eligible": [
         "AE",
         "AF",
@@ -1287,7 +1287,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Bahrain (765 km²); Kuwait (17,818 km²); Qatar (11,586 km²); Singapore (710 km²).",
+        "explanation": "Bahrain (765 km² (about 295 mi²)); Kuwait (17,818 km² (about 6,880 mi²)); Qatar (11,586 km² (about 4,473 mi²)); Singapore (710 km² (about 274 mi²)).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -1578,7 +1578,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Switzerland (de, gsw, fr, it); Germany (de).",
+        "explanation": "Switzerland (German, Swiss German, French, Italian); Germany (German).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -1635,7 +1635,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Switzerland (AUT, FRA, ITA, LIE, DEU); Germany (AUT, BEL, CZE, DNK, FRA, LUX, NLD, POL, CHE); Italy (AUT, FRA, SMR, SVN, CHE, VAT).",
+        "explanation": "Switzerland (Austria, France, Italy, Liechtenstein, Germany); Germany (Austria, Belgium, Czechia, Denmark, France, Luxembourg, Netherlands, Poland, Switzerland); Italy (Austria, France, San Marino, Slovenia, Switzerland, Vatican City).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -1931,7 +1931,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "United Arab Emirates (OMN, SAU); Iraq (IRN, JOR, KWT, SAU, SYR, TUR); Jordan (IRQ, ISR, PSE, SAU, SYR); Kuwait (IRQ, SAU); Qatar (SAU).",
+        "explanation": "United Arab Emirates (Oman, Saudi Arabia); Iraq (Iran, Jordan, Kuwait, Saudi Arabia, Syria, Türkiye); Jordan (Iraq, Israel, Palestine, Saudi Arabia, Syria); Kuwait (Iraq, Saudi Arabia); Qatar (Saudi Arabia).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -1946,7 +1946,7 @@
     {
       "id": "field-2026-11-28-5-v1",
       "topic": "area",
-      "prompt": "Which places measure between one and two million square kilometres?",
+      "prompt": "Which places measure 1–2 million km² (about 386,102–772,204 mi²)?",
       "eligible": [
         "AE",
         "AF",
@@ -1988,7 +1988,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Egypt (1,002,450 km²); Iran (1,648,195 km²); Mexico (1,964,375 km²).",
+        "explanation": "Egypt (1,002,450 km² (about 387,048 mi²)); Iran (1,648,195 km² (about 636,372 mi²)); Mexico (1,964,375 km² (about 758,449 mi²)).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -2044,7 +2044,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Spain (es); Mexico (es).",
+        "explanation": "Spain (Spanish); Mexico (Spanish).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -2159,7 +2159,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Brazil (ARG, BOL, COL, GUF, GUY, PRY, PER, SUR, URY, VEN); China (AFG, BTN, MMR, HKG, IND, KAZ, NPL, PRK, KGZ, LAO, MAC, MNG, PAK, RUS, TJK, VNM); Germany (AUT, BEL, CZE, DNK, FRA, LUX, NLD, POL, CHE); France (AND, BEL, DEU, ITA, LUX, MCO, ESP, CHE).",
+        "explanation": "Brazil (Argentina, Bolivia, Colombia, French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela); China (Afghanistan, Bhutan, Myanmar, Hong Kong, India, Kazakhstan, Nepal, North Korea, Kyrgyzstan, Laos, Macau, Mongolia, Pakistan, Russia, Tajikistan, Vietnam); Germany (Austria, Belgium, Czechia, Denmark, France, Luxembourg, Netherlands, Poland, Switzerland); France (Andorra, Belgium, Germany, Italy, Luxembourg, Monaco, Spain, Switzerland).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -2347,7 +2347,7 @@
     {
       "id": "field-2026-11-30-2-v1",
       "topic": "area",
-      "prompt": "Which places cover less than 100,000 but more than 30,000 square kilometres?",
+      "prompt": "Which places cover between 30,000 and 100,000 km² (about 11,583–38,610 mi²)?",
       "eligible": [
         "AE",
         "AF",
@@ -2390,7 +2390,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "United Arab Emirates (83,600 km²); Switzerland (41,284 km²); Georgia (69,700 km²); Jordan (89,342 km²).",
+        "explanation": "United Arab Emirates (83,600 km² (about 32,278 mi²)); Switzerland (41,284 km² (about 15,940 mi²)); Georgia (69,700 km² (about 26,911 mi²)); Jordan (89,342 km² (about 34,495 mi²)).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -2446,7 +2446,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Switzerland (de, gsw, fr, it); Singapore (en, zh, ms, ta).",
+        "explanation": "Switzerland (German, Swiss German, French, Italian); Singapore (English, Chinese, Malay, Tamil).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -2503,7 +2503,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Switzerland (AUT, FRA, ITA, LIE, DEU); France (AND, BEL, DEU, ITA, LUX, MCO, ESP, CHE); Poland (BLR, CZE, DEU, LTU, RUS, SVK, UKR).",
+        "explanation": "Switzerland (Austria, France, Italy, Liechtenstein, Germany); France (Andorra, Belgium, Germany, Italy, Luxembourg, Monaco, Spain, Switzerland); Poland (Belarus, Czechia, Germany, Lithuania, Russia, Slovakia, Ukraine).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -2733,7 +2733,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "United Arab Emirates (OMN, SAU); Kuwait (IRQ, SAU); Sweden (FIN, NOR); United States (CAN, MEX).",
+        "explanation": "United Arab Emirates (Oman, Saudi Arabia); Kuwait (Iraq, Saudi Arabia); Sweden (Finland, Norway); United States (Canada, Mexico).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -2912,7 +2912,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Australia (en); Canada (en, fr); United Kingdom (en); India (hi, en); New Zealand (en, mi); Singapore (en, zh, ms, ta); United States (en).",
+        "explanation": "Australia (English); Canada (English, French); United Kingdom (English); India (Hindi, English); New Zealand (English, Māori); Singapore (English, Chinese, Malay, Tamil); United States (English).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -3088,7 +3088,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Iran (AFG, ARM, AZE, IRQ, PAK, TUR, TKM); Jordan (IRQ, ISR, PSE, SAU, SYR); Kuwait (IRQ, SAU); Saudi Arabia (IRQ, JOR, KWT, OMN, QAT, ARE, YEM).",
+        "explanation": "Iran (Afghanistan, Armenia, Azerbaijan, Iraq, Pakistan, Türkiye, Turkmenistan); Jordan (Iraq, Israel, Palestine, Saudi Arabia, Syria); Kuwait (Iraq, Saudi Arabia); Saudi Arabia (Iraq, Jordan, Kuwait, Oman, Qatar, United Arab Emirates, Yemen).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -3163,7 +3163,7 @@
     {
       "id": "field-2026-12-03-1-v1",
       "topic": "area",
-      "prompt": "Which places cover between 300,000 and 500,000 square kilometres?",
+      "prompt": "Which places cover between 300,000 and 500,000 km² (about 115,831–193,051 mi²)?",
       "eligible": [
         "AE",
         "AF",
@@ -3208,7 +3208,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Germany (357,114 km²); Iraq (438,317 km²); Italy (301,336 km²); Japan (377,930 km²); Poland (312,679 km²); Sweden (450,295 km²).",
+        "explanation": "Germany (357,114 km² (about 137,882 mi²)); Iraq (438,317 km² (about 169,235 mi²)); Italy (301,336 km² (about 116,346 mi²)); Japan (377,930 km² (about 145,920 mi²)); Poland (312,679 km² (about 120,726 mi²)); Sweden (450,295 km² (about 173,860 mi²)).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {
@@ -3379,7 +3379,7 @@
       ],
       "editorial": {
         "revealHeadline": "On this map",
-        "explanation": "Switzerland (AUT, FRA, ITA, LIE, DEU); Germany (AUT, BEL, CZE, DNK, FRA, LUX, NLD, POL, CHE); Spain (AND, FRA, GIB, PRT, MAR); Italy (AUT, FRA, SMR, SVN, CHE, VAT).",
+        "explanation": "Switzerland (Austria, France, Italy, Liechtenstein, Germany); Germany (Austria, Belgium, Czechia, Denmark, France, Luxembourg, Netherlands, Poland, Switzerland); Spain (Andorra, France, Gibraltar, Portugal, Morocco); Italy (Austria, France, San Marino, Slovenia, Switzerland, Vatican City).",
         "scopeNotice": "Matches are scored across the 32 playable countries.",
         "uncertaintyLabel": "Country records follow the dated source snapshot. Independent editorial review is pending.",
         "provenance": {

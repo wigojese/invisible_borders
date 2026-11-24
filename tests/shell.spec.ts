@@ -14,24 +14,22 @@ test('opening screen routes to the real five-round pilot, with release disclaime
   await expect(page.getByRole('heading', { name: /daily expedition/i })).toBeVisible();
   await page.getByText('Map and sources', {exact:true}).click();
   await expect(page.getByText(/five-round pre-release pilot/i)).toBeVisible();
-  await expect(page.locator('.geo-roster-item')).toHaveCount(0);
-  await page.getByRole('button',{name:/country list/i}).click();
-  await expect(page.locator('.geo-roster-item')).toHaveCount(32);
+  await expect(page.getByRole('button',{name:/country list/i})).toHaveCount(0);
+  await expect(page.locator('path.geo-country[role=button]')).toHaveCount(32);
 });
 
 test('claiming, locking, navigating, and recovering from reload', async ({ page }) => {
   await page.goto('/#/daily');
-  await page.getByRole('button',{name:/country list/i}).click();
-  const first = page.locator('.geo-roster-item').first();
+  const first = page.locator('path.geo-country[role=button]').first();
   await expect(first).toBeVisible();
-  await first.click();
+  await first.focus();
+  await first.press('Enter');
   await expect(first).toHaveAttribute('aria-pressed', 'true');
   await page.reload();
-  await page.getByRole('button',{name:/country list/i}).click();
-  await expect(page.locator('.geo-roster-item').first()).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('path.geo-country[role=button]').first()).toHaveAttribute('aria-pressed', 'true');
   await page.getByRole('button', { name: /lock the map/i }).click();
   await expect(page.getByRole('region', { name: 'Answer reveal' })).toBeVisible();
-  await expect(page.locator('.geo-roster-item').first()).toBeDisabled();
+  await expect(page.locator('path.geo-country[role=button]').first()).toBeDisabled();
   await page.reload();
   await expect(page.getByRole('region', { name: 'Answer reveal' })).toBeVisible();
   await page.getByRole('button', { name: /next round/i }).click();
@@ -60,7 +58,6 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/#/daily');
   await page.getByText('Map and sources',{exact:true}).click();
-  await page.getByRole('button',{name:/country list/i}).click();
   await expect(page.getByRole('note')).toContainText('Natural Earth 1:50m');
   await expect(page.locator('path.geo-country')).toHaveCount(248);
 
@@ -72,7 +69,7 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
   const singapore = page.locator('path.geo-country[data-code="SG"]');
   await expect(singapore).toHaveAttribute('d', /^M.*Z$/);
   const marker = (code: string) => page.locator(`[data-marker-code="${code}"] circle`);
-  const roster = (code: string) => page.locator(`button.geo-roster-item[data-code="${code}"]`);
+  const roster = (code: string) => page.locator(`path.geo-country[role=button][data-code="${code}"]`);
   await marker('SG').click();
   await expect(roster('SG')).toHaveAttribute('aria-pressed', 'true');
   await page.getByRole('button', { name: 'MOVE', exact: true }).click();
@@ -83,7 +80,6 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
   await expect(roster('SG')).toBeDisabled();
   await page.getByRole('button', { name: /next round/i }).click();
   await expect(page.getByText('ROUND 2 / 5')).toBeVisible();
-  await page.getByRole('button',{name:/country list/i}).click();
   await marker('BH').click();
   await marker('QA').click();
   await expect(roster('BH')).toHaveAttribute('aria-pressed', 'true');
@@ -93,7 +89,6 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
 test('overseas map units never claim the parent and disputes do not intercept clicks', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto('/#/daily');
-  await page.getByRole('button',{name:/country list/i}).click();
   const map = page.locator('.geo-canvas');
   await expect(map.locator('.geo-disputed path')).toHaveCount(34);
   await expect(map.locator('.geo-disputed')).toHaveCSS('pointer-events', 'none');
@@ -108,7 +103,7 @@ test('overseas map units never claim the parent and disputes do not intercept cl
 
   await map.scrollIntoViewIfNeeded();
   for (const [outside, region, selectable] of [['GUF', 'FR', 'FXX'], ['TKL', 'NZ', 'NZL']]) {
-    const roster = page.locator(`button.geo-roster-item[data-code="${region}"]`);
+    const roster = page.locator(`path.geo-country[role=button][data-code="${region}"]`);
     const pointAt = async (id: string) => {
       const point = data.features.find((item: { id: string }) => item.id === id).point;
       return map.evaluate((svg: SVGSVGElement, [x, y]: [number, number]) => {
@@ -132,12 +127,10 @@ test('local dates rotate the preview, preserve progress, and let past editions p
   await page.clock.setFixedTime(new Date(2026, 10, 25, 0, 1));
   await page.evaluate(() => window.dispatchEvent(new Event('focus')));
   await expect(page.getByRole('heading', { name: /are landlocked/ })).toBeVisible();
-  await page.getByRole('button',{name:/country list/i}).click();
-  await expect(page.locator('.geo-roster-item')).toHaveCount(32);
-  await page.locator('button.geo-roster-item[data-code="US"]').click();
+  await expect(page.locator('path.geo-country[role=button]')).toHaveCount(32);
+  await page.locator('path.geo-country[data-code="US"]').press('Enter');
   await page.reload();
-  await page.getByRole('button',{name:/country list/i}).click();
-  await expect(page.locator('button.geo-roster-item[data-code="US"]')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('path.geo-country[role=button][data-code="US"]')).toHaveAttribute('aria-pressed', 'true');
 
   async function skipFive() {
     for (let step = 0; step < 5; step++) {
@@ -152,15 +145,14 @@ test('local dates rotate the preview, preserve progress, and let past editions p
   await page.clock.setFixedTime(new Date(2026, 10, 26, 12));
   await page.goto('/#/daily');
   await expect(page.getByRole('heading', { name: /list Portuguese/ })).toBeVisible();
-  await page.getByRole('button',{name:/country list/i}).click();
-  await expect(page.locator('button.geo-roster-item[data-code="US"]')).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('path.geo-country[role=button][data-code="US"]')).toHaveAttribute('aria-pressed', 'false');
 
   await page.clock.setFixedTime(new Date(2026, 11, 4, 12));
   await page.evaluate(() => window.dispatchEvent(new Event('focus')));
   await expect(page.getByRole('heading', { name: 'NO EDITION FOR THIS DATE' })).toBeVisible();
-  await page.getByText('PREVIEW EDITION ARCHIVE', { exact: true }).click();
+  await page.getByText('Play any level · 10 days / 50 puzzles', { exact: true }).click();
   await page.getByRole('link', { name: '2026-11-24', exact: true }).click();
-  await expect(page.getByText(/ARCHIVE 2026-11-24 · NO SAVING/)).toBeVisible();
+  await expect(page.getByText(/PRACTICE · 2026-11-24 · NO SAVING/)).toBeVisible();
   await expect(page.getByRole('heading', { name: /no listed land neighbours/i })).toBeVisible();
   await skipFive();
   await page.getByRole('link', { name: /open your personal atlas/i }).click();
@@ -189,10 +181,51 @@ test('mobile cover keeps the title, artwork, copy and play button inside the scr
   for (const width of [320, 347, 375, 390, 430]) {
     await page.setViewportSize({ width, height: 800 });
     await page.goto('/');
-    for (const selector of ['.hero-word--first','.hero-word--second','.hero-art-window','.hero-copy','.play-button']) {
+    for (const selector of ['.main-nav a:last-child','.hero-topline span:last-child','.hero-word--first','.hero-word--second','.hero-art-window','.hero-copy','.play-button']) {
       const box = await page.locator(selector).boundingBox();
       expect(box!.x, selector).toBeGreaterThanOrEqual(0);
       expect(box!.x + box!.width, selector).toBeLessThanOrEqual(width);
     }
+  }
+});
+
+test('all fifty levels open directly for practice, including future dates', async ({ page })=>{
+  await page.goto('/#/daily');
+  await page.getByText('Play any level · 10 days / 50 puzzles').click();
+  const links=page.locator('.practice-days a[href*="round="]');
+  await expect(links).toHaveCount(50);
+  const options=await links.evaluateAll(nodes=>nodes.map(node=>({href:node.getAttribute('href')!,prompt:node.textContent!})));
+  for(const option of options){
+    await page.goto('/'+option.href);
+    await expect(page.locator('.geo-instrument h2')).toHaveText(option.prompt);
+  }
+  await page.getByRole('button',{name:/skip \/ reveal/i}).click();
+  await page.getByRole('link',{name:/next practice puzzle/i}).click();
+  await expect(page.locator('.geo-instrument h2')).toHaveText(options[0].prompt);
+  expect(await page.evaluate(()=>Object.keys(localStorage).filter(key=>key.includes('.progress.') && !key.includes('2026-11-24')))).toEqual([]);
+});
+
+test('every country has the same neutral fill before and after a claim and reveal', async ({ page })=>{
+  await page.goto('/#/daily');
+  const land=page.locator('.geo-country');
+  const assertNeutral=async()=>expect(await land.evaluateAll(paths=>[...new Set(paths.map(p=>getComputedStyle(p).fill))])).toEqual(['rgb(238, 238, 238)']);
+  await expect(land).toHaveCount(248);
+  await assertNeutral();
+  await page.getByRole('button',{name:'Canada',exact:true}).press('Enter');
+  await assertNeutral();
+  await page.getByRole('button',{name:/lock the map/i}).click();
+  await assertNeutral();
+});
+
+test('cover fits a narrow preview embedded in a wider browser', async ({ page })=>{
+  await page.setViewportSize({width:1024,height:900});
+  await page.goto('/');
+  for(const width of [280,320,347,356,390]){
+    await page.locator('#root').evaluate((node,w)=>{node.style.width=w+'px';},width);
+    const clipped=await page.locator('.main-nav a,.hero-word,.hero-copy,.hero-art-window,.play-button').evaluateAll((nodes,w)=>nodes.filter(node=>{
+      const box=node.getBoundingClientRect();
+      return box.left<0 || box.right>w;
+    }).map(node=>node.className),width);
+    expect(clipped).toEqual([]);
   }
 });

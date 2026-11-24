@@ -30,7 +30,7 @@ npm run release:verify-build
 
 ## Playtest revision — 24 November 2026
 
-The current local preview has ten consecutive full-map editions from 24 November through 3 December 2026. Each date contains five different topics. All 32 mapped countries are playable in each new round. One optional hint per browser and local date dims half the nonmatches in one round. Existing claims and the F0.7 calculation use the full playable map. The alphabetical country list provides keyboard and touch access. Past editions are available as unsaved practice.
+The current local preview has ten consecutive full-map editions from 24 November through 3 December 2026. Each date contains five different topics. All 32 mapped countries are playable in each new round. One optional hint per browser and local date marks half the nonmatches with a dashed outline in one round. Existing claims and the F0.7 calculation use the full playable map. Players use the neutral map with a pointer, touch, or keyboard. Every dated edition and each of its five puzzles is immediately accessible through the practice chooser. Practice does not write Daily checkpoints or Atlas scores.
 
 The three original editions described above retain their round data, date-only archive links and Atlas records. The archive also offers a link to resume an original same-day checkpoint. The revised editions use separate IDs.
 

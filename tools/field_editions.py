@@ -20,7 +20,7 @@ DAYS = [
         ("borders", "Which places have no listed land neighbours?", lambda v: not v),
         ("capital", "Which capitals begin with B?", lambda v: v.startswith("B")),
         ("currency", "Where could you spend a currency called a dollar?", lambda v: "dollar" in v.lower()),
-        ("area", "Which places cover more than five million square kilometres?", lambda v: v > 5_000_000),
+        ("area", "Which places cover more than 5,000,000 km² (about 1,930,511 mi²)?", lambda v: v > 5_000_000),
         ("languages", "Where does CLDR list French as official or de facto official?", lambda v: "fr" in v),
     ], [
         ("landlocked", "Which places are landlocked?", bool),
@@ -31,7 +31,7 @@ DAYS = [
     ], [
         ("languages", "Where does CLDR list Portuguese with official status?", lambda v: "pt" in v),
         ("borders", "Which places list a land border with China?", lambda v: "CHN" in v),
-        ("area", "Which places would fit inside 20,000 square kilometres?", lambda v: v < 20_000),
+        ("area", "Which places would fit inside 20,000 km² (about 7,722 mi²)?", lambda v: v < 20_000),
         ("capital", "Which capitals end in the letter A?", lambda v: v.lower().endswith("a")),
         ("currency", "Where is the currency called a dinar?", lambda v: "dinar" in v.lower()),
     ], [
@@ -45,7 +45,7 @@ DAYS = [
         ("subregion", "Which places belong to Western Asia?", lambda v: v == "Western Asia"),
         ("currency", "Where is the currency called a rial or riyal?", lambda v: any(s in v.lower() for s in ("rial", "riyal"))),
         ("borders", "Which places share a land border with Saudi Arabia?", lambda v: "SAU" in v),
-        ("area", "Which places measure between one and two million square kilometres?", lambda v: 1_000_000 < v < 2_000_000),
+        ("area", "Which places measure 1–2 million km² (about 386,102–772,204 mi²)?", lambda v: 1_000_000 < v < 2_000_000),
     ], [
         ("languages", "Where does CLDR list Spanish as official or de facto official?", lambda v: "es" in v),
         ("latitude", "Which country reference points lie south of the equator?", lambda v: v < 0),
@@ -54,7 +54,7 @@ DAYS = [
         ("capital", "Which capital names end in N?", lambda v: v.endswith("n")),
     ], [
         ("currency", "Where is the currency called a pound?", lambda v: "pound" in v.lower()),
-        ("area", "Which places cover less than 100,000 but more than 30,000 square kilometres?", lambda v: 30_000 < v < 100_000),
+        ("area", "Which places cover between 30,000 and 100,000 km² (about 11,583–38,610 mi²)?", lambda v: 30_000 < v < 100_000),
         ("languages", "Where does CLDR list at least three official or de facto official languages?", lambda v: len(v) >= 3),
         ("borders", "Which places share a land border with Germany?", lambda v: "DEU" in v),
         ("capital", "Which capitals begin with a vowel?", lambda v: v[0] in "AEIOU"),
@@ -71,7 +71,7 @@ DAYS = [
         ("borders", "Which places list a land border with Iraq?", lambda v: "IRQ" in v),
         ("capital", "Which capital names have exactly five letters?", lambda v: len(v) == 5),
     ], [
-        ("area", "Which places cover between 300,000 and 500,000 square kilometres?", lambda v: 300_000 < v < 500_000),
+        ("area", "Which places cover between 300,000 and 500,000 km² (about 115,831–193,051 mi²)?", lambda v: 300_000 < v < 500_000),
         ("calling", "Which international calling codes begin with +3?", lambda v: v.startswith("+3")),
         ("region", "Which places belong to Oceania?", lambda v: v == "Oceania"),
         ("borders", "Which places have a land border with France in Europe?", lambda v: "FRA" in v),
@@ -101,6 +101,10 @@ def build_fields(roster):
     if hashlib.sha256(raw).hexdigest() != DIGEST:
         raise ValueError("Countries snapshot checksum mismatch")
     countries = {r["cca2"]: r for r in json.loads(raw)}
+    border_names = {r["cca3"]: r["name"]["common"] for r in countries.values()}
+    language_names = {"ar":"Arabic","de":"German","en":"English","es":"Spanish","fr":"French",
+                      "gsw":"Swiss German","hi":"Hindi","it":"Italian","mi":"Māori","ms":"Malay",
+                      "pt":"Portuguese","ta":"Tamil","zh":"Chinese"}
     xml = ET.fromstring(checked_bytes()["supplementalData.xml"])
     cldr = json.loads((CLDR_SOURCE / "sources.json").read_bytes())
     languages = {row.get("type"): [entry.get("type") for entry in row
@@ -122,9 +126,10 @@ def build_fields(roster):
             for code in answers:
                 value = values[code]
                 if isinstance(value, list):
-                    value = ", ".join(value) or "no land neighbours"
+                    names = language_names if field == "languages" else border_names
+                    value = ", ".join(names[item] for item in value) or "no land neighbours"
                 elif field == "area":
-                    value = f"{value:,} km²"
+                    value = f"{value:,} km² (about {value / 2.589988110336:,.0f} mi²)"
                 elif field == "landlocked":
                     value = "landlocked"
                 examples.append(f"{roster[code]['name']} ({value})")

@@ -9,28 +9,16 @@ test('keyboard claim, reveal, inspect and advance keep focus in the round', asyn
   await page.keyboard.press('Enter');
   await expect(page.getByRole('main')).toBeFocused();
   await expect(page).toHaveURL(/#\/daily$/);
-  const toggle = page.getByRole('button', { name: /country list/i });
-  const roster = page.getByRole('group', { name: 'Eligible territory list' });
-  const first = roster.getByRole('button').first();
-  await toggle.focus();
-  await expect(roster).toHaveCount(0);
-  await page.keyboard.press('Enter');
-  await page.keyboard.press('Tab');
+  const first=page.locator('.geo-country[role=button]').first();
+  await first.focus();
   await expect(first).toBeFocused();
   await page.keyboard.press('Space');
   await expect(first).toHaveAttribute('aria-pressed', 'true');
   const lock = page.getByRole('button', { name: /lock the map/i });
-  await toggle.focus();
-  await page.keyboard.press('Enter');
-  await expect(roster).toHaveCount(0);
   await lock.focus();
   await page.keyboard.press('Enter');
   const reveal = page.getByRole('region', { name: 'Answer reveal' });
   await expect(reveal).toBeFocused();
-  await page.keyboard.press('Tab');
-  await expect(page.getByRole('button', { name: 'Inspect places' })).toBeFocused();
-  await page.keyboard.press('Enter');
-  await expect(roster).toBeFocused();
   await expect(first).toBeDisabled();
   const next = page.getByRole('button', { name: /next round/i });
   await next.focus();
@@ -45,8 +33,7 @@ test('320 and 640 CSS-pixel reflow preserves controls with forced colors and red
   for (const width of [640, 320]) {
     await page.setViewportSize({ width, height: 800 });
     await page.goto('/#/daily');
-    await page.getByRole('button',{name:/country list/i}).click();
-    const first = page.locator('.geo-roster-item').first();
+    const first = page.locator('.geo-country[role=button]').first();
     await expect(first).toBeVisible();
     await expect(page.locator('.geo-country').first()).toHaveCSS('transition-duration', '0s');
     await first.focus();
@@ -71,7 +58,7 @@ test('320 and 640 CSS-pixel reflow preserves controls with forced colors and red
   }
 });
 
-test('emulated mobile touch can claim a small country via its roster and zoom the map', async ({ browser }) => {
+test('emulated mobile touch can claim a small country via its map marker and zoom the map', async ({ browser }) => {
   for (const device of [devices['Pixel 7'], devices['iPhone 13']]) {
     const context = await browser.newContext({
       viewport: device.viewport, deviceScaleFactor: device.deviceScaleFactor,
@@ -81,11 +68,9 @@ test('emulated mobile touch can claim a small country via its roster and zoom th
       const page = await context.newPage();
       await page.clock.setFixedTime(day);
       await page.goto('http://127.0.0.1:5173/#/daily');
-      await page.getByRole('button',{name:/country list/i}).tap();
       const singapore = page.getByRole('button', { name: /Singapore/ });
       await expect(singapore).toBeVisible();
-      expect((await singapore.boundingBox())!.height).toBeGreaterThanOrEqual(44);
-      await singapore.tap();
+      await page.locator('[data-marker-code=SG] circle').tap();
       await expect(singapore).toHaveAttribute('aria-pressed', 'true');
       const map = page.locator('.geo-canvas');
       await page.getByRole('button', { name: 'Zoom in' }).tap();

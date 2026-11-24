@@ -83,3 +83,21 @@
 .geo-country.hint-excluded:not(.geo-country--selected) { fill:#cbc4ae; stroke-width:.65; }
 .geo-pin.hint-excluded:not(.geo-pin--selected) circle { fill:#cbc4ae; }
 .geolab.stage12 .geo-main { max-width:none; }
+
+/* Keep land neutral in every phase. Marks encode choices and outcomes. */
+.geolab.stage12 .geo-canvas .geo-country {
+  fill: #eee; stroke: #444; stroke-width: .65; opacity: 1;
+}
+.geolab.stage12 .geo-canvas .geo-country:focus-visible { outline: 3px solid black; stroke-width: 2; }
+.geolab.stage12 .geo-canvas .geo-country--selected { stroke-width: 2; }
+.geolab.stage12 .geo-canvas .hint-excluded,
+.geolab.stage12 .geo-canvas .geo-pin.hint-excluded circle { stroke-dasharray: 2 2; }
+.geolab.stage12 .geo-canvas .geo-pin circle {fill:#fff;stroke:#222}
+.geolab.stage12 .geo-canvas .geo-pin text {fill:#111}
+.result-symbol {fill:#111;stroke:white;stroke-width:2;paint-order:stroke;text-anchor:middle;dominant-baseline:middle;font:bold 14px sans-serif;pointer-events:none}
+.practice-days {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;padding:0;list-style:none}
+.practice-days ol {padding-left:24px}
+.practice-days a {display:inline-block;padding:5px;text-decoration:underline}
+.daily-mast + details {margin:10px 0}
+.term-note {font-size:14px;margin:0 0 10px}
+.geo-canvas--select .geo-country--context { pointer-events:auto; }
