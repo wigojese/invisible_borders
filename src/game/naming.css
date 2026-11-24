@@ -1,0 +1,10 @@
+.naming-card {max-width:48rem;background:var(--paper-light);border:4px solid var(--ink);box-shadow:5px 6px var(--coral);padding:clamp(16px,4vw,36px);margin:16px 0}
+.naming-card h2 {font-size:clamp(24px,4vw,42px);line-height:1.12;margin:16px 0}
+.naming-card p,.naming-card details {margin:14px 0}
+.naming-card button,.naming-card input {padding:10px 14px;font:inherit;border:2px solid var(--ink);min-height:44px}
+.naming-card button {background:var(--yellow);color:var(--ink);font-weight:bold}
+.naming-card form div {display:flex;flex-wrap:wrap;gap:6px}
+.naming-card input {min-width:0;flex:1 1 12rem;width:100%}
+.naming-card label {display:block;font-weight:bold}
+.naming-clock {font:bold 32px monospace}
+.naming a {text-decoration:underline}

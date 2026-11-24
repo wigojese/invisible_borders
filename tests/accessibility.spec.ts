@@ -4,7 +4,7 @@ const day = new Date(2026, 10, 24, 12);
 
 test('keyboard claim, reveal, inspect and advance keep focus in the round', async ({ page }) => {
   await page.clock.setFixedTime(day);
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   await page.getByRole('link', { name: 'Skip to content' }).focus();
   await page.keyboard.press('Enter');
   await expect(page.getByRole('main')).toBeFocused();
@@ -32,7 +32,7 @@ test('320 and 640 CSS-pixel reflow preserves controls with forced colors and red
   await page.emulateMedia({ reducedMotion: 'reduce', forcedColors: 'active' });
   for (const width of [640, 320]) {
     await page.setViewportSize({ width, height: 800 });
-    await page.goto('/#/daily');
+    await page.goto('/?map=1#/daily');
     const first = page.locator('.geo-country[role=button]').first();
     await expect(first).toBeVisible();
     await expect(page.locator('.geo-country').first()).toHaveCSS('transition-duration', '0s');
@@ -67,7 +67,7 @@ test('emulated mobile touch can claim a small country via its map marker and zoo
     try {
       const page = await context.newPage();
       await page.clock.setFixedTime(day);
-      await page.goto('http://127.0.0.1:5173/#/daily');
+      await page.goto('http://127.0.0.1:5173/?map=1#/daily');
       const singapore = page.getByRole('button', { name: /Singapore/ });
       await expect(singapore).toBeVisible();
       await page.locator('[data-marker-code=SG] circle').tap();
@@ -88,7 +88,7 @@ test('denied local storage still allows a round and reports the saving failure',
   await page.addInitScript(() => Object.defineProperty(window, 'localStorage', {
     get() { throw new DOMException('Denied for test', 'SecurityError'); },
   }));
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   await expect(page.getByText(/local saving is unavailable/i)).toBeVisible();
   await page.getByRole('button', { name: /skip \/ reveal without claims/i }).click();
   await expect(page.getByRole('region', { name: 'Answer reveal' })).toBeVisible();
@@ -105,7 +105,7 @@ test('an Atlas-only quota error is reported after finishing the five rounds', as
       original.call(this, key, value);
     };
   });
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   for (let i = 0; i < 5; i++) {
     await page.getByRole('button', { name: /skip \/ reveal without claims/i }).click();
     await page.getByRole('button', { name: i === 4 ? /see your atlas/i : /next round/i }).click();

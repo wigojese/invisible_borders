@@ -189,3 +189,9 @@ Tutorial reveal values are fictional and will not be used as a real-world datase
 **Reply:** `APPROVE STAGE 2` or `REVISE: [change]`.
 
 **STOP — do not begin Stage 3.**
+
+## Worldwide naming Daily — November 2026 playtest
+
+The Daily entry opens five typed naming rounds. Press Start to reveal the rule and start three seconds of preparation, followed by thirty seconds of answering. Submit one country at a time. Each distinct matching country earns one point per round. Repeats and nonmatches earn zero. At the deadline the round closes automatically. Daily progress and its original deadline are stored on the device. The Personal Atlas reports the total number named across all five rounds. Individual levels are immediately available as unsaved practice. “Play the map edition” opens the earlier Claim & Lock game.
+
+The naming bank evaluates all 197 supported countries for each of the 50 rules. Its scope covers the 193 UN member states, Palestine, Vatican City, Kosovo and Taiwan. Reproduce it with `python tools/build_world_naming.py --check`. This bank uses the archived Countries snapshot and Unicode CLDR 49. It excludes the maritime Sri Lanka–India adjacency from the source border list. Multiple capitals or currencies qualify when any listed value meets a rule.

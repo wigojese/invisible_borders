@@ -1,0 +1,2847 @@
+{
+  "countries": {
+    "AF": {
+      "name": "Afghanistan",
+      "aliases": [
+        "Afġānistān",
+        "Islamic Republic of Afghanistan"
+      ]
+    },
+    "AO": {
+      "name": "Angola",
+      "aliases": [
+        "Republic of Angola",
+        "República de Angola",
+        "ʁɛpublika de an'ɡɔla"
+      ]
+    },
+    "AL": {
+      "name": "Albania",
+      "aliases": [
+        "Republic of Albania",
+        "Shqipnia",
+        "Shqipëri",
+        "Shqipëria"
+      ]
+    },
+    "AD": {
+      "name": "Andorra",
+      "aliases": [
+        "Principality of Andorra",
+        "Principat d'Andorra"
+      ]
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "aliases": [
+        "Emirates",
+        "UAE"
+      ]
+    },
+    "AR": {
+      "name": "Argentina",
+      "aliases": [
+        "Argentine Republic",
+        "República Argentina"
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "aliases": [
+        "Hayastan",
+        "Republic of Armenia",
+        "Հայաստանի Հանրապետություն"
+      ]
+    },
+    "AG": {
+      "name": "Antigua and Barbuda",
+      "aliases": []
+    },
+    "AU": {
+      "name": "Australia",
+      "aliases": [
+        "Commonwealth of Australia"
+      ]
+    },
+    "AT": {
+      "name": "Austria",
+      "aliases": [
+        "Oesterreich",
+        "Osterreich",
+        "Republic of Austria"
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "aliases": [
+        "Azərbaycan Respublikası",
+        "Republic of Azerbaijan"
+      ]
+    },
+    "BI": {
+      "name": "Burundi",
+      "aliases": [
+        "Republic of Burundi",
+        "Republika y'Uburundi",
+        "République du Burundi"
+      ]
+    },
+    "BE": {
+      "name": "Belgium",
+      "aliases": [
+        "Belgie",
+        "Belgien",
+        "Belgique",
+        "België",
+        "Kingdom of Belgium",
+        "Koninkrijk België",
+        "Königreich Belgien",
+        "Royaume de Belgique"
+      ]
+    },
+    "BJ": {
+      "name": "Benin",
+      "aliases": [
+        "Republic of Benin",
+        "République du Bénin"
+      ]
+    },
+    "BF": {
+      "name": "Burkina Faso",
+      "aliases": []
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "aliases": [
+        "Gônôprôjatôntri Bangladesh",
+        "People's Republic of Bangladesh"
+      ]
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "aliases": [
+        "Republic of Bulgaria",
+        "Република България"
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "aliases": [
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn"
+      ]
+    },
+    "BS": {
+      "name": "Bahamas",
+      "aliases": [
+        "Commonwealth of the Bahamas"
+      ]
+    },
+    "BA": {
+      "name": "Bosnia and Herzegovina",
+      "aliases": [
+        "Bosnia-Herzegovina",
+        "Босна и Херцеговина"
+      ]
+    },
+    "BY": {
+      "name": "Belarus",
+      "aliases": [
+        "Bielaruś",
+        "Republic of Belarus",
+        "Белоруссия",
+        "Республика Белоруссия"
+      ]
+    },
+    "BZ": {
+      "name": "Belize",
+      "aliases": []
+    },
+    "BO": {
+      "name": "Bolivia",
+      "aliases": [
+        "Bolivia, Plurinational State of",
+        "Buliwya",
+        "Buliwya Mamallaqta",
+        "Estado Plurinacional de Bolivia",
+        "Plurinational State of Bolivia",
+        "Tetã Volívia",
+        "Wuliwya",
+        "Wuliwya Suyu"
+      ]
+    },
+    "BR": {
+      "name": "Brazil",
+      "aliases": [
+        "Brasil",
+        "Federative Republic of Brazil",
+        "República Federativa do Brasil"
+      ]
+    },
+    "BB": {
+      "name": "Barbados",
+      "aliases": []
+    },
+    "BN": {
+      "name": "Brunei",
+      "aliases": [
+        "Brunei Darussalam",
+        "Nation of Brunei",
+        "Nation of Brunei, Abode of Peace",
+        "the Abode of Peace"
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "aliases": [
+        "Kingdom of Bhutan"
+      ]
+    },
+    "BW": {
+      "name": "Botswana",
+      "aliases": [
+        "Lefatshe la Botswana",
+        "Republic of Botswana"
+      ]
+    },
+    "CF": {
+      "name": "Central African Republic",
+      "aliases": [
+        "République centrafricaine"
+      ]
+    },
+    "CA": {
+      "name": "Canada",
+      "aliases": []
+    },
+    "CH": {
+      "name": "Switzerland",
+      "aliases": [
+        "Schweiz",
+        "Suisse",
+        "Svizra",
+        "Svizzera",
+        "Swiss Confederation"
+      ]
+    },
+    "CL": {
+      "name": "Chile",
+      "aliases": [
+        "Republic of Chile",
+        "República de Chile"
+      ]
+    },
+    "CN": {
+      "name": "China",
+      "aliases": [
+        "People's Republic of China",
+        "Zhongguo",
+        "Zhonghua",
+        "Zhōngguó",
+        "Zhōnghuá Rénmín Gònghéguó",
+        "中华人民共和国"
+      ]
+    },
+    "CI": {
+      "name": "Ivory Coast",
+      "aliases": [
+        "Cote d'Ivoire",
+        "Côte d'Ivoire",
+        "Republic of Côte d'Ivoire",
+        "République de Côte d'Ivoire"
+      ]
+    },
+    "CM": {
+      "name": "Cameroon",
+      "aliases": [
+        "Republic of Cameroon",
+        "République du Cameroun"
+      ]
+    },
+    "CD": {
+      "name": "DR Congo",
+      "aliases": [
+        "Congo, the Democratic Republic of the",
+        "Congo-Kinshasa",
+        "DRC",
+        "Democratic Republic of Congo",
+        "Democratic Republic of the Congo"
+      ]
+    },
+    "CG": {
+      "name": "Congo",
+      "aliases": [
+        "Congo-Brazzaville",
+        "Republic of the Congo"
+      ]
+    },
+    "CO": {
+      "name": "Colombia",
+      "aliases": [
+        "Republic of Colombia",
+        "República de Colombia"
+      ]
+    },
+    "KM": {
+      "name": "Comoros",
+      "aliases": [
+        "Udzima wa Komori",
+        "Union des Comores",
+        "Union of the Comoros",
+        "al-Ittiḥād al-Qumurī"
+      ]
+    },
+    "CV": {
+      "name": "Cape Verde",
+      "aliases": [
+        "Republic of Cabo Verde",
+        "República de Cabo Verde"
+      ]
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "aliases": [
+        "Republic of Costa Rica",
+        "República de Costa Rica"
+      ]
+    },
+    "CU": {
+      "name": "Cuba",
+      "aliases": [
+        "Republic of Cuba",
+        "República de Cuba"
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "aliases": [
+        "Kýpros",
+        "Kıbrıs",
+        "Kıbrıs Cumhuriyeti",
+        "Republic of Cyprus",
+        "Κυπριακή Δημοκρατία"
+      ]
+    },
+    "CZ": {
+      "name": "Czechia",
+      "aliases": [
+        "Czech Republic",
+        "Česko",
+        "Česká republika"
+      ]
+    },
+    "DE": {
+      "name": "Germany",
+      "aliases": [
+        "Bundesrepublik Deutschland",
+        "Federal Republic of Germany"
+      ]
+    },
+    "DJ": {
+      "name": "Djibouti",
+      "aliases": [
+        "Gabuuti",
+        "Gabuutih Ummuuno",
+        "Jabuuti",
+        "Jamhuuriyadda Jabuuti",
+        "Republic of Djibouti",
+        "République de Djibouti"
+      ]
+    },
+    "DM": {
+      "name": "Dominica",
+      "aliases": [
+        "Commonwealth of Dominica",
+        "Dominique",
+        "Wai‘tu kubuli"
+      ]
+    },
+    "DK": {
+      "name": "Denmark",
+      "aliases": [
+        "Danmark",
+        "Kingdom of Denmark",
+        "Kongeriget Danmark"
+      ]
+    },
+    "DO": {
+      "name": "Dominican Republic",
+      "aliases": []
+    },
+    "DZ": {
+      "name": "Algeria",
+      "aliases": [
+        "Algérie",
+        "Dzayer",
+        "People's Democratic Republic of Algeria"
+      ]
+    },
+    "EC": {
+      "name": "Ecuador",
+      "aliases": [
+        "Republic of Ecuador",
+        "República del Ecuador"
+      ]
+    },
+    "EG": {
+      "name": "Egypt",
+      "aliases": [
+        "Arab Republic of Egypt"
+      ]
+    },
+    "ER": {
+      "name": "Eritrea",
+      "aliases": [
+        "Dawlat Iritriyá",
+        "Iritriyā",
+        "State of Eritrea",
+        "ʾErtrā",
+        "ሃገረ ኤርትራ"
+      ]
+    },
+    "ES": {
+      "name": "Spain",
+      "aliases": [
+        "Kingdom of Spain",
+        "Reino de España"
+      ]
+    },
+    "EE": {
+      "name": "Estonia",
+      "aliases": [
+        "Eesti",
+        "Eesti Vabariik",
+        "Republic of Estonia"
+      ]
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "aliases": [
+        "Federal Democratic Republic of Ethiopia",
+        "ʾĪtyōṗṗyā",
+        "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
+      ]
+    },
+    "FI": {
+      "name": "Finland",
+      "aliases": [
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "Suomi"
+      ]
+    },
+    "FJ": {
+      "name": "Fiji",
+      "aliases": [
+        "Fijī Gaṇarājya",
+        "Matanitu ko Viti",
+        "Republic of Fiji",
+        "Viti"
+      ]
+    },
+    "FR": {
+      "name": "France",
+      "aliases": [
+        "French Republic",
+        "République française"
+      ]
+    },
+    "FM": {
+      "name": "Micronesia",
+      "aliases": [
+        "Federated States of Micronesia",
+        "Micronesia, Federated States of"
+      ]
+    },
+    "GA": {
+      "name": "Gabon",
+      "aliases": [
+        "Gabonese Republic",
+        "République Gabonaise"
+      ]
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "aliases": [
+        "Great Britain",
+        "United Kingdom of Great Britain and Northern Ireland",
+        "UK"
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "aliases": [
+        "Sakartvelo"
+      ]
+    },
+    "GH": {
+      "name": "Ghana",
+      "aliases": [
+        "Republic of Ghana"
+      ]
+    },
+    "GN": {
+      "name": "Guinea",
+      "aliases": [
+        "Republic of Guinea",
+        "République de Guinée"
+      ]
+    },
+    "GM": {
+      "name": "Gambia",
+      "aliases": [
+        "Republic of the Gambia"
+      ]
+    },
+    "GW": {
+      "name": "Guinea-Bissau",
+      "aliases": [
+        "Republic of Guinea-Bissau",
+        "República da Guiné-Bissau"
+      ]
+    },
+    "GQ": {
+      "name": "Equatorial Guinea",
+      "aliases": [
+        "Republic of Equatorial Guinea",
+        "República da Guiné Equatorial",
+        "República de Guinea Ecuatorial",
+        "République de Guinée équatoriale"
+      ]
+    },
+    "GR": {
+      "name": "Greece",
+      "aliases": [
+        "Elláda",
+        "Hellenic Republic",
+        "Ελληνική Δημοκρατία"
+      ]
+    },
+    "GD": {
+      "name": "Grenada",
+      "aliases": []
+    },
+    "GT": {
+      "name": "Guatemala",
+      "aliases": [
+        "Republic of Guatemala"
+      ]
+    },
+    "GY": {
+      "name": "Guyana",
+      "aliases": [
+        "Co-operative Republic of Guyana"
+      ]
+    },
+    "HN": {
+      "name": "Honduras",
+      "aliases": [
+        "Republic of Honduras",
+        "República de Honduras"
+      ]
+    },
+    "HR": {
+      "name": "Croatia",
+      "aliases": [
+        "Hrvatska",
+        "Republic of Croatia",
+        "Republika Hrvatska"
+      ]
+    },
+    "HT": {
+      "name": "Haiti",
+      "aliases": [
+        "Repiblik Ayiti",
+        "Republic of Haiti",
+        "République d'Haïti"
+      ]
+    },
+    "HU": {
+      "name": "Hungary",
+      "aliases": []
+    },
+    "ID": {
+      "name": "Indonesia",
+      "aliases": [
+        "Republic of Indonesia",
+        "Republik Indonesia"
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "aliases": [
+        "Bharat Ganrajya",
+        "Bhārat",
+        "Republic of India",
+        "இந்தியா"
+      ]
+    },
+    "IE": {
+      "name": "Ireland",
+      "aliases": [
+        "Poblacht na hÉireann",
+        "Republic of Ireland",
+        "Éire"
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "aliases": [
+        "Iran, Islamic Republic of",
+        "Islamic Republic of Iran",
+        "Jomhuri-ye Eslāmi-ye Irān"
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "aliases": [
+        "Jumhūriyyat al-‘Irāq",
+        "Republic of Iraq"
+      ]
+    },
+    "IS": {
+      "name": "Iceland",
+      "aliases": [
+        "Island",
+        "Lýðveldið Ísland",
+        "Republic of Iceland"
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "aliases": [
+        "Medīnat Yisrā'el",
+        "State of Israel"
+      ]
+    },
+    "IT": {
+      "name": "Italy",
+      "aliases": [
+        "Italian Republic",
+        "Repubblica italiana"
+      ]
+    },
+    "JM": {
+      "name": "Jamaica",
+      "aliases": []
+    },
+    "JO": {
+      "name": "Jordan",
+      "aliases": [
+        "Hashemite Kingdom of Jordan",
+        "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "aliases": [
+        "Nihon",
+        "Nippon"
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "aliases": [
+        "Qazaqstan",
+        "Qazaqstan Respublïkası",
+        "Republic of Kazakhstan",
+        "Respublika Kazakhstan",
+        "Казахстан",
+        "Республика Казахстан",
+        "Қазақстан Республикасы"
+      ]
+    },
+    "KE": {
+      "name": "Kenya",
+      "aliases": [
+        "Jamhuri ya Kenya",
+        "Republic of Kenya"
+      ]
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "aliases": [
+        "Kyrgyz Republic",
+        "Kyrgyz Respublikasy",
+        "Киргизия",
+        "Кыргыз Республикасы"
+      ]
+    },
+    "KH": {
+      "name": "Cambodia",
+      "aliases": [
+        "Kingdom of Cambodia"
+      ]
+    },
+    "KI": {
+      "name": "Kiribati",
+      "aliases": [
+        "Independent and Sovereign Republic of Kiribati",
+        "Republic of Kiribati",
+        "Ribaberiki Kiribati"
+      ]
+    },
+    "KN": {
+      "name": "Saint Kitts and Nevis",
+      "aliases": [
+        "Federation of Saint Christopher and Nevis"
+      ]
+    },
+    "KR": {
+      "name": "South Korea",
+      "aliases": [
+        "Korea, Republic of",
+        "Republic of Korea",
+        "남조선"
+      ]
+    },
+    "XK": {
+      "name": "Kosovo",
+      "aliases": [
+        "Republic of Kosovo",
+        "Република Косово"
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "aliases": [
+        "Dawlat al-Kuwait",
+        "State of Kuwait"
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "aliases": [
+        "Lao",
+        "Lao People's Democratic Republic",
+        "Sathalanalat Paxathipatai Paxaxon Lao"
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "aliases": [
+        "Al-Jumhūrīyah Al-Libnānīyah",
+        "Lebanese Republic"
+      ]
+    },
+    "LR": {
+      "name": "Liberia",
+      "aliases": [
+        "Republic of Liberia"
+      ]
+    },
+    "LY": {
+      "name": "Libya",
+      "aliases": [
+        "Dawlat Libya",
+        "State of Libya"
+      ]
+    },
+    "LC": {
+      "name": "Saint Lucia",
+      "aliases": []
+    },
+    "LI": {
+      "name": "Liechtenstein",
+      "aliases": [
+        "Fürstentum Liechtenstein",
+        "Principality of Liechtenstein"
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "aliases": [
+        "Democratic Socialist Republic of Sri Lanka",
+        "ilaṅkai"
+      ]
+    },
+    "LS": {
+      "name": "Lesotho",
+      "aliases": [
+        "Kingdom of Lesotho",
+        "Muso oa Lesotho"
+      ]
+    },
+    "LT": {
+      "name": "Lithuania",
+      "aliases": [
+        "Lietuvos Respublika",
+        "Republic of Lithuania"
+      ]
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "aliases": [
+        "Grand Duchy of Luxembourg",
+        "Grand-Duché de Luxembourg",
+        "Groussherzogtum Lëtzebuerg",
+        "Großherzogtum Luxemburg"
+      ]
+    },
+    "LV": {
+      "name": "Latvia",
+      "aliases": [
+        "Latvijas Republika",
+        "Republic of Latvia"
+      ]
+    },
+    "MA": {
+      "name": "Morocco",
+      "aliases": [
+        "Al-Mamlakah al-Maġribiyah",
+        "Kingdom of Morocco"
+      ]
+    },
+    "MC": {
+      "name": "Monaco",
+      "aliases": [
+        "Principality of Monaco",
+        "Principauté de Monaco"
+      ]
+    },
+    "MD": {
+      "name": "Moldova",
+      "aliases": [
+        "Moldova, Republic of",
+        "Republic of Moldova",
+        "Republica Moldova"
+      ]
+    },
+    "MG": {
+      "name": "Madagascar",
+      "aliases": [
+        "Repoblikan'i Madagasikara",
+        "Republic of Madagascar",
+        "République de Madagascar"
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "aliases": [
+        "Dhivehi Raajjeyge Jumhooriyya",
+        "Maldive Islands",
+        "Republic of the Maldives"
+      ]
+    },
+    "MX": {
+      "name": "Mexico",
+      "aliases": [
+        "Estados Unidos Mexicanos",
+        "Mexicanos",
+        "United Mexican States"
+      ]
+    },
+    "MH": {
+      "name": "Marshall Islands",
+      "aliases": [
+        "Aolepān Aorōkin M̧ajeļ",
+        "Republic of the Marshall Islands"
+      ]
+    },
+    "MK": {
+      "name": "North Macedonia",
+      "aliases": [
+        "Macedonia",
+        "Macedonia, The Former Yugoslav Republic of",
+        "Republic of North Macedonia",
+        "The former Yugoslav Republic of Macedonia",
+        "Република Северна Македонија"
+      ]
+    },
+    "ML": {
+      "name": "Mali",
+      "aliases": [
+        "Republic of Mali",
+        "République du Mali"
+      ]
+    },
+    "MT": {
+      "name": "Malta",
+      "aliases": [
+        "Repubblika ta' Malta",
+        "Republic of Malta"
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "aliases": [
+        "Burma",
+        "Pyidaunzu Thanmăda Myăma Nainngandaw",
+        "Republic of the Union of Myanmar"
+      ]
+    },
+    "ME": {
+      "name": "Montenegro",
+      "aliases": [
+        "Crna Gora"
+      ]
+    },
+    "MN": {
+      "name": "Mongolia",
+      "aliases": []
+    },
+    "MZ": {
+      "name": "Mozambique",
+      "aliases": [
+        "Republic of Mozambique",
+        "República de Moçambique"
+      ]
+    },
+    "MR": {
+      "name": "Mauritania",
+      "aliases": [
+        "Islamic Republic of Mauritania",
+        "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah"
+      ]
+    },
+    "MU": {
+      "name": "Mauritius",
+      "aliases": [
+        "Republic of Mauritius",
+        "République de Maurice"
+      ]
+    },
+    "MW": {
+      "name": "Malawi",
+      "aliases": [
+        "Republic of Malawi"
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "aliases": []
+    },
+    "NA": {
+      "name": "Namibia",
+      "aliases": [
+        "Namibië",
+        "Republic of Namibia"
+      ]
+    },
+    "NE": {
+      "name": "Niger",
+      "aliases": [
+        "Nijar",
+        "Republic of Niger"
+      ]
+    },
+    "NG": {
+      "name": "Nigeria",
+      "aliases": [
+        "Federal Republic of Nigeria",
+        "Naíjíríà",
+        "Nijeriya"
+      ]
+    },
+    "NI": {
+      "name": "Nicaragua",
+      "aliases": [
+        "Republic of Nicaragua",
+        "República de Nicaragua"
+      ]
+    },
+    "NL": {
+      "name": "Netherlands",
+      "aliases": [
+        "Holland",
+        "Kingdom of the Netherlands",
+        "Nederland",
+        "The Netherlands"
+      ]
+    },
+    "NO": {
+      "name": "Norway",
+      "aliases": [
+        "Kingdom of Norway",
+        "Kongeriket Noreg",
+        "Kongeriket Norge",
+        "Noreg",
+        "Norge"
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "aliases": [
+        "Federal Democratic Republic of Nepal",
+        "Loktāntrik Ganatantra Nepāl"
+      ]
+    },
+    "NR": {
+      "name": "Nauru",
+      "aliases": [
+        "Naoero",
+        "Pleasant Island",
+        "Republic of Nauru",
+        "Ripublik Naoero"
+      ]
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "aliases": [
+        "Aotearoa"
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "aliases": [
+        "Salṭanat ʻUmān",
+        "Sultanate of Oman"
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "aliases": [
+        "Islamic Republic of Pakistan",
+        "Islāmī Jumhūriya'eh Pākistān",
+        "Pākistān"
+      ]
+    },
+    "PA": {
+      "name": "Panama",
+      "aliases": [
+        "Republic of Panama",
+        "República de Panamá"
+      ]
+    },
+    "PE": {
+      "name": "Peru",
+      "aliases": [
+        "Republic of Peru",
+        "República del Perú"
+      ]
+    },
+    "PH": {
+      "name": "Philippines",
+      "aliases": [
+        "Republic of the Philippines",
+        "Repúblika ng Pilipinas"
+      ]
+    },
+    "PW": {
+      "name": "Palau",
+      "aliases": [
+        "Beluu er a Belau",
+        "Republic of Palau"
+      ]
+    },
+    "PG": {
+      "name": "Papua New Guinea",
+      "aliases": [
+        "Independen Stet bilong Papua Niugini",
+        "Independent State of Papua New Guinea"
+      ]
+    },
+    "PL": {
+      "name": "Poland",
+      "aliases": [
+        "Republic of Poland",
+        "Rzeczpospolita Polska"
+      ]
+    },
+    "KP": {
+      "name": "North Korea",
+      "aliases": [
+        "Chosŏn Minjujuŭi Inmin Konghwaguk",
+        "DPRK",
+        "Democratic People's Republic of Korea",
+        "Korea, Democratic People's Republic of",
+        "북조선",
+        "조선민주주의인민공화국"
+      ]
+    },
+    "PT": {
+      "name": "Portugal",
+      "aliases": [
+        "Portuguesa",
+        "Portuguese Republic",
+        "República Portuguesa"
+      ]
+    },
+    "PY": {
+      "name": "Paraguay",
+      "aliases": [
+        "Republic of Paraguay",
+        "República del Paraguay",
+        "Tetã Paraguái"
+      ]
+    },
+    "PS": {
+      "name": "Palestine",
+      "aliases": [
+        "Dawlat Filasṭin",
+        "Palestine, State of",
+        "State of Palestine"
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "aliases": [
+        "Dawlat Qaṭar",
+        "State of Qatar"
+      ]
+    },
+    "RO": {
+      "name": "Romania",
+      "aliases": [
+        "România",
+        "Roumania",
+        "Rumania"
+      ]
+    },
+    "RU": {
+      "name": "Russia",
+      "aliases": [
+        "Russian Federation",
+        "Российская Федерация"
+      ]
+    },
+    "RW": {
+      "name": "Rwanda",
+      "aliases": [
+        "Republic of Rwanda",
+        "Repubulika y'u Rwanda",
+        "République du Rwanda"
+      ]
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "aliases": [
+        "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah",
+        "Kingdom of Saudi Arabia",
+        "Saudi"
+      ]
+    },
+    "SD": {
+      "name": "Sudan",
+      "aliases": [
+        "Jumhūrīyat as-Sūdān",
+        "Republic of the Sudan"
+      ]
+    },
+    "SN": {
+      "name": "Senegal",
+      "aliases": [
+        "Republic of Senegal",
+        "République du Sénégal"
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "aliases": [
+        "Republic of Singapore",
+        "Republik Singapura",
+        "Singapura",
+        "新加坡共和国"
+      ]
+    },
+    "SB": {
+      "name": "Solomon Islands",
+      "aliases": []
+    },
+    "SL": {
+      "name": "Sierra Leone",
+      "aliases": [
+        "Republic of Sierra Leone"
+      ]
+    },
+    "SV": {
+      "name": "El Salvador",
+      "aliases": [
+        "Republic of El Salvador",
+        "República de El Salvador"
+      ]
+    },
+    "SM": {
+      "name": "San Marino",
+      "aliases": [
+        "Most Serene Republic of San Marino",
+        "Repubblica di San Marino",
+        "Republic of San Marino"
+      ]
+    },
+    "SO": {
+      "name": "Somalia",
+      "aliases": [
+        "Federal Republic of Somalia",
+        "Jamhuuriyadda Federaalka Soomaaliya",
+        "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya",
+        "aṣ-Ṣūmāl"
+      ]
+    },
+    "RS": {
+      "name": "Serbia",
+      "aliases": [
+        "Republic of Serbia",
+        "Republika Srbija",
+        "Srbija",
+        "Република Србија",
+        "Србија"
+      ]
+    },
+    "SS": {
+      "name": "South Sudan",
+      "aliases": [
+        "Republic of South Sudan"
+      ]
+    },
+    "ST": {
+      "name": "São Tomé and Príncipe",
+      "aliases": [
+        "Democratic Republic of São Tomé and Príncipe",
+        "República Democrática de São Tomé e Príncipe",
+        "Sao Tome and Principe"
+      ]
+    },
+    "SR": {
+      "name": "Suriname",
+      "aliases": [
+        "Republic of Suriname",
+        "Republiek Suriname",
+        "Sarnam",
+        "Sranangron"
+      ]
+    },
+    "SK": {
+      "name": "Slovakia",
+      "aliases": [
+        "Slovak Republic",
+        "Slovenská republika"
+      ]
+    },
+    "SI": {
+      "name": "Slovenia",
+      "aliases": [
+        "Republic of Slovenia",
+        "Republika Slovenija"
+      ]
+    },
+    "SE": {
+      "name": "Sweden",
+      "aliases": [
+        "Kingdom of Sweden",
+        "Konungariket Sverige"
+      ]
+    },
+    "SZ": {
+      "name": "Eswatini",
+      "aliases": [
+        "Kingdom of Eswatini",
+        "Ngwane",
+        "Swatini",
+        "Swaziland",
+        "Umbuso weSwatini",
+        "weSwatini"
+      ]
+    },
+    "SC": {
+      "name": "Seychelles",
+      "aliases": [
+        "Repiblik Sesel",
+        "Republic of Seychelles",
+        "République des Seychelles"
+      ]
+    },
+    "SY": {
+      "name": "Syria",
+      "aliases": [
+        "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah",
+        "Syrian Arab Republic"
+      ]
+    },
+    "TD": {
+      "name": "Chad",
+      "aliases": [
+        "Republic of Chad",
+        "République du Tchad",
+        "Tchad"
+      ]
+    },
+    "TG": {
+      "name": "Togo",
+      "aliases": [
+        "République Togolaise",
+        "Togolese",
+        "Togolese Republic"
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "aliases": [
+        "Kingdom of Thailand",
+        "Prathet",
+        "Ratcha Anachak Thai",
+        "Thai",
+        "ราชอาณาจักรไทย"
+      ]
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "aliases": [
+        "Republic of Tajikistan",
+        "Toçikiston",
+        "Çumhuriyi Toçikiston",
+        "Ҷумҳурии Тоҷикистон"
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "aliases": []
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "aliases": [
+        "Democratic Republic of Timor-Leste",
+        "East Timor",
+        "República Democrática de Timor-Leste",
+        "Repúblika Demokrátika Timór-Leste",
+        "Timor",
+        "Timor Lorosae",
+        "Timór Lorosa'e"
+      ]
+    },
+    "TO": {
+      "name": "Tonga",
+      "aliases": [
+        "Kingdom of Tonga"
+      ]
+    },
+    "TT": {
+      "name": "Trinidad and Tobago",
+      "aliases": [
+        "Republic of Trinidad and Tobago"
+      ]
+    },
+    "TN": {
+      "name": "Tunisia",
+      "aliases": [
+        "Republic of Tunisia",
+        "Tunisian Republic",
+        "al-Jumhūriyyah at-Tūnisiyyah"
+      ]
+    },
+    "TR": {
+      "name": "Türkiye",
+      "aliases": [
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "Turkiye",
+        "Türkiye Cumhuriyeti"
+      ]
+    },
+    "TV": {
+      "name": "Tuvalu",
+      "aliases": []
+    },
+    "TW": {
+      "name": "Taiwan",
+      "aliases": [
+        "Chinese Taipei",
+        "Republic of China",
+        "Republic of China (Taiwan)",
+        "Táiwān",
+        "Zhōnghuá Mínguó",
+        "中華民國"
+      ]
+    },
+    "TZ": {
+      "name": "Tanzania",
+      "aliases": [
+        "Jamhuri ya Muungano wa Tanzania",
+        "Tanzania, United Republic of",
+        "United Republic of Tanzania"
+      ]
+    },
+    "UG": {
+      "name": "Uganda",
+      "aliases": [
+        "Jamhuri ya Uganda",
+        "Republic of Uganda"
+      ]
+    },
+    "UA": {
+      "name": "Ukraine",
+      "aliases": [
+        "Ukrayina"
+      ]
+    },
+    "UY": {
+      "name": "Uruguay",
+      "aliases": [
+        "Oriental Republic of Uruguay",
+        "República Oriental del Uruguay"
+      ]
+    },
+    "US": {
+      "name": "United States",
+      "aliases": [
+        "USA",
+        "United States of America",
+        "US",
+        "USA",
+        "U.S.A."
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "aliases": [
+        "O‘zbekiston Respublikasi",
+        "Republic of Uzbekistan",
+        "Ўзбекистон Республикаси"
+      ]
+    },
+    "VA": {
+      "name": "Vatican City",
+      "aliases": [
+        "Holy See (Vatican City State)",
+        "Stato della Città del Vaticano",
+        "Vatican",
+        "Vatican City State"
+      ]
+    },
+    "VC": {
+      "name": "Saint Vincent and the Grenadines",
+      "aliases": []
+    },
+    "VE": {
+      "name": "Venezuela",
+      "aliases": [
+        "Bolivarian Republic of Venezuela",
+        "República Bolivariana de Venezuela",
+        "Venezuela, Bolivarian Republic of"
+      ]
+    },
+    "VN": {
+      "name": "Vietnam",
+      "aliases": [
+        "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+        "Socialist Republic of Vietnam",
+        "Viet Nam"
+      ]
+    },
+    "VU": {
+      "name": "Vanuatu",
+      "aliases": [
+        "Republic of Vanuatu",
+        "Ripablik blong Vanuatu",
+        "République de Vanuatu"
+      ]
+    },
+    "WS": {
+      "name": "Samoa",
+      "aliases": [
+        "Independent State of Samoa",
+        "Malo Saʻoloto Tutoʻatasi o Sāmoa"
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "aliases": [
+        "Republic of Yemen",
+        "Yemeni Republic",
+        "al-Jumhūriyyah al-Yamaniyyah"
+      ]
+    },
+    "ZA": {
+      "name": "South Africa",
+      "aliases": [
+        "RSA",
+        "Republic of South Africa",
+        "Suid-Afrika"
+      ]
+    },
+    "ZM": {
+      "name": "Zambia",
+      "aliases": [
+        "Republic of Zambia"
+      ]
+    },
+    "ZW": {
+      "name": "Zimbabwe",
+      "aliases": [
+        "Republic of Zimbabwe"
+      ]
+    }
+  },
+  "editions": [
+    {
+      "day": "2026-11-24",
+      "rounds": [
+        {
+          "prompt": "Which places have no listed land neighbours?",
+          "field": "borders",
+          "answers": [
+            "AG",
+            "AU",
+            "BB",
+            "BH",
+            "BS",
+            "CU",
+            "CV",
+            "CY",
+            "DM",
+            "FJ",
+            "FM",
+            "GD",
+            "IS",
+            "JM",
+            "JP",
+            "KI",
+            "KM",
+            "KN",
+            "LC",
+            "LK",
+            "MG",
+            "MH",
+            "MT",
+            "MU",
+            "MV",
+            "NR",
+            "NZ",
+            "PH",
+            "PW",
+            "SB",
+            "SC",
+            "SG",
+            "ST",
+            "TO",
+            "TT",
+            "TV",
+            "TW",
+            "VC",
+            "VU",
+            "WS"
+          ]
+        },
+        {
+          "prompt": "Which capitals begin with B?",
+          "field": "capital",
+          "answers": [
+            "AR",
+            "AZ",
+            "BB",
+            "BE",
+            "BN",
+            "BR",
+            "BZ",
+            "CF",
+            "CG",
+            "CH",
+            "CN",
+            "CO",
+            "DE",
+            "GM",
+            "GW",
+            "HU",
+            "IQ",
+            "KG",
+            "KN",
+            "LB",
+            "ML",
+            "RO",
+            "RS",
+            "SK",
+            "TH",
+            "ZA"
+          ]
+        },
+        {
+          "prompt": "Where could you spend a currency called a dollar?",
+          "field": "currency",
+          "answers": [
+            "AG",
+            "AU",
+            "BB",
+            "BN",
+            "BS",
+            "BZ",
+            "CA",
+            "DM",
+            "EC",
+            "FJ",
+            "GD",
+            "GY",
+            "JM",
+            "KH",
+            "KI",
+            "KN",
+            "LC",
+            "LR",
+            "MH",
+            "NA",
+            "NR",
+            "NZ",
+            "PA",
+            "PW",
+            "SB",
+            "SG",
+            "SR",
+            "SV",
+            "TL",
+            "TT",
+            "TV",
+            "TW",
+            "US",
+            "VC",
+            "ZW"
+          ]
+        },
+        {
+          "prompt": "Which places cover more than 5,000,000 km² (about 1,930,511 mi²)?",
+          "field": "area",
+          "answers": [
+            "AU",
+            "BR",
+            "CA",
+            "CN",
+            "RU",
+            "US"
+          ]
+        },
+        {
+          "prompt": "Where does CLDR list French as official or de facto official?",
+          "field": "languages",
+          "answers": [
+            "BE",
+            "BF",
+            "BI",
+            "BJ",
+            "CA",
+            "CD",
+            "CF",
+            "CG",
+            "CH",
+            "CI",
+            "CM",
+            "DJ",
+            "DZ",
+            "FR",
+            "GA",
+            "GN",
+            "GQ",
+            "HT",
+            "KM",
+            "LU",
+            "MA",
+            "MC",
+            "MG",
+            "ML",
+            "MU",
+            "NE",
+            "RW",
+            "SC",
+            "SN",
+            "TD",
+            "TG",
+            "TN",
+            "VU"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-11-25",
+      "rounds": [
+        {
+          "prompt": "Which places are landlocked?",
+          "field": "landlocked",
+          "answers": [
+            "AD",
+            "AF",
+            "AM",
+            "AT",
+            "AZ",
+            "BF",
+            "BI",
+            "BO",
+            "BT",
+            "BW",
+            "BY",
+            "CF",
+            "CH",
+            "CZ",
+            "ET",
+            "HU",
+            "KG",
+            "KZ",
+            "LA",
+            "LI",
+            "LS",
+            "LU",
+            "MD",
+            "MK",
+            "ML",
+            "MN",
+            "MW",
+            "NE",
+            "NP",
+            "PY",
+            "RS",
+            "RW",
+            "SK",
+            "SM",
+            "SS",
+            "SZ",
+            "TD",
+            "TJ",
+            "TM",
+            "UG",
+            "UZ",
+            "VA",
+            "XK",
+            "ZM",
+            "ZW"
+          ]
+        },
+        {
+          "prompt": "Where is the euro a listed currency?",
+          "field": "currency",
+          "answers": [
+            "AD",
+            "AT",
+            "BE",
+            "BG",
+            "CY",
+            "DE",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GR",
+            "HR",
+            "IE",
+            "IT",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "ME",
+            "MT",
+            "NL",
+            "PT",
+            "SI",
+            "SK",
+            "SM",
+            "VA",
+            "XK",
+            "ZW"
+          ]
+        },
+        {
+          "prompt": "Which capitals have two or more words in their English name?",
+          "field": "capital",
+          "answers": [
+            "AD",
+            "AE",
+            "AG",
+            "AR",
+            "BN",
+            "CR",
+            "DO",
+            "ET",
+            "GD",
+            "GQ",
+            "GT",
+            "IN",
+            "KH",
+            "KI",
+            "KW",
+            "MN",
+            "MU",
+            "MX",
+            "MY",
+            "PA",
+            "PG",
+            "SM",
+            "ST",
+            "SV",
+            "TT",
+            "US",
+            "VA",
+            "VU",
+            "ZA"
+          ]
+        },
+        {
+          "prompt": "Which places belong to Eastern Asia?",
+          "field": "subregion",
+          "answers": [
+            "CN",
+            "JP",
+            "KP",
+            "KR",
+            "MN",
+            "TW"
+          ]
+        },
+        {
+          "prompt": "Which international calling codes begin with +9?",
+          "field": "calling",
+          "answers": [
+            "AE",
+            "AF",
+            "AZ",
+            "BH",
+            "BT",
+            "GE",
+            "IL",
+            "IN",
+            "IQ",
+            "IR",
+            "JO",
+            "KG",
+            "KW",
+            "LB",
+            "LK",
+            "MM",
+            "MN",
+            "MV",
+            "NP",
+            "OM",
+            "PK",
+            "PS",
+            "QA",
+            "SA",
+            "SY",
+            "TJ",
+            "TM",
+            "TR",
+            "UZ",
+            "YE"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-11-26",
+      "rounds": [
+        {
+          "prompt": "Where does CLDR list Portuguese with official status?",
+          "field": "languages",
+          "answers": [
+            "AO",
+            "BR",
+            "CV",
+            "GQ",
+            "GW",
+            "MZ",
+            "PT",
+            "ST",
+            "TL"
+          ]
+        },
+        {
+          "prompt": "Which places list a land border with China?",
+          "field": "borders",
+          "answers": [
+            "AF",
+            "BT",
+            "IN",
+            "KG",
+            "KP",
+            "KZ",
+            "LA",
+            "MM",
+            "MN",
+            "NP",
+            "PK",
+            "RU",
+            "TJ",
+            "VN"
+          ]
+        },
+        {
+          "prompt": "Which places would fit inside 20,000 km² (about 7,722 mi²)?",
+          "field": "area",
+          "answers": [
+            "AD",
+            "AG",
+            "BB",
+            "BH",
+            "BN",
+            "BS",
+            "CV",
+            "CY",
+            "DM",
+            "FJ",
+            "FM",
+            "GD",
+            "GM",
+            "JM",
+            "KI",
+            "KM",
+            "KN",
+            "KW",
+            "LB",
+            "LC",
+            "LI",
+            "LU",
+            "MC",
+            "ME",
+            "MH",
+            "MT",
+            "MU",
+            "MV",
+            "NR",
+            "PS",
+            "PW",
+            "QA",
+            "SC",
+            "SG",
+            "SM",
+            "ST",
+            "SZ",
+            "TL",
+            "TO",
+            "TT",
+            "TV",
+            "VA",
+            "VC",
+            "VU",
+            "WS",
+            "XK"
+          ]
+        },
+        {
+          "prompt": "Which capitals end in the letter A?",
+          "field": "capital",
+          "answers": [
+            "AD",
+            "AL",
+            "AO",
+            "AT",
+            "AU",
+            "BD",
+            "BG",
+            "BH",
+            "BI",
+            "BR",
+            "CA",
+            "CD",
+            "CU",
+            "CV",
+            "CY",
+            "ER",
+            "ET",
+            "FJ",
+            "GH",
+            "HN",
+            "ID",
+            "KI",
+            "KZ",
+            "LR",
+            "LV",
+            "ME",
+            "MT",
+            "NG",
+            "NI",
+            "PE",
+            "PH",
+            "QA",
+            "SB",
+            "SC",
+            "SI",
+            "SK",
+            "SS",
+            "SZ",
+            "TD",
+            "TO",
+            "TR",
+            "TZ",
+            "UG",
+            "VU",
+            "WS",
+            "XK",
+            "YE",
+            "ZA",
+            "ZM"
+          ]
+        },
+        {
+          "prompt": "Where is the currency called a dinar?",
+          "field": "currency",
+          "answers": [
+            "BH",
+            "DZ",
+            "IQ",
+            "JO",
+            "KW",
+            "LY",
+            "PS",
+            "RS",
+            "TN"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-11-27",
+      "rounds": [
+        {
+          "prompt": "Which places belong to the Americas?",
+          "field": "region",
+          "answers": [
+            "AG",
+            "AR",
+            "BB",
+            "BO",
+            "BR",
+            "BS",
+            "BZ",
+            "CA",
+            "CL",
+            "CO",
+            "CR",
+            "CU",
+            "DM",
+            "DO",
+            "EC",
+            "GD",
+            "GT",
+            "GY",
+            "HN",
+            "HT",
+            "JM",
+            "KN",
+            "LC",
+            "MX",
+            "NI",
+            "PA",
+            "PE",
+            "PY",
+            "SR",
+            "SV",
+            "TT",
+            "US",
+            "UY",
+            "VC",
+            "VE"
+          ]
+        },
+        {
+          "prompt": "Which international calling codes begin with +4?",
+          "field": "calling",
+          "answers": [
+            "AT",
+            "CH",
+            "CZ",
+            "DE",
+            "DK",
+            "GB",
+            "LI",
+            "NO",
+            "PL",
+            "RO",
+            "SE",
+            "SK"
+          ]
+        },
+        {
+          "prompt": "Where does CLDR list German as official or de facto official?",
+          "field": "languages",
+          "answers": [
+            "AT",
+            "BE",
+            "CH",
+            "DE",
+            "LI",
+            "LU"
+          ]
+        },
+        {
+          "prompt": "Which places share a land border with Austria?",
+          "field": "borders",
+          "answers": [
+            "CH",
+            "CZ",
+            "DE",
+            "HU",
+            "IT",
+            "LI",
+            "SI",
+            "SK"
+          ]
+        },
+        {
+          "prompt": "Which formal English country names contain the word Kingdom?",
+          "field": "official",
+          "answers": [
+            "BE",
+            "BH",
+            "BT",
+            "DK",
+            "ES",
+            "GB",
+            "JO",
+            "KH",
+            "LS",
+            "MA",
+            "NL",
+            "NO",
+            "SA",
+            "SE",
+            "SZ",
+            "TH",
+            "TO"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-11-28",
+      "rounds": [
+        {
+          "prompt": "Which capital names have exactly four letters?",
+          "field": "capital",
+          "answers": [
+            "AZ",
+            "CH",
+            "FJ",
+            "IT",
+            "LV",
+            "MV",
+            "NO",
+            "PE",
+            "QA",
+            "SS",
+            "TG",
+            "TL",
+            "UA",
+            "WS"
+          ]
+        },
+        {
+          "prompt": "Which places belong to Western Asia?",
+          "field": "subregion",
+          "answers": [
+            "AE",
+            "AM",
+            "AZ",
+            "BH",
+            "GE",
+            "IL",
+            "IQ",
+            "JO",
+            "KW",
+            "LB",
+            "OM",
+            "PS",
+            "QA",
+            "SA",
+            "SY",
+            "TR",
+            "YE"
+          ]
+        },
+        {
+          "prompt": "Where is the currency called a rial or riyal?",
+          "field": "currency",
+          "answers": [
+            "IR",
+            "OM",
+            "QA",
+            "SA",
+            "YE"
+          ]
+        },
+        {
+          "prompt": "Which places share a land border with Saudi Arabia?",
+          "field": "borders",
+          "answers": [
+            "AE",
+            "IQ",
+            "JO",
+            "KW",
+            "OM",
+            "QA",
+            "YE"
+          ]
+        },
+        {
+          "prompt": "Which places measure 1–2 million km² (about 386,102–772,204 mi²)?",
+          "field": "area",
+          "answers": [
+            "AO",
+            "BO",
+            "CO",
+            "EG",
+            "ET",
+            "ID",
+            "IR",
+            "LY",
+            "ML",
+            "MN",
+            "MR",
+            "MX",
+            "NE",
+            "PE",
+            "SD",
+            "TD",
+            "ZA"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-11-29",
+      "rounds": [
+        {
+          "prompt": "Where does CLDR list Spanish as official or de facto official?",
+          "field": "languages",
+          "answers": [
+            "AR",
+            "BO",
+            "CL",
+            "CO",
+            "CR",
+            "CU",
+            "DO",
+            "EC",
+            "ES",
+            "GQ",
+            "GT",
+            "HN",
+            "MX",
+            "NI",
+            "PA",
+            "PE",
+            "PY",
+            "SV",
+            "UY",
+            "VE"
+          ]
+        },
+        {
+          "prompt": "Which country reference points lie south of the equator?",
+          "field": "latitude",
+          "answers": [
+            "AO",
+            "AR",
+            "AU",
+            "BI",
+            "BO",
+            "BR",
+            "BW",
+            "CG",
+            "CL",
+            "EC",
+            "FJ",
+            "GA",
+            "ID",
+            "KM",
+            "LS",
+            "MG",
+            "MU",
+            "MW",
+            "MZ",
+            "NA",
+            "NR",
+            "NZ",
+            "PE",
+            "PG",
+            "PY",
+            "RW",
+            "SB",
+            "SC",
+            "SZ",
+            "TL",
+            "TO",
+            "TV",
+            "TZ",
+            "UY",
+            "VU",
+            "WS",
+            "ZA",
+            "ZM",
+            "ZW"
+          ]
+        },
+        {
+          "prompt": "Which places list at least eight land neighbours?",
+          "field": "borders",
+          "answers": [
+            "AT",
+            "BR",
+            "CD",
+            "CN",
+            "DE",
+            "FR",
+            "RS",
+            "RU",
+            "TR",
+            "TZ",
+            "ZM"
+          ]
+        },
+        {
+          "prompt": "Which international calling codes begin with +8?",
+          "field": "calling",
+          "answers": [
+            "BD",
+            "CN",
+            "JP",
+            "KH",
+            "KP",
+            "KR",
+            "LA",
+            "TW",
+            "VN"
+          ]
+        },
+        {
+          "prompt": "Which capital names end in N?",
+          "field": "capital",
+          "answers": [
+            "AM",
+            "BB",
+            "BN",
+            "BZ",
+            "CH",
+            "DE",
+            "DK",
+            "EE",
+            "GB",
+            "GY",
+            "IE",
+            "IR",
+            "JM",
+            "JO",
+            "NR",
+            "NZ",
+            "PT",
+            "PY",
+            "SL",
+            "TT",
+            "VC",
+            "ZA"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-11-30",
+      "rounds": [
+        {
+          "prompt": "Where is the currency called a pound?",
+          "field": "currency",
+          "answers": [
+            "EG",
+            "GB",
+            "LB",
+            "PS",
+            "SD",
+            "SS",
+            "SY",
+            "ZW"
+          ]
+        },
+        {
+          "prompt": "Which places cover between 30,000 and 100,000 km² (about 11,583–38,610 mi²)?",
+          "field": "area",
+          "answers": [
+            "AE",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BT",
+            "CH",
+            "CR",
+            "CZ",
+            "DK",
+            "DO",
+            "EE",
+            "GE",
+            "GW",
+            "HR",
+            "HU",
+            "IE",
+            "JO",
+            "LK",
+            "LS",
+            "LT",
+            "LV",
+            "MD",
+            "NL",
+            "PA",
+            "PT",
+            "RS",
+            "SK",
+            "SL",
+            "TG",
+            "TW"
+          ]
+        },
+        {
+          "prompt": "Where does CLDR list at least three official or de facto official languages?",
+          "field": "languages",
+          "answers": [
+            "BA",
+            "BE",
+            "BI",
+            "BO",
+            "CH",
+            "ER",
+            "FJ",
+            "GQ",
+            "KM",
+            "LU",
+            "MA",
+            "MG",
+            "NO",
+            "PG",
+            "RW",
+            "SG",
+            "TW",
+            "VU",
+            "XK",
+            "ZW"
+          ]
+        },
+        {
+          "prompt": "Which places share a land border with Germany?",
+          "field": "borders",
+          "answers": [
+            "AT",
+            "BE",
+            "CH",
+            "CZ",
+            "DK",
+            "FR",
+            "LU",
+            "NL",
+            "PL"
+          ]
+        },
+        {
+          "prompt": "Which capitals begin with a vowel?",
+          "field": "capital",
+          "answers": [
+            "AD",
+            "AE",
+            "BF",
+            "CA",
+            "DZ",
+            "ER",
+            "ET",
+            "GH",
+            "GR",
+            "JO",
+            "KZ",
+            "MG",
+            "MN",
+            "NG",
+            "NL",
+            "NO",
+            "PK",
+            "PY",
+            "TM",
+            "TR",
+            "WS"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-01",
+      "rounds": [
+        {
+          "prompt": "Which international calling codes begin with +6?",
+          "field": "calling",
+          "answers": [
+            "AU",
+            "BN",
+            "FJ",
+            "FM",
+            "ID",
+            "KI",
+            "MH",
+            "MY",
+            "NR",
+            "NZ",
+            "PG",
+            "PH",
+            "PW",
+            "SB",
+            "SG",
+            "TH",
+            "TL",
+            "TO",
+            "TV",
+            "VU",
+            "WS"
+          ]
+        },
+        {
+          "prompt": "Which places belong to Southern Asia?",
+          "field": "subregion",
+          "answers": [
+            "AF",
+            "BD",
+            "BT",
+            "IN",
+            "IR",
+            "LK",
+            "MV",
+            "NP",
+            "PK"
+          ]
+        },
+        {
+          "prompt": "Which places have exactly two listed land neighbours?",
+          "field": "borders",
+          "answers": [
+            "AD",
+            "AE",
+            "BD",
+            "BT",
+            "BZ",
+            "CR",
+            "EC",
+            "EE",
+            "GQ",
+            "GW",
+            "KW",
+            "LB",
+            "LI",
+            "MD",
+            "MN",
+            "NI",
+            "NL",
+            "NP",
+            "PA",
+            "SE",
+            "SL",
+            "SV",
+            "SZ",
+            "TN",
+            "US",
+            "UY",
+            "YE"
+          ]
+        },
+        {
+          "prompt": "Which formal English names contain the word United?",
+          "field": "official",
+          "answers": [
+            "AE",
+            "GB",
+            "MX",
+            "TZ",
+            "US"
+          ]
+        },
+        {
+          "prompt": "Which capital names contain the letter W?",
+          "field": "capital",
+          "answers": [
+            "BB",
+            "BN",
+            "CA",
+            "GY",
+            "IN",
+            "KI",
+            "KW",
+            "MM",
+            "MW",
+            "NA",
+            "NZ",
+            "PL",
+            "RU",
+            "SL",
+            "US",
+            "VC",
+            "ZA"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-02",
+      "rounds": [
+        {
+          "prompt": "Where does CLDR list English as official or de facto official?",
+          "field": "languages",
+          "answers": [
+            "AG",
+            "AU",
+            "BB",
+            "BI",
+            "BS",
+            "BW",
+            "BZ",
+            "CA",
+            "CM",
+            "DM",
+            "ER",
+            "FJ",
+            "FM",
+            "GB",
+            "GD",
+            "GH",
+            "GM",
+            "GY",
+            "IE",
+            "IN",
+            "JM",
+            "KE",
+            "KI",
+            "KN",
+            "LC",
+            "LR",
+            "LS",
+            "MG",
+            "MH",
+            "MT",
+            "MU",
+            "MW",
+            "NA",
+            "NG",
+            "NR",
+            "NZ",
+            "PG",
+            "PH",
+            "PK",
+            "PW",
+            "RW",
+            "SB",
+            "SC",
+            "SD",
+            "SG",
+            "SL",
+            "SS",
+            "SZ",
+            "TO",
+            "TT",
+            "TV",
+            "TZ",
+            "UG",
+            "US",
+            "VC",
+            "VU",
+            "WS",
+            "ZA",
+            "ZM",
+            "ZW"
+          ]
+        },
+        {
+          "prompt": "Which country reference points lie east of 100°E?",
+          "field": "longitude",
+          "answers": [
+            "AU",
+            "BN",
+            "CN",
+            "FJ",
+            "FM",
+            "ID",
+            "JP",
+            "KH",
+            "KI",
+            "KP",
+            "KR",
+            "LA",
+            "MH",
+            "MN",
+            "MY",
+            "NR",
+            "NZ",
+            "PG",
+            "PH",
+            "PW",
+            "SB",
+            "SG",
+            "TL",
+            "TV",
+            "TW",
+            "VN",
+            "VU"
+          ]
+        },
+        {
+          "prompt": "Where does the currency code start with the letter I?",
+          "field": "currency",
+          "answers": [
+            "BT",
+            "ID",
+            "IL",
+            "IN",
+            "IQ",
+            "IR",
+            "IS",
+            "PS",
+            "ZW"
+          ]
+        },
+        {
+          "prompt": "Which places list a land border with Iraq?",
+          "field": "borders",
+          "answers": [
+            "IR",
+            "JO",
+            "KW",
+            "SA",
+            "SY",
+            "TR"
+          ]
+        },
+        {
+          "prompt": "Which capital names have exactly five letters?",
+          "field": "capital",
+          "answers": [
+            "AF",
+            "BD",
+            "BG",
+            "BO",
+            "BY",
+            "CV",
+            "EC",
+            "EG",
+            "FR",
+            "GH",
+            "JO",
+            "JP",
+            "KR",
+            "LI",
+            "MA",
+            "NG",
+            "NR",
+            "SN",
+            "TN",
+            "VN"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-03",
+      "rounds": [
+        {
+          "prompt": "Which places cover between 300,000 and 500,000 km² (about 115,831–193,051 mi²)?",
+          "field": "area",
+          "answers": [
+            "CG",
+            "CI",
+            "CM",
+            "DE",
+            "FI",
+            "IQ",
+            "IT",
+            "JP",
+            "MA",
+            "MY",
+            "NO",
+            "OM",
+            "PG",
+            "PH",
+            "PL",
+            "PY",
+            "SE",
+            "TM",
+            "UZ",
+            "VN",
+            "ZW"
+          ]
+        },
+        {
+          "prompt": "Which international calling codes begin with +3?",
+          "field": "calling",
+          "answers": [
+            "AD",
+            "AL",
+            "AM",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CY",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IS",
+            "IT",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "PT",
+            "RS",
+            "SI",
+            "SM",
+            "UA",
+            "VA",
+            "XK"
+          ]
+        },
+        {
+          "prompt": "Which places belong to Oceania?",
+          "field": "region",
+          "answers": [
+            "AU",
+            "FJ",
+            "FM",
+            "KI",
+            "MH",
+            "NR",
+            "NZ",
+            "PG",
+            "PW",
+            "SB",
+            "TO",
+            "TV",
+            "VU",
+            "WS"
+          ]
+        },
+        {
+          "prompt": "Which places have a land border with France in Europe?",
+          "field": "borders",
+          "answers": [
+            "AD",
+            "BE",
+            "CH",
+            "DE",
+            "ES",
+            "IT",
+            "LU",
+            "MC"
+          ]
+        },
+        {
+          "prompt": "Which capital names end with the letter O?",
+          "field": "capital",
+          "answers": [
+            "BA",
+            "BJ",
+            "CI",
+            "CL",
+            "DO",
+            "EC",
+            "EG",
+            "JP",
+            "LK",
+            "MC",
+            "MG",
+            "MH",
+            "ML",
+            "MZ",
+            "NO",
+            "SM",
+            "SR",
+            "UY"
+          ]
+        }
+      ]
+    }
+  ]
+}

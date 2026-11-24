@@ -11,6 +11,7 @@ test.beforeEach(async ({ page }) => {
 test('opening screen routes to the real five-round pilot, with release disclaimer', async ({ page }) => {
   await expect(page.getByRole('heading', { name: /world is divided/i })).toBeVisible();
   await page.getByRole('link', { name: /open the atlas/i }).click();
+  await page.getByRole('link',{name:'Play the map edition'}).click();
   await expect(page.getByRole('heading', { name: /daily expedition/i })).toBeVisible();
   await page.getByText('Map and sources', {exact:true}).click();
   await expect(page.getByText(/five-round pre-release pilot/i)).toBeVisible();
@@ -19,7 +20,7 @@ test('opening screen routes to the real five-round pilot, with release disclaime
 });
 
 test('claiming, locking, navigating, and recovering from reload', async ({ page }) => {
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   const first = page.locator('path.geo-country[role=button]').first();
   await expect(first).toBeVisible();
   await first.focus();
@@ -37,7 +38,7 @@ test('claiming, locking, navigating, and recovering from reload', async ({ page 
 });
 
 test('five skipped rounds produce a saved atlas; practice cannot overwrite it', async ({ page }) => {
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   for (let i = 0; i < 5; i++) {
     await page.getByRole('button', { name: /skip \/ reveal without claims/i }).click();
     const reveal = page.getByRole('region', { name: 'Answer reveal' });
@@ -56,7 +57,7 @@ test('five skipped rounds produce a saved atlas; practice cannot overwrite it', 
 
 test('Natural Earth polygons and small-country markers work in the compiled map', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   await page.getByText('Map and sources',{exact:true}).click();
   await expect(page.getByRole('note')).toContainText('Natural Earth 1:50m');
   await expect(page.locator('path.geo-country')).toHaveCount(248);
@@ -93,7 +94,7 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
 
 test('overseas map units never claim the parent and disputes do not intercept clicks', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   const map = page.locator('.geo-canvas');
   await expect(map.locator('.geo-disputed path')).toHaveCount(34);
   await expect(map.locator('.geo-disputed')).toHaveCSS('pointer-events', 'none');
@@ -126,7 +127,7 @@ test('overseas map units never claim the parent and disputes do not intercept cl
 });
 
 test('local dates rotate the preview, preserve progress, and let past editions play unsaved', async ({ page }) => {
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   await expect(page.getByRole('heading', { name: /no listed land neighbours/i })).toBeVisible();
 
   await page.clock.setFixedTime(new Date(2026, 10, 25, 0, 1));
@@ -148,7 +149,7 @@ test('local dates rotate the preview, preserve progress, and let past editions p
   await expect(page.locator('.stage11-atlas-entry')).toContainText('2026-11-25');
 
   await page.clock.setFixedTime(new Date(2026, 10, 26, 12));
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   await expect(page.getByRole('heading', { name: /list Portuguese/ })).toBeVisible();
   await expect(page.locator('path.geo-country[role=button][data-code="US"]')).toHaveAttribute('aria-pressed', 'false');
 
@@ -166,7 +167,7 @@ test('local dates rotate the preview, preserve progress, and let past editions p
 });
 
 test('one hint narrows one round without exposing answers or resetting on reload', async ({ page }) => {
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   const dimmed = page.locator('path.hint-excluded');
   await expect(dimmed).toHaveCount(0);
   await page.getByRole('button', { name: /1 daily hint/ }).click();
@@ -195,7 +196,7 @@ test('mobile cover keeps the title, artwork, copy and play button inside the scr
 });
 
 test('all fifty levels open directly for practice, including future dates', async ({ page })=>{
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   await page.getByText('Play any level · 10 days / 50 puzzles').click();
   const links=page.locator('.practice-days a[href*="round="]');
   await expect(links).toHaveCount(50);
@@ -211,7 +212,7 @@ test('all fifty levels open directly for practice, including future dates', asyn
 });
 
 test('every country has the same neutral fill before and after a claim and reveal', async ({ page })=>{
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   const land=page.locator('.geo-country');
   const assertNeutral=async()=>expect(await land.evaluateAll(paths=>[...new Set(paths.map(p=>getComputedStyle(p).fill))])).toEqual(['rgb(238, 238, 238)']);
   await expect(land).toHaveCount(248);
@@ -236,7 +237,7 @@ test('cover fits a narrow preview embedded in a wider browser', async ({ page })
 });
 
 test('one-finger drag pans a zoomed map without claiming the country underneath', async ({page,context})=>{
-  await page.goto('/#/daily');
+  await page.goto('/?map=1#/daily');
   await page.getByRole('button',{name:'Zoom in'}).click();
   const map=page.locator('.geo-canvas');
   await map.scrollIntoViewIfNeeded();
