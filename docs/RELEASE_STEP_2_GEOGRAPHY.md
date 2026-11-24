@@ -22,3 +22,5 @@ Omit `--check` to regenerate `public/data/geo/natural_earth_50m_pilot.json`. Con
 - The country layer can aggregate overseas parts under one Admin 0 feature. Selecting any part of a candidate feature selects that candidate. Separately encoded territories retain separate IDs and do not inherit the parent’s gameplay state. France’s multipart shape is one example that needs review against the intended CLDR scope.
 - Singapore, Bahrain and Qatar have polygons and supplemental selection markers anchored inside them. Bahrain and Qatar use offset markers with leader lines to separate their targets at world scale. The territory list remains available for every candidate.
 - The five pilot rounds, candidate order, answer sets, and original handoff assets are preserved. The independent crosswalk audit, including the overseas and disputed-area display decisions, remains Step 3. Public release remains NO-GO.
+
+[Step 3](RELEASE_STEP_3_CROSSWALK.md) records the subsequent audit and the resulting changes to selectable map units and disputed-boundary display.

@@ -56,3 +56,5 @@
   outline: 4px solid #315BCB;
   outline-offset: 3px;
 }
+
+.geo-key--disputed{height:0;border:0;border-top:2px dashed #753D51}

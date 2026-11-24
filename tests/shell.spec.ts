@@ -51,7 +51,7 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/#/daily');
   await expect(page.getByRole('note')).toContainText('Natural Earth 1:50m');
-  await expect(page.locator('path.geo-country')).toHaveCount(242);
+  await expect(page.locator('path.geo-country')).toHaveCount(248);
 
   const canada = page.locator('path.geo-country[data-code="CA"]');
   const path = await canada.getAttribute('d');
@@ -76,4 +76,38 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
   await marker('QA').click();
   await expect(roster('BH')).toHaveAttribute('aria-pressed', 'true');
   await expect(roster('QA')).toHaveAttribute('aria-pressed', 'true');
+});
+
+test('overseas map units never claim the parent and disputes do not intercept clicks', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto('/#/daily');
+  const map = page.locator('.geo-canvas');
+  await expect(map.locator('.geo-disputed path')).toHaveCount(34);
+  await expect(map.locator('.geo-disputed')).toHaveCSS('pointer-events', 'none');
+  await expect(page.getByText('DISPUTED BOUNDARY', { exact: true })).toBeVisible();
+
+  const data = await (await page.request.get('/data/geo/natural_earth_50m_pilot.json')).json();
+  const feature = (id: string) => map.locator(`[data-feature-id="${id}"]`);
+  for (const id of ['GLP', 'GUF', 'MTQ', 'MYT', 'REU', 'TKL', 'HKG', 'MAC', 'PSX']) {
+    await expect(feature(id)).toHaveClass(/geo-country--context/);
+    await expect(feature(id)).toHaveAttribute('data-code', '');
+  }
+
+  await map.scrollIntoViewIfNeeded();
+  for (const [outside, region, selectable] of [['GUF', 'FR', 'FXX'], ['TKL', 'NZ', 'NZL']]) {
+    const roster = page.locator(`button.geo-roster-item[data-code="${region}"]`);
+    const pointAt = async (id: string) => {
+      const point = data.features.find((item: { id: string }) => item.id === id).point;
+      return map.evaluate((svg: SVGSVGElement, [x, y]: [number, number]) => {
+        const point = new DOMPoint(x, y).matrixTransform(svg.getScreenCTM()!);
+        return { x: point.x, y: point.y };
+      }, point);
+    };
+    const context = await pointAt(outside);
+    await page.mouse.click(context.x, context.y);
+    await expect(roster).toHaveAttribute('aria-pressed', 'false');
+    const inside = await pointAt(selectable);
+    await page.mouse.click(inside.x, inside.y);
+    await expect(roster).toHaveAttribute('aria-pressed', 'true');
+  }
 });

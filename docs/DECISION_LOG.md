@@ -18,3 +18,10 @@ Records decisions, with the distinction between prior owner instructions and imp
 | 1–14 | Locked | — | — |
 
 **Rule:** Never record a stage as approved until the owner clearly approves that stage. A request to revise keeps the current stage open.
+
+## Release-readiness approvals
+
+| Date | Authority | Decision |
+|---|---|---|
+| 2026-11-24 | Owner, “approve and continue” | Approved the Step 1 build verification and authorized Step 2. |
+| 2026-11-24 | Owner, “approve, commit and continue” | Approved the Step 2 integration and authorized Step 3. |

@@ -1,0 +1,33 @@
+Region	Pilot label	Admin 0	Source map units	Selectable feature	Separated context	Marker	Eligible round IDs
+AE	United Arab Emirates	ARE	ARE	ARE		no	ib-cldr49-001,ib-cldr49-002,ib-cldr49-003,ib-cldr49-005
+AF	Afghanistan	AFG	AFG	AFG		no	ib-cldr49-002,ib-cldr49-005
+AU	Australia	AUS	AUS	AUS		no	ib-cldr49-001,ib-cldr49-004,ib-cldr49-005
+BH	Bahrain	BHR	BHR	BHR		yes	ib-cldr49-002,ib-cldr49-003,ib-cldr49-005
+BR	Brazil	BRA	BRA	BRA		no	ib-cldr49-001,ib-cldr49-004
+CA	Canada	CAN	CAN	CAN		no	ib-cldr49-001,ib-cldr49-004,ib-cldr49-005
+CH	Switzerland	CHE	CHE	CHE		no	ib-cldr49-004
+CN	China	CHN	CHN	CHN		no	ib-cldr49-001
+DE	Germany	DEU	DEU	DEU		no	ib-cldr49-001,ib-cldr49-003,ib-cldr49-004,ib-cldr49-005
+DZ	Algeria	DZA	DZA	DZA		no	ib-cldr49-002
+EG	Egypt	EGY	EGY	EGY		no	ib-cldr49-002,ib-cldr49-003,ib-cldr49-005
+ES	Spain	ESP	ESP	ESP		no	ib-cldr49-004
+FR	France	FRA	FXX,GLP,GUF,MTQ,MYT,REU	FXX	GLP,GUF,MTQ,MYT,REU	no	ib-cldr49-001,ib-cldr49-002,ib-cldr49-003,ib-cldr49-004,ib-cldr49-005
+GB	United Kingdom	GBR	ENG,NIR,SCT,WLS	GBR		no	ib-cldr49-001,ib-cldr49-002,ib-cldr49-003,ib-cldr49-004
+GE	Georgia	GEO	GEG	GEO		no	ib-cldr49-001,ib-cldr49-002,ib-cldr49-003,ib-cldr49-004,ib-cldr49-005
+IL	Israel	ISR	ISR	ISR		no	ib-cldr49-003,ib-cldr49-005
+IN	India	IND	IND	IND		no	ib-cldr49-001,ib-cldr49-002,ib-cldr49-003,ib-cldr49-004,ib-cldr49-005
+IQ	Iraq	IRQ	IRQ	IRQ		no	ib-cldr49-003,ib-cldr49-005
+IR	Iran	IRN	IRN	IRN		no	ib-cldr49-002,ib-cldr49-003,ib-cldr49-005
+IT	Italy	ITA	ITA	ITA		no	ib-cldr49-004
+JO	Jordan	JOR	JOR	JOR		no	ib-cldr49-002,ib-cldr49-003,ib-cldr49-005
+JP	Japan	JPN	JPN	JPN		no	ib-cldr49-001,ib-cldr49-002,ib-cldr49-003,ib-cldr49-004,ib-cldr49-005
+KR	South Korea	KOR	KOR	KOR		no	ib-cldr49-001
+KW	Kuwait	KWT	KWT	KWT		no	ib-cldr49-002,ib-cldr49-003
+MX	Mexico	MEX	MEX	MEX		no	ib-cldr49-001
+NZ	New Zealand	NZL	NZL,TKL	NZL	TKL	no	ib-cldr49-001,ib-cldr49-004
+PL	Poland	POL	POL	POL		no	ib-cldr49-004
+QA	Qatar	QAT	QAT	QAT		yes	ib-cldr49-002,ib-cldr49-003
+SA	Saudi Arabia	SAU	SAU	SAU		no	ib-cldr49-002
+SE	Sweden	SWE	SWE	SWE		no	ib-cldr49-004
+SG	Singapore	SGP	SGP	SGP		yes	ib-cldr49-001
+US	United States	USA	USA	USA		no	ib-cldr49-001,ib-cldr49-002,ib-cldr49-003,ib-cldr49-004,ib-cldr49-005
