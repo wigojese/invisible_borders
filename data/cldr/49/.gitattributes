@@ -1,0 +1,5 @@
+# Preserve the exact archived bytes on all checkouts.
+supplementalData.xml -text
+weekData.json -text
+LICENSE -text
+LICENSE-JSON -text

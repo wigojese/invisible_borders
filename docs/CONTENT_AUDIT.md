@@ -49,3 +49,5 @@ Updated in the canonical editorial JSON and both Stage 11 and Stage 12 standalon
 5. For future topics (language, culture, rituals), use a data model suited to prevalence/uncertainty and do **not** convert a heterogeneous surveyed population into a hard binary cultural statement.
 
 **Content release status:** **BLOCKED**. Pilot playtesting with explicit disclaimers is appropriate; public answer certification is not.
+
+[Step 4](RELEASE_STEP_4_CLDR.md) records the later raw-source ingestion and replay of this historical pilot audit.

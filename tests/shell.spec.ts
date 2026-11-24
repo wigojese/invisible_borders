@@ -37,7 +37,13 @@ test('five skipped rounds produce a saved atlas; practice cannot overwrite it', 
   await page.goto('/#/daily');
   for (let i = 0; i < 5; i++) {
     await page.getByRole('button', { name: /skip \/ reveal without claims/i }).click();
-    await expect(page.getByRole('region', { name: 'Answer reveal' })).toBeVisible();
+    const reveal = page.getByRole('region', { name: 'Answer reveal' });
+    await expect(reveal).toBeVisible();
+    await reveal.getByText('HOW SCORE & SOURCE WORK', { exact: true }).click();
+    await expect(reveal.getByRole('link', { name: /Unicode CLDR 49/ })).toHaveAttribute(
+      'href',
+      'https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml',
+    );
     await page.getByRole('button', { name: i === 4 ? /see your atlas/i : /next round/i }).click();
   }
   await expect(page.getByRole('region', { name: 'Pilot complete' })).toBeVisible();

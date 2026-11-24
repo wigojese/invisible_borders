@@ -5,17 +5,18 @@
     "scopeNotice": "Only the marked 16 places are scored; outside areas are not classified in this round.",
     "uncertaintyLabel": "Normative/locale data convention, not population-survey measurement",
     "provenance": {
-      "title": "Unicode CLDR 49 — supplemental weekData.json",
+      "title": "Unicode CLDR 49 — weekData.firstDay",
       "publisher": "Unicode, Inc.",
-      "version": "49.0.0 / CLDR 49",
+      "version": "CLDR 49 / 49.0.0",
       "releaseDate": "2026-10-22",
-      "accessedDate": "2026-11-23",
-      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "accessedDate": "2026-11-24",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml",
       "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
       "license": "Unicode-3.0",
-      "sourceRange": "firstDay lines 58–209; weekendStart lines 211–230 in pinned raw file",
-      "method": "Explicit version-pinned CLDR region value match; weekendStart fallback to 001=sat",
-      "verification": "Manual line-by-line source check for all named values and fallback; NOT automated source fetch or shapefile QA"
+      "sourceRange": "supplementalData/weekData/firstDay",
+      "method": "Base region value or world default (001) when absent. Alternate values are excluded from scoring.",
+      "verification": "Recomputed from pinned XML and cross-checked against pinned CLDR JSON. Independent editorial sign-off pending.",
+      "sourceSha256": "745150ec1408d50e1a272b65654a5dd645f3e60f5cc2898b576f725b28538d1a"
     }
   },
   "ib-cldr49-002": {
@@ -24,17 +25,18 @@
     "scopeNotice": "Only the marked 16 places are scored; outside areas are not classified in this round.",
     "uncertaintyLabel": "Normative/locale data convention, not population-survey measurement",
     "provenance": {
-      "title": "Unicode CLDR 49 — supplemental weekData.json",
+      "title": "Unicode CLDR 49 — weekData.firstDay",
       "publisher": "Unicode, Inc.",
-      "version": "49.0.0 / CLDR 49",
+      "version": "CLDR 49 / 49.0.0",
       "releaseDate": "2026-10-22",
-      "accessedDate": "2026-11-23",
-      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "accessedDate": "2026-11-24",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml",
       "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
       "license": "Unicode-3.0",
-      "sourceRange": "firstDay lines 58–209; weekendStart lines 211–230 in pinned raw file",
-      "method": "Explicit version-pinned CLDR region value match; weekendStart fallback to 001=sat",
-      "verification": "Manual line-by-line source check for all named values and fallback; NOT automated source fetch or shapefile QA"
+      "sourceRange": "supplementalData/weekData/firstDay",
+      "method": "Base region value or world default (001) when absent. Alternate values are excluded from scoring.",
+      "verification": "Recomputed from pinned XML and cross-checked against pinned CLDR JSON. Independent editorial sign-off pending.",
+      "sourceSha256": "745150ec1408d50e1a272b65654a5dd645f3e60f5cc2898b576f725b28538d1a"
     }
   },
   "ib-cldr49-003": {
@@ -43,17 +45,18 @@
     "scopeNotice": "Only the marked 16 places are scored; outside areas are not classified in this round.",
     "uncertaintyLabel": "Normative/locale data convention, not population-survey measurement",
     "provenance": {
-      "title": "Unicode CLDR 49 — supplemental weekData.json",
+      "title": "Unicode CLDR 49 — weekData.weekendStart",
       "publisher": "Unicode, Inc.",
-      "version": "49.0.0 / CLDR 49",
+      "version": "CLDR 49 / 49.0.0",
       "releaseDate": "2026-10-22",
-      "accessedDate": "2026-11-23",
-      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "accessedDate": "2026-11-24",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml",
       "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
       "license": "Unicode-3.0",
-      "sourceRange": "firstDay lines 58–209; weekendStart lines 211–230 in pinned raw file",
-      "method": "Explicit version-pinned CLDR region value match; weekendStart fallback to 001=sat",
-      "verification": "Manual line-by-line source check for all named values and fallback; NOT automated source fetch or shapefile QA"
+      "sourceRange": "supplementalData/weekData/weekendStart",
+      "method": "Base region value or world default (001) when absent. Alternate values are excluded from scoring.",
+      "verification": "Recomputed from pinned XML and cross-checked against pinned CLDR JSON. Independent editorial sign-off pending.",
+      "sourceSha256": "745150ec1408d50e1a272b65654a5dd645f3e60f5cc2898b576f725b28538d1a"
     }
   },
   "ib-cldr49-004": {
@@ -62,16 +65,18 @@
     "scopeNotice": "Only the 16 marked places are eligible. This measures a locale week-numbering parameter, not people’s individual calendar settings.",
     "uncertaintyLabel": "Normative CLDR weekData.minDays values; world-default 001=1 applied where no region override exists.",
     "provenance": {
-      "title": "Unicode CLDR 49 — supplemental weekData.minDays",
+      "title": "Unicode CLDR 49 — weekData.minDays",
       "publisher": "Unicode, Inc.",
       "version": "CLDR 49 / 49.0.0",
       "releaseDate": "2026-10-22",
-      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml",
       "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
-      "verification": "Stage 13 manual cross-check against Unicode release-49 source XML; upstream file checksum and second-editor review remain outstanding.",
+      "verification": "Recomputed from pinned XML and cross-checked against pinned CLDR JSON. Independent editorial sign-off pending.",
       "license": "Unicode-3.0",
-      "accessedDate": "2026-11-23",
-      "method": "Explicit CLDR regional values with 001 fallback where not overridden."
+      "accessedDate": "2026-11-24",
+      "method": "Base region value or world default (001) when absent. Alternate values are excluded from scoring.",
+      "sourceRange": "supplementalData/weekData/minDays",
+      "sourceSha256": "745150ec1408d50e1a272b65654a5dd645f3e60f5cc2898b576f725b28538d1a"
     }
   },
   "ib-cldr49-005": {
@@ -80,16 +85,18 @@
     "scopeNotice": "Only the 16 marked places are eligible. Saturday is the CLDR default weekend-start day for these places. This is not a statement about the first calendar day, a legal requirement, or everyone’s work schedule.",
     "uncertaintyLabel": "Normative CLDR weekendStart convention; explicit overrides and 001=sat inheritance verified in the published tagged source.",
     "provenance": {
-      "title": "Unicode CLDR 49 — supplemental weekData.weekendStart",
+      "title": "Unicode CLDR 49 — weekData.weekendStart",
       "publisher": "Unicode, Inc.",
       "version": "CLDR 49 / 49.0.0",
       "releaseDate": "2026-10-22",
-      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/weekData.json",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml",
       "documentationUrl": "https://www.unicode.org/reports/tr35/tr35-dates.html#Week_Data",
-      "verification": "Stage 13 manual cross-check against Unicode release-49 source XML; upstream file checksum and second-editor review remain outstanding.",
+      "verification": "Recomputed from pinned XML and cross-checked against pinned CLDR JSON. Independent editorial sign-off pending.",
       "license": "Unicode-3.0",
-      "accessedDate": "2026-11-23",
-      "method": "Explicit CLDR regional values with 001 fallback where not overridden."
+      "accessedDate": "2026-11-24",
+      "method": "Base region value or world default (001) when absent. Alternate values are excluded from scoring.",
+      "sourceRange": "supplementalData/weekData/weekendStart",
+      "sourceSha256": "745150ec1408d50e1a272b65654a5dd645f3e60f5cc2898b576f725b28538d1a"
     }
   }
 }
