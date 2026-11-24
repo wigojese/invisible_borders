@@ -1,0 +1,9 @@
+5500736c1f5921bdd9cdcd23ca55b653445f6d28
+Python 3.12.14
+ib-cldr49-001: 16 checked, 8 matches
+ib-cldr49-002: 16 checked, 8 matches
+ib-cldr49-003: 16 checked, 8 matches
+ib-cldr49-004: 16 checked, 8 matches
+ib-cldr49-005: 16 checked, 8 matches
+Four file digests verified; three XML/JSON tables agree; 80 candidate slots matched.
+370562352416a87587f712b21303acb2ef6c770b9769301dcb98bc86305522bc  dist/data/geo/stage11_reveal_copy.json
