@@ -81,7 +81,9 @@ export function App() {
     <div className="site-shell">
       <a className="skip-link" href="#main" onClick={event=>{
         event.preventDefault();
-        document.getElementById('main')?.focus();
+        const main = document.getElementById('main');
+        main?.focus({ preventScroll: true });
+        main?.scrollIntoView({ behavior: 'instant' });
       }}>Skip to content</a>
       <header className="site-header"><a href={hashFor('home')} className="brand" aria-label="Invisible Borders home"><span aria-hidden="true" className="brand-mark">◉</span><span>IB<span className="brand-slash">/</span>ATLAS</span></a><Navigation active={view}/><span className="top-version mono">V1.1 / LOCAL PILOT</span></header>
       <main id="main" tabIndex={-1}>{content}</main>

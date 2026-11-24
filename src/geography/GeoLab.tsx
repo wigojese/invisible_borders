@@ -53,6 +53,11 @@ type Mode='select'|'move';
 const WIDTH=900,HEIGHT=452,INITIAL={x:0,y:0,width:WIDTH,height:HEIGHT};
 const labels:Record<Outcome,string>={hit:'HIT',extra:'EXTRA',missed:'MISSED',ignored:'NOT A MATCH'};
 
+function focusSection(node: HTMLElement) {
+  node.focus({ preventScroll: true });
+  node.scrollIntoView({ behavior: 'instant', block: 'start' });
+}
+
 export function GeoLab(){
   const [content,setContent]=useState<Content|null>(null);
   const [error,setError]=useState('');
@@ -77,7 +82,7 @@ export function GeoLab(){
       target === 'roster' ? rosterRef.current : null;
     if (node) {
       pendingFocus.current = null;
-      node.focus();
+      focusSection(node);
     }
   },[run,listOpen]);
   const edition = content?.editions.find(item => item.day === (ARCHIVE_DAY ?? day) && item.day <= day);
@@ -213,7 +218,7 @@ export function GeoLab(){
         {listOpen&&<div ref={rosterRef} id="geo-territories" tabIndex={revealed?0:undefined} className="geo-roster" role="group" aria-label="Eligible territory list">{round.eligible.map(code=>{const t=data.roster[code],held=claimed.has(code),status=outcome(code);return <button key={code} data-code={code} className={`geo-roster-item ${held?'selected':''} ${status?'result-'+status:''}`} disabled={revealed} aria-pressed={held} onClick={()=>{if(mode==='move')setMode('select');dispatch({type:'TOGGLE',code});setNotice(`${t.name} ${held?'removed':'claimed'}.`)}}><span className="geo-check" aria-hidden="true">{status?({hit:'✓',extra:'×',missed:'○',ignored:'–'}[status]):held?'✓':'+'}</span><span>{t.name}{t.markerOffset&&<small>LOCATION MARKER</small>}{status&&<small>{labels[status]}</small>}</span></button>})}</div>}
         <div className="geo-a11y-status" aria-live="polite">{notice}</div>
         {!revealed?<div className="commit-zone"><p className="mono">ONE COMMITMENT PER ROUND · NO TIMER</p><button className="commit-button" disabled={!run.claims.length} onClick={()=>{pendingFocus.current='reveal';dispatch({type:'LOCK'});setNotice('Answer locked. Inspect the results.')}}>LOCK THE MAP ↗</button><button className="skip-button" onClick={()=>{pendingFocus.current='reveal';dispatch({type:'SKIP'});setNotice('Round skipped. Score is zero.')}}>SKIP / REVEAL WITHOUT CLAIMS</button></div>:result&&<section ref={revealRef} tabIndex={-1} className="reveal-zone" aria-label="Answer reveal"><span className="mono">FIELD RESULT / {result.skipped?'SKIPPED':'COMMITTED'}</span><strong className="reveal-score">{result.score}<small> / 1000</small></strong><div className="reveal-counts"><span><b>{result.tp}</b> HIT</span><span><b>{result.fp}</b> EXTRA</span><span><b>{result.fn}</b> MISSED</span></div><p className="reveal-plain">You found {result.tp} of {result.totalAnswers} matching places and added {result.fp} extras. Selecting all places earns zero.</p><h3>{copy.revealHeadline}</h3><p>{copy.explanation}</p><p className="geo-source-note">{copy.scopeNotice}</p><button className="geo-inspect" type="button" onClick={()=>{
-          if(listOpen)rosterRef.current?.focus();
+          if(rosterRef.current)focusSection(rosterRef.current);
           else{pendingFocus.current='roster';setListOpen(true);}
         }}>Inspect places</button><details><summary>HOW SCORE & SOURCE WORK</summary><p>Your exact set earns 1,000. The score balances finding true places with avoiding extras, after removing the points for selecting every candidate. Each country counts once, regardless of land area.</p><p>{copy.uncertaintyLabel}</p><p><a href={copy.provenance.url} target="_blank" rel="noreferrer">{copy.provenance.title} ({copy.provenance.version})</a> — {copy.provenance.publisher}; published {copy.provenance.releaseDate}. The score uses the named source rule for this round.</p></details><button className="commit-button next-button" onClick={advance}>{run.active<rounds.length-1?'NEXT ROUND →':'SEE YOUR ATLAS →'}</button></section>}
       </div>
