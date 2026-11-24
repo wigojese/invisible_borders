@@ -13,3 +13,11 @@
 @media(max-width:340px){.hero-word{font-size:17vw}.hero-art-window{height:210px}.hero-copy h1{font-size:27px}.inner-scene>h1,.inner-heading h1{font-size:44px}.main-nav a{font-size:10px}.nav-number{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 [hidden]{display:none!important}
+
+@media (max-width: 600px) {
+  .site-shell > main, .hero-bottom > * { min-width: 0; max-width: 100%; }
+  .hero-word { font-size: 15vw; }
+  .hero-word--second { margin-right: .12em; }
+  .hero-topline { flex-wrap: wrap; }
+  .hero-bottom { padding-bottom: 22px; }
+}

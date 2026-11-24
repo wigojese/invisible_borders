@@ -5,6 +5,7 @@ import json
 
 import xml.etree.ElementTree as ET
 
+from field_editions import build_fields
 from audit_cldr49_source import PUBLIC, SOURCE, checked_bytes
 
 OUTPUT = PUBLIC / "daily_preview_v1.json"
@@ -109,7 +110,8 @@ def build():
         {"day": "2026-11-25", "id": "ib-preview-2026-11-25-v1", "roundIds": [r["id"] for r in rounds[:5]]},
         {"day": "2026-11-26", "id": "ib-preview-2026-11-26-v1", "roundIds": [r["id"] for r in rounds[5:]]},
     ]
-    return {"format": "invisible-borders/daily-preview/v1", "editions": editions, "rounds": rounds}
+    fields, new_rounds = build_fields(geo["roster"])
+    return {"legacyEditions": editions, "format": "invisible-borders/daily-preview/v1", "editions": fields, "rounds": rounds + new_rounds}
 
 
 if __name__ == "__main__":

@@ -30,3 +30,31 @@ describe('approved baseline-adjusted F0.7 scoring', () => {
     expect(reduceRun(locked,{type:'TOGGLE',code:'CA'},[round])).toBe(locked);
   });
 });
+
+import schedule from '../public/data/geo/daily_preview_v1.json';
+import { hintedCountries } from '../src/game/hint';
+
+it('scores all fifty full-map puzzles and keeps every answer in the hint', () => {
+  const rounds = new Map(schedule.rounds.map(round => [round.id, round]));
+  const prompts = new Set<string>();
+  expect(schedule.editions).toHaveLength(10);
+  schedule.editions.forEach((edition, day) => {
+    expect(edition.day).toBe(new Date(Date.UTC(2026,10,24+day)).toISOString().slice(0,10));
+    expect(edition.roundIds).toHaveLength(5);
+    const topics = new Set<string>();
+    edition.roundIds.forEach(id => {
+      const round = rounds.get(id)!;
+      topics.add(round.topic);
+      prompts.add(round.prompt);
+      expect(round.eligible).toHaveLength(32);
+      expect(evaluateRound(round, round.answers).score).toBe(1000);
+      expect(evaluateRound(round, round.eligible).score).toBe(0);
+      const hint = hintedCountries(round);
+      expect(round.answers.every(code => hint.has(code))).toBe(true);
+      expect(hint.size).toBeGreaterThan(round.answers.length);
+      expect(hint.size).toBeLessThan(round.eligible.length);
+    });
+    expect(topics.size).toBe(5);
+  });
+  expect(prompts.size).toBe(50);
+});

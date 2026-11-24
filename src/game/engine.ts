@@ -10,8 +10,9 @@ export type RoundResult = Readonly<{
 export function validateRound(round: PlayRound): void {
   if (!round || typeof round.id !== 'string' || !round.id.trim()) throw new Error('Missing round identity');
   const u = round.eligible, t = round.answers;
-  if (!Array.isArray(u) || u.length < 12 || u.length > 16) throw new Error('Expected 12–16 eligible territories');
-  if (!Array.isArray(t) || t.length < 3 || t.length > 9) throw new Error('Expected 3–9 verified positives');
+  const fullMap = round.id.startsWith('field-');
+  if (!Array.isArray(u) || (fullMap ? u.length !== 32 : u.length < 12 || u.length > 16)) throw new Error('Invalid playable map size');
+  if (!Array.isArray(t) || (fullMap ? t.length < 1 : t.length < 3 || t.length > 9)) throw new Error('Invalid answer count');
   if (new Set(u).size !== u.length || new Set(t).size !== t.length) throw new Error('Duplicate territory code');
   if (u.some(code => !/^[A-Z]{2}$/.test(code)) || t.some(code => !u.includes(code))) throw new Error('Invalid territory answer crosswalk');
   if (u.length-t.length < 3) throw new Error('At least three negatives required');

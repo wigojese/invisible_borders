@@ -9,11 +9,10 @@ test('keyboard claim, reveal, inspect and advance keep focus in the round', asyn
   await page.keyboard.press('Enter');
   await expect(page.getByRole('main')).toBeFocused();
   await expect(page).toHaveURL(/#\/daily$/);
-  const toggle = page.getByRole('button', { name: /candidate territories/i });
+  const toggle = page.getByRole('button', { name: /country list/i });
   const roster = page.getByRole('group', { name: 'Eligible territory list' });
   const first = roster.getByRole('button').first();
   await toggle.focus();
-  await page.keyboard.press('Enter');
   await expect(roster).toHaveCount(0);
   await page.keyboard.press('Enter');
   await page.keyboard.press('Tab');
@@ -46,6 +45,7 @@ test('320 and 640 CSS-pixel reflow preserves controls with forced colors and red
   for (const width of [640, 320]) {
     await page.setViewportSize({ width, height: 800 });
     await page.goto('/#/daily');
+    await page.getByRole('button',{name:/country list/i}).click();
     const first = page.locator('.geo-roster-item').first();
     await expect(first).toBeVisible();
     await expect(page.locator('.geo-country').first()).toHaveCSS('transition-duration', '0s');
@@ -81,6 +81,7 @@ test('emulated mobile touch can claim a small country via its roster and zoom th
       const page = await context.newPage();
       await page.clock.setFixedTime(day);
       await page.goto('http://127.0.0.1:5173/#/daily');
+      await page.getByRole('button',{name:/country list/i}).tap();
       const singapore = page.getByRole('button', { name: /Singapore/ });
       await expect(singapore).toBeVisible();
       expect((await singapore.boundingBox())!.height).toBeGreaterThanOrEqual(44);

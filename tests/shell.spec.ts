@@ -11,19 +11,23 @@ test.beforeEach(async ({ page }) => {
 test('opening screen routes to the real five-round pilot, with release disclaimer', async ({ page }) => {
   await expect(page.getByRole('heading', { name: /world is divided/i })).toBeVisible();
   await page.getByRole('link', { name: /open the atlas/i }).click();
-  await expect(page.getByRole('heading', { name: /the map has edges/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /daily expedition/i })).toBeVisible();
+  await page.getByText('Map and sources', {exact:true}).click();
   await expect(page.getByText(/five-round pre-release pilot/i)).toBeVisible();
-  await expect(page.getByText(/each scheduled date has a different set/i)).toBeVisible();
-  await expect(page.locator('.geo-roster-item')).toHaveCount(16);
+  await expect(page.locator('.geo-roster-item')).toHaveCount(0);
+  await page.getByRole('button',{name:/country list/i}).click();
+  await expect(page.locator('.geo-roster-item')).toHaveCount(32);
 });
 
 test('claiming, locking, navigating, and recovering from reload', async ({ page }) => {
   await page.goto('/#/daily');
+  await page.getByRole('button',{name:/country list/i}).click();
   const first = page.locator('.geo-roster-item').first();
   await expect(first).toBeVisible();
   await first.click();
   await expect(first).toHaveAttribute('aria-pressed', 'true');
   await page.reload();
+  await page.getByRole('button',{name:/country list/i}).click();
   await expect(page.locator('.geo-roster-item').first()).toHaveAttribute('aria-pressed', 'true');
   await page.getByRole('button', { name: /lock the map/i }).click();
   await expect(page.getByRole('region', { name: 'Answer reveal' })).toBeVisible();
@@ -41,10 +45,8 @@ test('five skipped rounds produce a saved atlas; practice cannot overwrite it', 
     const reveal = page.getByRole('region', { name: 'Answer reveal' });
     await expect(reveal).toBeVisible();
     await reveal.getByText('HOW SCORE & SOURCE WORK', { exact: true }).click();
-    await expect(reveal.getByRole('link', { name: /Unicode CLDR 49/ })).toHaveAttribute(
-      'href',
-      'https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml',
-    );
+    const expectedSource = i === 4 ? /raw.githubusercontent.com\/unicode-org\/cldr/ : /github.com\/mledoze\/countries\/blob/;
+    await expect(reveal.getByRole('link')).toHaveAttribute('href', expectedSource);
     await page.getByRole('button', { name: i === 4 ? /see your atlas/i : /next round/i }).click();
   }
   await expect(page.getByRole('region', { name: 'Pilot complete' })).toBeVisible();
@@ -57,6 +59,8 @@ test('five skipped rounds produce a saved atlas; practice cannot overwrite it', 
 test('Natural Earth polygons and small-country markers work in the compiled map', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/#/daily');
+  await page.getByText('Map and sources',{exact:true}).click();
+  await page.getByRole('button',{name:/country list/i}).click();
   await expect(page.getByRole('note')).toContainText('Natural Earth 1:50m');
   await expect(page.locator('path.geo-country')).toHaveCount(248);
 
@@ -79,6 +83,7 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
   await expect(roster('SG')).toBeDisabled();
   await page.getByRole('button', { name: /next round/i }).click();
   await expect(page.getByText('ROUND 2 / 5')).toBeVisible();
+  await page.getByRole('button',{name:/country list/i}).click();
   await marker('BH').click();
   await marker('QA').click();
   await expect(roster('BH')).toHaveAttribute('aria-pressed', 'true');
@@ -88,6 +93,7 @@ test('Natural Earth polygons and small-country markers work in the compiled map'
 test('overseas map units never claim the parent and disputes do not intercept clicks', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto('/#/daily');
+  await page.getByRole('button',{name:/country list/i}).click();
   const map = page.locator('.geo-canvas');
   await expect(map.locator('.geo-disputed path')).toHaveCount(34);
   await expect(map.locator('.geo-disputed')).toHaveCSS('pointer-events', 'none');
@@ -121,14 +127,16 @@ test('overseas map units never claim the parent and disputes do not intercept cl
 
 test('local dates rotate the preview, preserve progress, and let past editions play unsaved', async ({ page }) => {
   await page.goto('/#/daily');
-  await expect(page.getByRole('heading', { name: /Sunday as the default first day/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /no listed land neighbours/i })).toBeVisible();
 
   await page.clock.setFixedTime(new Date(2026, 10, 25, 0, 1));
   await page.evaluate(() => window.dispatchEvent(new Event('focus')));
-  await expect(page.getByRole('heading', { name: /12-hour clock/ })).toBeVisible();
-  await expect(page.locator('.geo-roster-item')).toHaveCount(12);
+  await expect(page.getByRole('heading', { name: /are landlocked/ })).toBeVisible();
+  await page.getByRole('button',{name:/country list/i}).click();
+  await expect(page.locator('.geo-roster-item')).toHaveCount(32);
   await page.locator('button.geo-roster-item[data-code="US"]').click();
   await page.reload();
+  await page.getByRole('button',{name:/country list/i}).click();
   await expect(page.locator('button.geo-roster-item[data-code="US"]')).toHaveAttribute('aria-pressed', 'true');
 
   async function skipFive() {
@@ -143,18 +151,48 @@ test('local dates rotate the preview, preserve progress, and let past editions p
 
   await page.clock.setFixedTime(new Date(2026, 10, 26, 12));
   await page.goto('/#/daily');
-  await expect(page.getByRole('heading', { name: /24-hour clock/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /list Portuguese/ })).toBeVisible();
+  await page.getByRole('button',{name:/country list/i}).click();
   await expect(page.locator('button.geo-roster-item[data-code="US"]')).toHaveAttribute('aria-pressed', 'false');
 
-  await page.clock.setFixedTime(new Date(2026, 10, 27, 12));
+  await page.clock.setFixedTime(new Date(2026, 11, 4, 12));
   await page.evaluate(() => window.dispatchEvent(new Event('focus')));
   await expect(page.getByRole('heading', { name: 'NO EDITION FOR THIS DATE' })).toBeVisible();
   await page.getByText('PREVIEW EDITION ARCHIVE', { exact: true }).click();
   await page.getByRole('link', { name: '2026-11-24', exact: true }).click();
   await expect(page.getByText(/ARCHIVE 2026-11-24 · NO SAVING/)).toBeVisible();
-  await expect(page.getByRole('heading', { name: /Sunday as the default first day/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /no listed land neighbours/i })).toBeVisible();
   await skipFive();
   await page.getByRole('link', { name: /open your personal atlas/i }).click();
   await expect(page.locator('.stage11-atlas-entry')).toHaveCount(1);
   await expect(page.locator('.stage11-atlas-entry')).toContainText('2026-11-25');
+});
+
+test('one hint narrows one round without exposing answers or resetting on reload', async ({ page }) => {
+  await page.goto('/#/daily');
+  const dimmed = page.locator('path.hint-excluded');
+  await expect(dimmed).toHaveCount(0);
+  await page.getByRole('button', { name: /1 daily hint/ }).click();
+  expect(await dimmed.count()).toBeGreaterThan(0);
+  await page.reload();
+  await expect(page.getByRole('button', { name: /hint active/i })).toBeDisabled();
+  await page.getByRole('button', { name: /skip \/ reveal/i }).click();
+  await page.getByRole('button', { name: /next round/i }).click();
+  await expect(page.getByRole('button', { name: /Daily hint used/i })).toBeDisabled();
+  await expect(dimmed).toHaveCount(0);
+  await page.clock.setFixedTime(new Date(2026, 10, 25, 12));
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect(page.getByRole('button', { name: /1 daily hint/ })).toBeEnabled();
+});
+
+test('mobile cover keeps the title, artwork, copy and play button inside the screen', async ({ page }) => {
+  for (const width of [320, 347, 375, 390, 430]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    for (const selector of ['.hero-word--first','.hero-word--second','.hero-art-window','.hero-copy','.play-button']) {
+      const box = await page.locator(selector).boundingBox();
+      expect(box!.x, selector).toBeGreaterThanOrEqual(0);
+      expect(box!.x + box!.width, selector).toBeLessThanOrEqual(width);
+    }
+  }
 });

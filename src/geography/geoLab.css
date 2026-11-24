@@ -73,3 +73,13 @@
   outline: 3px solid currentColor;
   outline-offset: 3px;
 }
+
+.geolab.stage12 { padding: clamp(12px, 2vw, 28px); }
+.daily-mast { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:6px 12px; border-bottom:2px solid var(--ink); margin-bottom:12px; padding-bottom:8px; }
+.daily-mast h1 { font-size:clamp(25px, 3.2vw, 44px); line-height:1.05; }
+.daily-mast p, .daily-notes { font-size:12px; }
+.daily-notes { margin:16px 0 8px; }
+.daily-notes a { text-decoration:underline; }
+.geo-country.hint-excluded:not(.geo-country--selected) { fill:#cbc4ae; stroke-width:.65; }
+.geo-pin.hint-excluded:not(.geo-pin--selected) circle { fill:#cbc4ae; }
+.geolab.stage12 .geo-main { max-width:none; }

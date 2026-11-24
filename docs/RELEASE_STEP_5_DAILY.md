@@ -27,3 +27,11 @@ npm run release:verify-build
 ```
 
 `public/data/geo/daily_preview_v1.json` is generated from the pinned XML, question definitions and the preserved pilot IDs. Omit `--check` to regenerate after an approved content change. Independent editorial, geographic and real-device review remain pending. Public release is prohibited.
+
+## Playtest revision — 24 November 2026
+
+The current local preview has ten consecutive full-map editions from 24 November through 3 December 2026. Each date contains five different topics. All 32 mapped countries are playable in each new round. One optional hint per browser and local date dims half the nonmatches in one round. Existing claims and the F0.7 calculation use the full playable map. The alphabetical country list provides keyboard and touch access. Past editions are available as unsaved practice.
+
+The three original editions described above retain their round data, date-only archive links and Atlas records. The archive also offers a link to resume an original same-day checkpoint. The revised editions use separate IDs.
+
+The 50 questions are defined in `tools/field_editions.py`. The generator checks the archived Countries database snapshot and CLDR source against their SHA-256 values. Each reveal identifies its source. Country classifications, border lists, names and statistics follow those snapshots. The Countries database is distributed under ODbL 1.0 with its license in `data/countries/LICENSE`. Independent factual and physical-device review remain open.
