@@ -1,0 +1,7 @@
+$ npm run lint
+
+> invisible-borders@0.11.0-stage11 lint
+> eslint .
+
+
+

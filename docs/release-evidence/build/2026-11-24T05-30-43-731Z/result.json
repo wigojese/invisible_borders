@@ -1,0 +1,106 @@
+{
+  "phase": "RELEASE_READINESS_STEP_1_BUILD",
+  "mode": "--verify",
+  "checkedAt": "2026-11-24T05:30:43.733Z",
+  "machine": {
+    "node": "v24.22.3",
+    "platform": "linux",
+    "arch": "x64",
+    "hostname": "b7b95754e85a"
+  },
+  "requiredNodeCompatible": true,
+  "files": {
+    "packageJson": true,
+    "packageLock": true,
+    "nodeModules": true,
+    "compiledDist": true,
+    "compiledSmokeSuite": true,
+    "playwrightConfig": true,
+    "unitTests": true
+  },
+  "steps": [
+    {
+      "label": "npm-clean-install",
+      "started": "2026-11-24T05:30:43.733Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "01_npm-clean-install.log",
+      "passed": true
+    },
+    {
+      "label": "typecheck",
+      "started": "2026-11-24T05:30:50.002Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "02_typecheck.log",
+      "passed": true
+    },
+    {
+      "label": "lint",
+      "started": "2026-11-24T05:30:53.043Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "03_lint.log",
+      "passed": true
+    },
+    {
+      "label": "unit-tests",
+      "started": "2026-11-24T05:30:56.908Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "04_unit-tests.log",
+      "passed": true
+    },
+    {
+      "label": "production-build",
+      "started": "2026-11-24T05:30:57.965Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "05_production-build.log",
+      "passed": true
+    },
+    {
+      "label": "browser-install",
+      "started": "2026-11-24T05:31:01.772Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "06_browser-install.log",
+      "passed": true
+    },
+    {
+      "label": "compiled-browser-tests",
+      "started": "2026-11-24T05:31:02.819Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "07_compiled-browser-tests.log",
+      "passed": true
+    },
+    {
+      "label": "dependency-tree",
+      "started": "2026-11-24T05:31:14.809Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "08_dependency-tree.log",
+      "passed": true
+    },
+    {
+      "label": "security-audit",
+      "started": "2026-11-24T05:31:15.527Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "09_security-audit.log",
+      "passed": true
+    },
+    {
+      "label": "pipeline",
+      "passed": true,
+      "note": "Build and compiled-browser checks passed on this machine; independent code review and all other P0 gates are still required."
+    }
+  ],
+  "buildGate": "BLOCKED",
+  "deploymentAuthorized": false,
+  "compiledArtifacts": [
+    "dist/index.html"
+  ],
+  "verifiedBuildOnThisMachine": true
+}
