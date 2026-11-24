@@ -19,6 +19,9 @@ def build():
     xml = ET.fromstring(checked_bytes()["supplementalData.xml"])
     languages = {r.get("type"): [v.get("type") for v in r if v.get("officialStatus") in {"official","de_facto_official"}]
                  for r in xml.findall("territoryInfo/territory")}
+    geo = json.loads((SOURCE.parents[2] / "public/data/geo/natural_earth_50m_pilot.json").read_bytes())
+    features = {r["id"] for r in geo["features"]}
+    special_ids = {"XK":"KOS","PS":"PSX","SS":"SDS"}
     countries = {}
     for row in rows:
         code = row["cca2"]
@@ -26,7 +29,11 @@ def build():
         aliases = sorted({n for n in names if len(n)>2 and n != row["name"]["common"]})
         if code in {"US","GB"}:
             aliases += ["US","USA","U.S.A."] if code == "US" else ["UK"]
-        countries[code] = dict(name=row["name"]["common"], aliases=aliases)
+        feature = geo["roster"].get(code, {}).get("featureId", special_ids.get(code,row["cca3"]))
+        assert feature in features
+        countries[code] = dict(name=row["name"]["common"], aliases=aliases, feature=feature,
+                               small=row["area"] < 2000)
+    assert len({r["feature"] for r in countries.values()}) == len(countries)
     editions = []
     for index, puzzles in enumerate(DAYS):
         rounds = []

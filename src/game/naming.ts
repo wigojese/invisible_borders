@@ -1,7 +1,7 @@
 import bank from './worldNaming.json';
 
 export const editions = bank.editions;
-export const countries: Record<string, {name:string; aliases:string[]}> = bank.countries;
+export const countries: Record<string, {name:string; aliases:string[]; feature:string; small:boolean}> = bank.countries;
 export const PREP_MS = 3000;
 export const PLAY_MS = 30000;
 export const keyFor = (day:string) => 'invisibleBorders.naming.v1.'+day;

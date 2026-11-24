@@ -8,3 +8,26 @@
 .naming-card label {display:block;font-weight:bold}
 .naming-clock {font:bold 32px monospace}
 .naming a {text-decoration:underline}
+.naming { --bar-ink:#20232a; --stock:#fff4e0; }
+.naming .naming-card,.naming .score-strip {max-width:64rem}
+.score-strip {background:var(--stock);color:var(--bar-ink);border:3px solid var(--bar-ink);padding:12px 16px;margin:16px 5px 16px 0;box-shadow:4px 4px var(--bar-ink)}
+.score-strip>div:first-child {display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;font:bold .85rem monospace;text-transform:uppercase}
+.score-strip b {font:bold 1.35rem monospace}
+.score-track {position:relative;margin:10px 4px 6px;height:18px;border:2px solid var(--bar-ink);background:repeating-linear-gradient(100deg,transparent 0 5px,#20232a22 5px 6px)}
+.score-track i {display:block;height:100%;background:var(--coral);transition:width .18s ease}
+.score-track em {position:absolute;top:-6px;bottom:-4px;border-left:4px solid var(--bar-ink)}
+.score-track em::before {content:'';position:absolute;left:-6px;top:-3px;width:8px;height:8px;transform:rotate(45deg);background:var(--yellow);border:2px solid var(--bar-ink)}
+.score-strip small,.map-tools span {font: .75rem monospace}
+.guess-map {margin-top:15px}
+.guess-map svg {background:#173e85;border:3px solid #20232a;touch-action:none}
+.guess-map svg>path {fill:#eee;stroke:#444;stroke-width:.55;vector-effect:non-scaling-stroke}
+.guess-map svg>path:focus-visible {outline:2px solid #111}
+.guess-map svg>path[aria-disabled=false],.guess-map g[data-code] {cursor:pointer}
+.guess-map circle {fill:#fff;stroke:#222}
+.guess-map line {stroke:#222}
+.guess-map text {text-anchor:middle;dominant-baseline:central;fill:#111;stroke:white;stroke-width:2;paint-order:stroke;font:bold 12px sans-serif;pointer-events:none}
+.world-disputes {fill:none;stroke:#444;stroke-width:.8;stroke-dasharray:3 2;pointer-events:none}
+.map-tools {display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:5px}
+.map-tools span {margin-right:auto}
+@media(prefers-reduced-motion:reduce){.score-track i{transition:none}}
+.average-label::before {content:'';display:inline-block;width:.55em;height:.55em;border:2px solid var(--ink);background:var(--yellow);transform:rotate(45deg);margin-right:.5em}

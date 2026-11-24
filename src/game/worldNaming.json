@@ -5,7 +5,9 @@
       "aliases": [
         "Afġānistān",
         "Islamic Republic of Afghanistan"
-      ]
+      ],
+      "feature": "AFG",
+      "small": false
     },
     "AO": {
       "name": "Angola",
@@ -13,7 +15,9 @@
         "Republic of Angola",
         "República de Angola",
         "ʁɛpublika de an'ɡɔla"
-      ]
+      ],
+      "feature": "AGO",
+      "small": false
     },
     "AL": {
       "name": "Albania",
@@ -22,28 +26,36 @@
         "Shqipnia",
         "Shqipëri",
         "Shqipëria"
-      ]
+      ],
+      "feature": "ALB",
+      "small": false
     },
     "AD": {
       "name": "Andorra",
       "aliases": [
         "Principality of Andorra",
         "Principat d'Andorra"
-      ]
+      ],
+      "feature": "AND",
+      "small": true
     },
     "AE": {
       "name": "United Arab Emirates",
       "aliases": [
         "Emirates",
         "UAE"
-      ]
+      ],
+      "feature": "ARE",
+      "small": false
     },
     "AR": {
       "name": "Argentina",
       "aliases": [
         "Argentine Republic",
         "República Argentina"
-      ]
+      ],
+      "feature": "ARG",
+      "small": false
     },
     "AM": {
       "name": "Armenia",
@@ -51,17 +63,23 @@
         "Hayastan",
         "Republic of Armenia",
         "Հայաստանի Հանրապետություն"
-      ]
+      ],
+      "feature": "ARM",
+      "small": false
     },
     "AG": {
       "name": "Antigua and Barbuda",
-      "aliases": []
+      "aliases": [],
+      "feature": "ATG",
+      "small": true
     },
     "AU": {
       "name": "Australia",
       "aliases": [
         "Commonwealth of Australia"
-      ]
+      ],
+      "feature": "AUS",
+      "small": false
     },
     "AT": {
       "name": "Austria",
@@ -69,14 +87,18 @@
         "Oesterreich",
         "Osterreich",
         "Republic of Austria"
-      ]
+      ],
+      "feature": "AUT",
+      "small": false
     },
     "AZ": {
       "name": "Azerbaijan",
       "aliases": [
         "Azərbaycan Respublikası",
         "Republic of Azerbaijan"
-      ]
+      ],
+      "feature": "AZE",
+      "small": false
     },
     "BI": {
       "name": "Burundi",
@@ -84,7 +106,9 @@
         "Republic of Burundi",
         "Republika y'Uburundi",
         "République du Burundi"
-      ]
+      ],
+      "feature": "BDI",
+      "small": false
     },
     "BE": {
       "name": "Belgium",
@@ -97,52 +121,68 @@
         "Koninkrijk België",
         "Königreich Belgien",
         "Royaume de Belgique"
-      ]
+      ],
+      "feature": "BEL",
+      "small": false
     },
     "BJ": {
       "name": "Benin",
       "aliases": [
         "Republic of Benin",
         "République du Bénin"
-      ]
+      ],
+      "feature": "BEN",
+      "small": false
     },
     "BF": {
       "name": "Burkina Faso",
-      "aliases": []
+      "aliases": [],
+      "feature": "BFA",
+      "small": false
     },
     "BD": {
       "name": "Bangladesh",
       "aliases": [
         "Gônôprôjatôntri Bangladesh",
         "People's Republic of Bangladesh"
-      ]
+      ],
+      "feature": "BGD",
+      "small": false
     },
     "BG": {
       "name": "Bulgaria",
       "aliases": [
         "Republic of Bulgaria",
         "Република България"
-      ]
+      ],
+      "feature": "BGR",
+      "small": false
     },
     "BH": {
       "name": "Bahrain",
       "aliases": [
         "Kingdom of Bahrain",
         "Mamlakat al-Baḥrayn"
-      ]
+      ],
+      "feature": "BHR",
+      "small": true
     },
     "BS": {
       "name": "Bahamas",
       "aliases": [
         "Commonwealth of the Bahamas"
-      ]
+      ],
+      "feature": "BHS",
+      "small": false
     },
     "BA": {
       "name": "Bosnia and Herzegovina",
       "aliases": [
         "Bosnia-Herzegovina",
         "Босна и Херцеговина"
-      ]
+      ],
+      "feature": "BIH",
+      "small": false
     },
     "BY": {
       "name": "Belarus",
@@ -151,11 +191,15 @@
         "Republic of Belarus",
         "Белоруссия",
         "Республика Белоруссия"
-      ]
+      ],
+      "feature": "BLR",
+      "small": false
     },
     "BZ": {
       "name": "Belize",
-      "aliases": []
+      "aliases": [],
+      "feature": "BLZ",
+      "small": false
     },
     "BO": {
       "name": "Bolivia",
@@ -168,7 +212,9 @@
         "Tetã Volívia",
         "Wuliwya",
         "Wuliwya Suyu"
-      ]
+      ],
+      "feature": "BOL",
+      "small": false
     },
     "BR": {
       "name": "Brazil",
@@ -176,11 +222,15 @@
         "Brasil",
         "Federative Republic of Brazil",
         "República Federativa do Brasil"
-      ]
+      ],
+      "feature": "BRA",
+      "small": false
     },
     "BB": {
       "name": "Barbados",
-      "aliases": []
+      "aliases": [],
+      "feature": "BRB",
+      "small": true
     },
     "BN": {
       "name": "Brunei",
@@ -189,30 +239,40 @@
         "Nation of Brunei",
         "Nation of Brunei, Abode of Peace",
         "the Abode of Peace"
-      ]
+      ],
+      "feature": "BRN",
+      "small": false
     },
     "BT": {
       "name": "Bhutan",
       "aliases": [
         "Kingdom of Bhutan"
-      ]
+      ],
+      "feature": "BTN",
+      "small": false
     },
     "BW": {
       "name": "Botswana",
       "aliases": [
         "Lefatshe la Botswana",
         "Republic of Botswana"
-      ]
+      ],
+      "feature": "BWA",
+      "small": false
     },
     "CF": {
       "name": "Central African Republic",
       "aliases": [
         "République centrafricaine"
-      ]
+      ],
+      "feature": "CAF",
+      "small": false
     },
     "CA": {
       "name": "Canada",
-      "aliases": []
+      "aliases": [],
+      "feature": "CAN",
+      "small": false
     },
     "CH": {
       "name": "Switzerland",
@@ -222,14 +282,18 @@
         "Svizra",
         "Svizzera",
         "Swiss Confederation"
-      ]
+      ],
+      "feature": "CHE",
+      "small": false
     },
     "CL": {
       "name": "Chile",
       "aliases": [
         "Republic of Chile",
         "República de Chile"
-      ]
+      ],
+      "feature": "CHL",
+      "small": false
     },
     "CN": {
       "name": "China",
@@ -240,7 +304,9 @@
         "Zhōngguó",
         "Zhōnghuá Rénmín Gònghéguó",
         "中华人民共和国"
-      ]
+      ],
+      "feature": "CHN",
+      "small": false
     },
     "CI": {
       "name": "Ivory Coast",
@@ -249,14 +315,18 @@
         "Côte d'Ivoire",
         "Republic of Côte d'Ivoire",
         "République de Côte d'Ivoire"
-      ]
+      ],
+      "feature": "CIV",
+      "small": false
     },
     "CM": {
       "name": "Cameroon",
       "aliases": [
         "Republic of Cameroon",
         "République du Cameroun"
-      ]
+      ],
+      "feature": "CMR",
+      "small": false
     },
     "CD": {
       "name": "DR Congo",
@@ -266,21 +336,27 @@
         "DRC",
         "Democratic Republic of Congo",
         "Democratic Republic of the Congo"
-      ]
+      ],
+      "feature": "COD",
+      "small": false
     },
     "CG": {
       "name": "Congo",
       "aliases": [
         "Congo-Brazzaville",
         "Republic of the Congo"
-      ]
+      ],
+      "feature": "COG",
+      "small": false
     },
     "CO": {
       "name": "Colombia",
       "aliases": [
         "Republic of Colombia",
         "República de Colombia"
-      ]
+      ],
+      "feature": "COL",
+      "small": false
     },
     "KM": {
       "name": "Comoros",
@@ -289,28 +365,36 @@
         "Union des Comores",
         "Union of the Comoros",
         "al-Ittiḥād al-Qumurī"
-      ]
+      ],
+      "feature": "COM",
+      "small": true
     },
     "CV": {
       "name": "Cape Verde",
       "aliases": [
         "Republic of Cabo Verde",
         "República de Cabo Verde"
-      ]
+      ],
+      "feature": "CPV",
+      "small": false
     },
     "CR": {
       "name": "Costa Rica",
       "aliases": [
         "Republic of Costa Rica",
         "República de Costa Rica"
-      ]
+      ],
+      "feature": "CRI",
+      "small": false
     },
     "CU": {
       "name": "Cuba",
       "aliases": [
         "Republic of Cuba",
         "República de Cuba"
-      ]
+      ],
+      "feature": "CUB",
+      "small": false
     },
     "CY": {
       "name": "Cyprus",
@@ -320,7 +404,9 @@
         "Kıbrıs Cumhuriyeti",
         "Republic of Cyprus",
         "Κυπριακή Δημοκρατία"
-      ]
+      ],
+      "feature": "CYP",
+      "small": false
     },
     "CZ": {
       "name": "Czechia",
@@ -328,14 +414,18 @@
         "Czech Republic",
         "Česko",
         "Česká republika"
-      ]
+      ],
+      "feature": "CZE",
+      "small": false
     },
     "DE": {
       "name": "Germany",
       "aliases": [
         "Bundesrepublik Deutschland",
         "Federal Republic of Germany"
-      ]
+      ],
+      "feature": "DEU",
+      "small": false
     },
     "DJ": {
       "name": "Djibouti",
@@ -346,7 +436,9 @@
         "Jamhuuriyadda Jabuuti",
         "Republic of Djibouti",
         "République de Djibouti"
-      ]
+      ],
+      "feature": "DJI",
+      "small": false
     },
     "DM": {
       "name": "Dominica",
@@ -354,7 +446,9 @@
         "Commonwealth of Dominica",
         "Dominique",
         "Wai‘tu kubuli"
-      ]
+      ],
+      "feature": "DMA",
+      "small": true
     },
     "DK": {
       "name": "Denmark",
@@ -362,11 +456,15 @@
         "Danmark",
         "Kingdom of Denmark",
         "Kongeriget Danmark"
-      ]
+      ],
+      "feature": "DNK",
+      "small": false
     },
     "DO": {
       "name": "Dominican Republic",
-      "aliases": []
+      "aliases": [],
+      "feature": "DOM",
+      "small": false
     },
     "DZ": {
       "name": "Algeria",
@@ -374,20 +472,26 @@
         "Algérie",
         "Dzayer",
         "People's Democratic Republic of Algeria"
-      ]
+      ],
+      "feature": "DZA",
+      "small": false
     },
     "EC": {
       "name": "Ecuador",
       "aliases": [
         "Republic of Ecuador",
         "República del Ecuador"
-      ]
+      ],
+      "feature": "ECU",
+      "small": false
     },
     "EG": {
       "name": "Egypt",
       "aliases": [
         "Arab Republic of Egypt"
-      ]
+      ],
+      "feature": "EGY",
+      "small": false
     },
     "ER": {
       "name": "Eritrea",
@@ -397,14 +501,18 @@
         "State of Eritrea",
         "ʾErtrā",
         "ሃገረ ኤርትራ"
-      ]
+      ],
+      "feature": "ERI",
+      "small": false
     },
     "ES": {
       "name": "Spain",
       "aliases": [
         "Kingdom of Spain",
         "Reino de España"
-      ]
+      ],
+      "feature": "ESP",
+      "small": false
     },
     "EE": {
       "name": "Estonia",
@@ -412,7 +520,9 @@
         "Eesti",
         "Eesti Vabariik",
         "Republic of Estonia"
-      ]
+      ],
+      "feature": "EST",
+      "small": false
     },
     "ET": {
       "name": "Ethiopia",
@@ -420,7 +530,9 @@
         "Federal Democratic Republic of Ethiopia",
         "ʾĪtyōṗṗyā",
         "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
-      ]
+      ],
+      "feature": "ETH",
+      "small": false
     },
     "FI": {
       "name": "Finland",
@@ -429,7 +541,9 @@
         "Republiken Finland",
         "Suomen tasavalta",
         "Suomi"
-      ]
+      ],
+      "feature": "FIN",
+      "small": false
     },
     "FJ": {
       "name": "Fiji",
@@ -438,28 +552,36 @@
         "Matanitu ko Viti",
         "Republic of Fiji",
         "Viti"
-      ]
+      ],
+      "feature": "FJI",
+      "small": false
     },
     "FR": {
       "name": "France",
       "aliases": [
         "French Republic",
         "République française"
-      ]
+      ],
+      "feature": "FXX",
+      "small": false
     },
     "FM": {
       "name": "Micronesia",
       "aliases": [
         "Federated States of Micronesia",
         "Micronesia, Federated States of"
-      ]
+      ],
+      "feature": "FSM",
+      "small": true
     },
     "GA": {
       "name": "Gabon",
       "aliases": [
         "Gabonese Republic",
         "République Gabonaise"
-      ]
+      ],
+      "feature": "GAB",
+      "small": false
     },
     "GB": {
       "name": "United Kingdom",
@@ -467,39 +589,51 @@
         "Great Britain",
         "United Kingdom of Great Britain and Northern Ireland",
         "UK"
-      ]
+      ],
+      "feature": "GBR",
+      "small": false
     },
     "GE": {
       "name": "Georgia",
       "aliases": [
         "Sakartvelo"
-      ]
+      ],
+      "feature": "GEO",
+      "small": false
     },
     "GH": {
       "name": "Ghana",
       "aliases": [
         "Republic of Ghana"
-      ]
+      ],
+      "feature": "GHA",
+      "small": false
     },
     "GN": {
       "name": "Guinea",
       "aliases": [
         "Republic of Guinea",
         "République de Guinée"
-      ]
+      ],
+      "feature": "GIN",
+      "small": false
     },
     "GM": {
       "name": "Gambia",
       "aliases": [
         "Republic of the Gambia"
-      ]
+      ],
+      "feature": "GMB",
+      "small": false
     },
     "GW": {
       "name": "Guinea-Bissau",
       "aliases": [
         "Republic of Guinea-Bissau",
         "República da Guiné-Bissau"
-      ]
+      ],
+      "feature": "GNB",
+      "small": false
     },
     "GQ": {
       "name": "Equatorial Guinea",
@@ -508,7 +642,9 @@
         "República da Guiné Equatorial",
         "República de Guinea Ecuatorial",
         "République de Guinée équatoriale"
-      ]
+      ],
+      "feature": "GNQ",
+      "small": false
     },
     "GR": {
       "name": "Greece",
@@ -516,30 +652,40 @@
         "Elláda",
         "Hellenic Republic",
         "Ελληνική Δημοκρατία"
-      ]
+      ],
+      "feature": "GRC",
+      "small": false
     },
     "GD": {
       "name": "Grenada",
-      "aliases": []
+      "aliases": [],
+      "feature": "GRD",
+      "small": true
     },
     "GT": {
       "name": "Guatemala",
       "aliases": [
         "Republic of Guatemala"
-      ]
+      ],
+      "feature": "GTM",
+      "small": false
     },
     "GY": {
       "name": "Guyana",
       "aliases": [
         "Co-operative Republic of Guyana"
-      ]
+      ],
+      "feature": "GUY",
+      "small": false
     },
     "HN": {
       "name": "Honduras",
       "aliases": [
         "Republic of Honduras",
         "República de Honduras"
-      ]
+      ],
+      "feature": "HND",
+      "small": false
     },
     "HR": {
       "name": "Croatia",
@@ -547,7 +693,9 @@
         "Hrvatska",
         "Republic of Croatia",
         "Republika Hrvatska"
-      ]
+      ],
+      "feature": "HRV",
+      "small": false
     },
     "HT": {
       "name": "Haiti",
@@ -555,18 +703,24 @@
         "Repiblik Ayiti",
         "Republic of Haiti",
         "République d'Haïti"
-      ]
+      ],
+      "feature": "HTI",
+      "small": false
     },
     "HU": {
       "name": "Hungary",
-      "aliases": []
+      "aliases": [],
+      "feature": "HUN",
+      "small": false
     },
     "ID": {
       "name": "Indonesia",
       "aliases": [
         "Republic of Indonesia",
         "Republik Indonesia"
-      ]
+      ],
+      "feature": "IDN",
+      "small": false
     },
     "IN": {
       "name": "India",
@@ -575,7 +729,9 @@
         "Bhārat",
         "Republic of India",
         "இந்தியா"
-      ]
+      ],
+      "feature": "IND",
+      "small": false
     },
     "IE": {
       "name": "Ireland",
@@ -583,7 +739,9 @@
         "Poblacht na hÉireann",
         "Republic of Ireland",
         "Éire"
-      ]
+      ],
+      "feature": "IRL",
+      "small": false
     },
     "IR": {
       "name": "Iran",
@@ -591,14 +749,18 @@
         "Iran, Islamic Republic of",
         "Islamic Republic of Iran",
         "Jomhuri-ye Eslāmi-ye Irān"
-      ]
+      ],
+      "feature": "IRN",
+      "small": false
     },
     "IQ": {
       "name": "Iraq",
       "aliases": [
         "Jumhūriyyat al-‘Irāq",
         "Republic of Iraq"
-      ]
+      ],
+      "feature": "IRQ",
+      "small": false
     },
     "IS": {
       "name": "Iceland",
@@ -606,39 +768,51 @@
         "Island",
         "Lýðveldið Ísland",
         "Republic of Iceland"
-      ]
+      ],
+      "feature": "ISL",
+      "small": false
     },
     "IL": {
       "name": "Israel",
       "aliases": [
         "Medīnat Yisrā'el",
         "State of Israel"
-      ]
+      ],
+      "feature": "ISR",
+      "small": false
     },
     "IT": {
       "name": "Italy",
       "aliases": [
         "Italian Republic",
         "Repubblica italiana"
-      ]
+      ],
+      "feature": "ITA",
+      "small": false
     },
     "JM": {
       "name": "Jamaica",
-      "aliases": []
+      "aliases": [],
+      "feature": "JAM",
+      "small": false
     },
     "JO": {
       "name": "Jordan",
       "aliases": [
         "Hashemite Kingdom of Jordan",
         "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
-      ]
+      ],
+      "feature": "JOR",
+      "small": false
     },
     "JP": {
       "name": "Japan",
       "aliases": [
         "Nihon",
         "Nippon"
-      ]
+      ],
+      "feature": "JPN",
+      "small": false
     },
     "KZ": {
       "name": "Kazakhstan",
@@ -650,14 +824,18 @@
         "Казахстан",
         "Республика Казахстан",
         "Қазақстан Республикасы"
-      ]
+      ],
+      "feature": "KAZ",
+      "small": false
     },
     "KE": {
       "name": "Kenya",
       "aliases": [
         "Jamhuri ya Kenya",
         "Republic of Kenya"
-      ]
+      ],
+      "feature": "KEN",
+      "small": false
     },
     "KG": {
       "name": "Kyrgyzstan",
@@ -666,13 +844,17 @@
         "Kyrgyz Respublikasy",
         "Киргизия",
         "Кыргыз Республикасы"
-      ]
+      ],
+      "feature": "KGZ",
+      "small": false
     },
     "KH": {
       "name": "Cambodia",
       "aliases": [
         "Kingdom of Cambodia"
-      ]
+      ],
+      "feature": "KHM",
+      "small": false
     },
     "KI": {
       "name": "Kiribati",
@@ -680,13 +862,17 @@
         "Independent and Sovereign Republic of Kiribati",
         "Republic of Kiribati",
         "Ribaberiki Kiribati"
-      ]
+      ],
+      "feature": "KIR",
+      "small": true
     },
     "KN": {
       "name": "Saint Kitts and Nevis",
       "aliases": [
         "Federation of Saint Christopher and Nevis"
-      ]
+      ],
+      "feature": "KNA",
+      "small": true
     },
     "KR": {
       "name": "South Korea",
@@ -694,21 +880,27 @@
         "Korea, Republic of",
         "Republic of Korea",
         "남조선"
-      ]
+      ],
+      "feature": "KOR",
+      "small": false
     },
     "XK": {
       "name": "Kosovo",
       "aliases": [
         "Republic of Kosovo",
         "Република Косово"
-      ]
+      ],
+      "feature": "KOS",
+      "small": false
     },
     "KW": {
       "name": "Kuwait",
       "aliases": [
         "Dawlat al-Kuwait",
         "State of Kuwait"
-      ]
+      ],
+      "feature": "KWT",
+      "small": false
     },
     "LA": {
       "name": "Laos",
@@ -716,59 +908,77 @@
         "Lao",
         "Lao People's Democratic Republic",
         "Sathalanalat Paxathipatai Paxaxon Lao"
-      ]
+      ],
+      "feature": "LAO",
+      "small": false
     },
     "LB": {
       "name": "Lebanon",
       "aliases": [
         "Al-Jumhūrīyah Al-Libnānīyah",
         "Lebanese Republic"
-      ]
+      ],
+      "feature": "LBN",
+      "small": false
     },
     "LR": {
       "name": "Liberia",
       "aliases": [
         "Republic of Liberia"
-      ]
+      ],
+      "feature": "LBR",
+      "small": false
     },
     "LY": {
       "name": "Libya",
       "aliases": [
         "Dawlat Libya",
         "State of Libya"
-      ]
+      ],
+      "feature": "LBY",
+      "small": false
     },
     "LC": {
       "name": "Saint Lucia",
-      "aliases": []
+      "aliases": [],
+      "feature": "LCA",
+      "small": true
     },
     "LI": {
       "name": "Liechtenstein",
       "aliases": [
         "Fürstentum Liechtenstein",
         "Principality of Liechtenstein"
-      ]
+      ],
+      "feature": "LIE",
+      "small": true
     },
     "LK": {
       "name": "Sri Lanka",
       "aliases": [
         "Democratic Socialist Republic of Sri Lanka",
         "ilaṅkai"
-      ]
+      ],
+      "feature": "LKA",
+      "small": false
     },
     "LS": {
       "name": "Lesotho",
       "aliases": [
         "Kingdom of Lesotho",
         "Muso oa Lesotho"
-      ]
+      ],
+      "feature": "LSO",
+      "small": false
     },
     "LT": {
       "name": "Lithuania",
       "aliases": [
         "Lietuvos Respublika",
         "Republic of Lithuania"
-      ]
+      ],
+      "feature": "LTU",
+      "small": false
     },
     "LU": {
       "name": "Luxembourg",
@@ -777,28 +987,36 @@
         "Grand-Duché de Luxembourg",
         "Groussherzogtum Lëtzebuerg",
         "Großherzogtum Luxemburg"
-      ]
+      ],
+      "feature": "LUX",
+      "small": false
     },
     "LV": {
       "name": "Latvia",
       "aliases": [
         "Latvijas Republika",
         "Republic of Latvia"
-      ]
+      ],
+      "feature": "LVA",
+      "small": false
     },
     "MA": {
       "name": "Morocco",
       "aliases": [
         "Al-Mamlakah al-Maġribiyah",
         "Kingdom of Morocco"
-      ]
+      ],
+      "feature": "MAR",
+      "small": false
     },
     "MC": {
       "name": "Monaco",
       "aliases": [
         "Principality of Monaco",
         "Principauté de Monaco"
-      ]
+      ],
+      "feature": "MCO",
+      "small": true
     },
     "MD": {
       "name": "Moldova",
@@ -806,7 +1024,9 @@
         "Moldova, Republic of",
         "Republic of Moldova",
         "Republica Moldova"
-      ]
+      ],
+      "feature": "MDA",
+      "small": false
     },
     "MG": {
       "name": "Madagascar",
@@ -814,7 +1034,9 @@
         "Repoblikan'i Madagasikara",
         "Republic of Madagascar",
         "République de Madagascar"
-      ]
+      ],
+      "feature": "MDG",
+      "small": false
     },
     "MV": {
       "name": "Maldives",
@@ -822,7 +1044,9 @@
         "Dhivehi Raajjeyge Jumhooriyya",
         "Maldive Islands",
         "Republic of the Maldives"
-      ]
+      ],
+      "feature": "MDV",
+      "small": true
     },
     "MX": {
       "name": "Mexico",
@@ -830,14 +1054,18 @@
         "Estados Unidos Mexicanos",
         "Mexicanos",
         "United Mexican States"
-      ]
+      ],
+      "feature": "MEX",
+      "small": false
     },
     "MH": {
       "name": "Marshall Islands",
       "aliases": [
         "Aolepān Aorōkin M̧ajeļ",
         "Republic of the Marshall Islands"
-      ]
+      ],
+      "feature": "MHL",
+      "small": true
     },
     "MK": {
       "name": "North Macedonia",
@@ -847,21 +1075,27 @@
         "Republic of North Macedonia",
         "The former Yugoslav Republic of Macedonia",
         "Република Северна Македонија"
-      ]
+      ],
+      "feature": "MKD",
+      "small": false
     },
     "ML": {
       "name": "Mali",
       "aliases": [
         "Republic of Mali",
         "République du Mali"
-      ]
+      ],
+      "feature": "MLI",
+      "small": false
     },
     "MT": {
       "name": "Malta",
       "aliases": [
         "Repubblika ta' Malta",
         "Republic of Malta"
-      ]
+      ],
+      "feature": "MLT",
+      "small": true
     },
     "MM": {
       "name": "Myanmar",
@@ -869,62 +1103,82 @@
         "Burma",
         "Pyidaunzu Thanmăda Myăma Nainngandaw",
         "Republic of the Union of Myanmar"
-      ]
+      ],
+      "feature": "MMR",
+      "small": false
     },
     "ME": {
       "name": "Montenegro",
       "aliases": [
         "Crna Gora"
-      ]
+      ],
+      "feature": "MNE",
+      "small": false
     },
     "MN": {
       "name": "Mongolia",
-      "aliases": []
+      "aliases": [],
+      "feature": "MNG",
+      "small": false
     },
     "MZ": {
       "name": "Mozambique",
       "aliases": [
         "Republic of Mozambique",
         "República de Moçambique"
-      ]
+      ],
+      "feature": "MOZ",
+      "small": false
     },
     "MR": {
       "name": "Mauritania",
       "aliases": [
         "Islamic Republic of Mauritania",
         "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah"
-      ]
+      ],
+      "feature": "MRT",
+      "small": false
     },
     "MU": {
       "name": "Mauritius",
       "aliases": [
         "Republic of Mauritius",
         "République de Maurice"
-      ]
+      ],
+      "feature": "MUS",
+      "small": false
     },
     "MW": {
       "name": "Malawi",
       "aliases": [
         "Republic of Malawi"
-      ]
+      ],
+      "feature": "MWI",
+      "small": false
     },
     "MY": {
       "name": "Malaysia",
-      "aliases": []
+      "aliases": [],
+      "feature": "MYS",
+      "small": false
     },
     "NA": {
       "name": "Namibia",
       "aliases": [
         "Namibië",
         "Republic of Namibia"
-      ]
+      ],
+      "feature": "NAM",
+      "small": false
     },
     "NE": {
       "name": "Niger",
       "aliases": [
         "Nijar",
         "Republic of Niger"
-      ]
+      ],
+      "feature": "NER",
+      "small": false
     },
     "NG": {
       "name": "Nigeria",
@@ -932,14 +1186,18 @@
         "Federal Republic of Nigeria",
         "Naíjíríà",
         "Nijeriya"
-      ]
+      ],
+      "feature": "NGA",
+      "small": false
     },
     "NI": {
       "name": "Nicaragua",
       "aliases": [
         "Republic of Nicaragua",
         "República de Nicaragua"
-      ]
+      ],
+      "feature": "NIC",
+      "small": false
     },
     "NL": {
       "name": "Netherlands",
@@ -948,7 +1206,9 @@
         "Kingdom of the Netherlands",
         "Nederland",
         "The Netherlands"
-      ]
+      ],
+      "feature": "NLD",
+      "small": false
     },
     "NO": {
       "name": "Norway",
@@ -958,14 +1218,18 @@
         "Kongeriket Norge",
         "Noreg",
         "Norge"
-      ]
+      ],
+      "feature": "NOR",
+      "small": false
     },
     "NP": {
       "name": "Nepal",
       "aliases": [
         "Federal Democratic Republic of Nepal",
         "Loktāntrik Ganatantra Nepāl"
-      ]
+      ],
+      "feature": "NPL",
+      "small": false
     },
     "NR": {
       "name": "Nauru",
@@ -974,20 +1238,26 @@
         "Pleasant Island",
         "Republic of Nauru",
         "Ripublik Naoero"
-      ]
+      ],
+      "feature": "NRU",
+      "small": true
     },
     "NZ": {
       "name": "New Zealand",
       "aliases": [
         "Aotearoa"
-      ]
+      ],
+      "feature": "NZL",
+      "small": false
     },
     "OM": {
       "name": "Oman",
       "aliases": [
         "Salṭanat ʻUmān",
         "Sultanate of Oman"
-      ]
+      ],
+      "feature": "OMN",
+      "small": false
     },
     "PK": {
       "name": "Pakistan",
@@ -995,49 +1265,63 @@
         "Islamic Republic of Pakistan",
         "Islāmī Jumhūriya'eh Pākistān",
         "Pākistān"
-      ]
+      ],
+      "feature": "PAK",
+      "small": false
     },
     "PA": {
       "name": "Panama",
       "aliases": [
         "Republic of Panama",
         "República de Panamá"
-      ]
+      ],
+      "feature": "PAN",
+      "small": false
     },
     "PE": {
       "name": "Peru",
       "aliases": [
         "Republic of Peru",
         "República del Perú"
-      ]
+      ],
+      "feature": "PER",
+      "small": false
     },
     "PH": {
       "name": "Philippines",
       "aliases": [
         "Republic of the Philippines",
         "Repúblika ng Pilipinas"
-      ]
+      ],
+      "feature": "PHL",
+      "small": false
     },
     "PW": {
       "name": "Palau",
       "aliases": [
         "Beluu er a Belau",
         "Republic of Palau"
-      ]
+      ],
+      "feature": "PLW",
+      "small": true
     },
     "PG": {
       "name": "Papua New Guinea",
       "aliases": [
         "Independen Stet bilong Papua Niugini",
         "Independent State of Papua New Guinea"
-      ]
+      ],
+      "feature": "PNG",
+      "small": false
     },
     "PL": {
       "name": "Poland",
       "aliases": [
         "Republic of Poland",
         "Rzeczpospolita Polska"
-      ]
+      ],
+      "feature": "POL",
+      "small": false
     },
     "KP": {
       "name": "North Korea",
@@ -1048,7 +1332,9 @@
         "Korea, Democratic People's Republic of",
         "북조선",
         "조선민주주의인민공화국"
-      ]
+      ],
+      "feature": "PRK",
+      "small": false
     },
     "PT": {
       "name": "Portugal",
@@ -1056,7 +1342,9 @@
         "Portuguesa",
         "Portuguese Republic",
         "República Portuguesa"
-      ]
+      ],
+      "feature": "PRT",
+      "small": false
     },
     "PY": {
       "name": "Paraguay",
@@ -1064,7 +1352,9 @@
         "Republic of Paraguay",
         "República del Paraguay",
         "Tetã Paraguái"
-      ]
+      ],
+      "feature": "PRY",
+      "small": false
     },
     "PS": {
       "name": "Palestine",
@@ -1072,14 +1362,18 @@
         "Dawlat Filasṭin",
         "Palestine, State of",
         "State of Palestine"
-      ]
+      ],
+      "feature": "PSX",
+      "small": false
     },
     "QA": {
       "name": "Qatar",
       "aliases": [
         "Dawlat Qaṭar",
         "State of Qatar"
-      ]
+      ],
+      "feature": "QAT",
+      "small": false
     },
     "RO": {
       "name": "Romania",
@@ -1087,14 +1381,18 @@
         "România",
         "Roumania",
         "Rumania"
-      ]
+      ],
+      "feature": "ROU",
+      "small": false
     },
     "RU": {
       "name": "Russia",
       "aliases": [
         "Russian Federation",
         "Российская Федерация"
-      ]
+      ],
+      "feature": "RUS",
+      "small": false
     },
     "RW": {
       "name": "Rwanda",
@@ -1102,7 +1400,9 @@
         "Republic of Rwanda",
         "Repubulika y'u Rwanda",
         "République du Rwanda"
-      ]
+      ],
+      "feature": "RWA",
+      "small": false
     },
     "SA": {
       "name": "Saudi Arabia",
@@ -1110,21 +1410,27 @@
         "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah",
         "Kingdom of Saudi Arabia",
         "Saudi"
-      ]
+      ],
+      "feature": "SAU",
+      "small": false
     },
     "SD": {
       "name": "Sudan",
       "aliases": [
         "Jumhūrīyat as-Sūdān",
         "Republic of the Sudan"
-      ]
+      ],
+      "feature": "SDN",
+      "small": false
     },
     "SN": {
       "name": "Senegal",
       "aliases": [
         "Republic of Senegal",
         "République du Sénégal"
-      ]
+      ],
+      "feature": "SEN",
+      "small": false
     },
     "SG": {
       "name": "Singapore",
@@ -1133,24 +1439,32 @@
         "Republik Singapura",
         "Singapura",
         "新加坡共和国"
-      ]
+      ],
+      "feature": "SGP",
+      "small": true
     },
     "SB": {
       "name": "Solomon Islands",
-      "aliases": []
+      "aliases": [],
+      "feature": "SLB",
+      "small": false
     },
     "SL": {
       "name": "Sierra Leone",
       "aliases": [
         "Republic of Sierra Leone"
-      ]
+      ],
+      "feature": "SLE",
+      "small": false
     },
     "SV": {
       "name": "El Salvador",
       "aliases": [
         "Republic of El Salvador",
         "República de El Salvador"
-      ]
+      ],
+      "feature": "SLV",
+      "small": false
     },
     "SM": {
       "name": "San Marino",
@@ -1158,7 +1472,9 @@
         "Most Serene Republic of San Marino",
         "Repubblica di San Marino",
         "Republic of San Marino"
-      ]
+      ],
+      "feature": "SMR",
+      "small": true
     },
     "SO": {
       "name": "Somalia",
@@ -1167,7 +1483,9 @@
         "Jamhuuriyadda Federaalka Soomaaliya",
         "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya",
         "aṣ-Ṣūmāl"
-      ]
+      ],
+      "feature": "SOM",
+      "small": false
     },
     "RS": {
       "name": "Serbia",
@@ -1177,13 +1495,17 @@
         "Srbija",
         "Република Србија",
         "Србија"
-      ]
+      ],
+      "feature": "SRB",
+      "small": false
     },
     "SS": {
       "name": "South Sudan",
       "aliases": [
         "Republic of South Sudan"
-      ]
+      ],
+      "feature": "SDS",
+      "small": false
     },
     "ST": {
       "name": "São Tomé and Príncipe",
@@ -1191,7 +1513,9 @@
         "Democratic Republic of São Tomé and Príncipe",
         "República Democrática de São Tomé e Príncipe",
         "Sao Tome and Principe"
-      ]
+      ],
+      "feature": "STP",
+      "small": true
     },
     "SR": {
       "name": "Suriname",
@@ -1200,28 +1524,36 @@
         "Republiek Suriname",
         "Sarnam",
         "Sranangron"
-      ]
+      ],
+      "feature": "SUR",
+      "small": false
     },
     "SK": {
       "name": "Slovakia",
       "aliases": [
         "Slovak Republic",
         "Slovenská republika"
-      ]
+      ],
+      "feature": "SVK",
+      "small": false
     },
     "SI": {
       "name": "Slovenia",
       "aliases": [
         "Republic of Slovenia",
         "Republika Slovenija"
-      ]
+      ],
+      "feature": "SVN",
+      "small": false
     },
     "SE": {
       "name": "Sweden",
       "aliases": [
         "Kingdom of Sweden",
         "Konungariket Sverige"
-      ]
+      ],
+      "feature": "SWE",
+      "small": false
     },
     "SZ": {
       "name": "Eswatini",
@@ -1232,7 +1564,9 @@
         "Swaziland",
         "Umbuso weSwatini",
         "weSwatini"
-      ]
+      ],
+      "feature": "SWZ",
+      "small": false
     },
     "SC": {
       "name": "Seychelles",
@@ -1240,14 +1574,18 @@
         "Repiblik Sesel",
         "Republic of Seychelles",
         "République des Seychelles"
-      ]
+      ],
+      "feature": "SYC",
+      "small": true
     },
     "SY": {
       "name": "Syria",
       "aliases": [
         "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah",
         "Syrian Arab Republic"
-      ]
+      ],
+      "feature": "SYR",
+      "small": false
     },
     "TD": {
       "name": "Chad",
@@ -1255,7 +1593,9 @@
         "Republic of Chad",
         "République du Tchad",
         "Tchad"
-      ]
+      ],
+      "feature": "TCD",
+      "small": false
     },
     "TG": {
       "name": "Togo",
@@ -1263,7 +1603,9 @@
         "République Togolaise",
         "Togolese",
         "Togolese Republic"
-      ]
+      ],
+      "feature": "TGO",
+      "small": false
     },
     "TH": {
       "name": "Thailand",
@@ -1273,7 +1615,9 @@
         "Ratcha Anachak Thai",
         "Thai",
         "ราชอาณาจักรไทย"
-      ]
+      ],
+      "feature": "THA",
+      "small": false
     },
     "TJ": {
       "name": "Tajikistan",
@@ -1282,11 +1626,15 @@
         "Toçikiston",
         "Çumhuriyi Toçikiston",
         "Ҷумҳурии Тоҷикистон"
-      ]
+      ],
+      "feature": "TJK",
+      "small": false
     },
     "TM": {
       "name": "Turkmenistan",
-      "aliases": []
+      "aliases": [],
+      "feature": "TKM",
+      "small": false
     },
     "TL": {
       "name": "Timor-Leste",
@@ -1298,19 +1646,25 @@
         "Timor",
         "Timor Lorosae",
         "Timór Lorosa'e"
-      ]
+      ],
+      "feature": "TLS",
+      "small": false
     },
     "TO": {
       "name": "Tonga",
       "aliases": [
         "Kingdom of Tonga"
-      ]
+      ],
+      "feature": "TON",
+      "small": true
     },
     "TT": {
       "name": "Trinidad and Tobago",
       "aliases": [
         "Republic of Trinidad and Tobago"
-      ]
+      ],
+      "feature": "TTO",
+      "small": false
     },
     "TN": {
       "name": "Tunisia",
@@ -1318,7 +1672,9 @@
         "Republic of Tunisia",
         "Tunisian Republic",
         "al-Jumhūriyyah at-Tūnisiyyah"
-      ]
+      ],
+      "feature": "TUN",
+      "small": false
     },
     "TR": {
       "name": "Türkiye",
@@ -1327,11 +1683,15 @@
         "Republic of Türkiye",
         "Turkiye",
         "Türkiye Cumhuriyeti"
-      ]
+      ],
+      "feature": "TUR",
+      "small": false
     },
     "TV": {
       "name": "Tuvalu",
-      "aliases": []
+      "aliases": [],
+      "feature": "TUV",
+      "small": true
     },
     "TW": {
       "name": "Taiwan",
@@ -1342,7 +1702,9 @@
         "Táiwān",
         "Zhōnghuá Mínguó",
         "中華民國"
-      ]
+      ],
+      "feature": "TWN",
+      "small": false
     },
     "TZ": {
       "name": "Tanzania",
@@ -1350,27 +1712,35 @@
         "Jamhuri ya Muungano wa Tanzania",
         "Tanzania, United Republic of",
         "United Republic of Tanzania"
-      ]
+      ],
+      "feature": "TZA",
+      "small": false
     },
     "UG": {
       "name": "Uganda",
       "aliases": [
         "Jamhuri ya Uganda",
         "Republic of Uganda"
-      ]
+      ],
+      "feature": "UGA",
+      "small": false
     },
     "UA": {
       "name": "Ukraine",
       "aliases": [
         "Ukrayina"
-      ]
+      ],
+      "feature": "UKR",
+      "small": false
     },
     "UY": {
       "name": "Uruguay",
       "aliases": [
         "Oriental Republic of Uruguay",
         "República Oriental del Uruguay"
-      ]
+      ],
+      "feature": "URY",
+      "small": false
     },
     "US": {
       "name": "United States",
@@ -1380,7 +1750,9 @@
         "US",
         "USA",
         "U.S.A."
-      ]
+      ],
+      "feature": "USA",
+      "small": false
     },
     "UZ": {
       "name": "Uzbekistan",
@@ -1388,7 +1760,9 @@
         "O‘zbekiston Respublikasi",
         "Republic of Uzbekistan",
         "Ўзбекистон Республикаси"
-      ]
+      ],
+      "feature": "UZB",
+      "small": false
     },
     "VA": {
       "name": "Vatican City",
@@ -1397,11 +1771,15 @@
         "Stato della Città del Vaticano",
         "Vatican",
         "Vatican City State"
-      ]
+      ],
+      "feature": "VAT",
+      "small": true
     },
     "VC": {
       "name": "Saint Vincent and the Grenadines",
-      "aliases": []
+      "aliases": [],
+      "feature": "VCT",
+      "small": true
     },
     "VE": {
       "name": "Venezuela",
@@ -1409,7 +1787,9 @@
         "Bolivarian Republic of Venezuela",
         "República Bolivariana de Venezuela",
         "Venezuela, Bolivarian Republic of"
-      ]
+      ],
+      "feature": "VEN",
+      "small": false
     },
     "VN": {
       "name": "Vietnam",
@@ -1417,7 +1797,9 @@
         "Cộng hòa Xã hội chủ nghĩa Việt Nam",
         "Socialist Republic of Vietnam",
         "Viet Nam"
-      ]
+      ],
+      "feature": "VNM",
+      "small": false
     },
     "VU": {
       "name": "Vanuatu",
@@ -1425,14 +1807,18 @@
         "Republic of Vanuatu",
         "Ripablik blong Vanuatu",
         "République de Vanuatu"
-      ]
+      ],
+      "feature": "VUT",
+      "small": false
     },
     "WS": {
       "name": "Samoa",
       "aliases": [
         "Independent State of Samoa",
         "Malo Saʻoloto Tutoʻatasi o Sāmoa"
-      ]
+      ],
+      "feature": "WSM",
+      "small": false
     },
     "YE": {
       "name": "Yemen",
@@ -1440,7 +1826,9 @@
         "Republic of Yemen",
         "Yemeni Republic",
         "al-Jumhūriyyah al-Yamaniyyah"
-      ]
+      ],
+      "feature": "YEM",
+      "small": false
     },
     "ZA": {
       "name": "South Africa",
@@ -1448,19 +1836,25 @@
         "RSA",
         "Republic of South Africa",
         "Suid-Afrika"
-      ]
+      ],
+      "feature": "ZAF",
+      "small": false
     },
     "ZM": {
       "name": "Zambia",
       "aliases": [
         "Republic of Zambia"
-      ]
+      ],
+      "feature": "ZMB",
+      "small": false
     },
     "ZW": {
       "name": "Zimbabwe",
       "aliases": [
         "Republic of Zimbabwe"
-      ]
+      ],
+      "feature": "ZWE",
+      "small": false
     }
   },
   "editions": [
