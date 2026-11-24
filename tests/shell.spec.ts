@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 // Release-readiness smoke tests exercise the compiled Vite preview.
 // They intentionally assert that this remains a pilot, not a published Daily.
 test.beforeEach(async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 10, 24, 12));
   await page.goto('/');
   await page.evaluate(() => localStorage.clear());
 });
@@ -12,7 +13,7 @@ test('opening screen routes to the real five-round pilot, with release disclaime
   await page.getByRole('link', { name: /open the atlas/i }).click();
   await expect(page.getByRole('heading', { name: /the map has edges/i })).toBeVisible();
   await expect(page.getByText(/five-round pre-release pilot/i)).toBeVisible();
-  await expect(page.getByText(/same test questions repeat/i)).toBeVisible();
+  await expect(page.getByText(/each scheduled date has a different set/i)).toBeVisible();
   await expect(page.locator('.geo-roster-item')).toHaveCount(16);
 });
 
@@ -116,4 +117,44 @@ test('overseas map units never claim the parent and disputes do not intercept cl
     await page.mouse.click(inside.x, inside.y);
     await expect(roster).toHaveAttribute('aria-pressed', 'true');
   }
+});
+
+test('local dates rotate the preview, preserve progress, and let past editions play unsaved', async ({ page }) => {
+  await page.goto('/#/daily');
+  await expect(page.getByRole('heading', { name: /Sunday as the default first day/i })).toBeVisible();
+
+  await page.clock.setFixedTime(new Date(2026, 10, 25, 0, 1));
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect(page.getByRole('heading', { name: /12-hour clock/ })).toBeVisible();
+  await expect(page.locator('.geo-roster-item')).toHaveCount(12);
+  await page.locator('button.geo-roster-item[data-code="US"]').click();
+  await page.reload();
+  await expect(page.locator('button.geo-roster-item[data-code="US"]')).toHaveAttribute('aria-pressed', 'true');
+
+  async function skipFive() {
+    for (let step = 0; step < 5; step++) {
+      await page.getByRole('button', { name: /skip \/ reveal without claims/i }).click();
+      await page.getByRole('button', { name: step === 4 ? /see your atlas/i : /next round/i }).click();
+    }
+  }
+  await skipFive();
+  await page.getByRole('link', { name: /open your personal atlas/i }).click();
+  await expect(page.locator('.stage11-atlas-entry')).toContainText('2026-11-25');
+
+  await page.clock.setFixedTime(new Date(2026, 10, 26, 12));
+  await page.goto('/#/daily');
+  await expect(page.getByRole('heading', { name: /24-hour clock/ })).toBeVisible();
+  await expect(page.locator('button.geo-roster-item[data-code="US"]')).toHaveAttribute('aria-pressed', 'false');
+
+  await page.clock.setFixedTime(new Date(2026, 10, 27, 12));
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect(page.getByRole('heading', { name: 'NO EDITION FOR THIS DATE' })).toBeVisible();
+  await page.getByText('PREVIEW EDITION ARCHIVE', { exact: true }).click();
+  await page.getByRole('link', { name: '2026-11-24', exact: true }).click();
+  await expect(page.getByText(/ARCHIVE 2026-11-24 · NO SAVING/)).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Sunday as the default first day/i })).toBeVisible();
+  await skipFive();
+  await page.getByRole('link', { name: /open your personal atlas/i }).click();
+  await expect(page.locator('.stage11-atlas-entry')).toHaveCount(1);
+  await expect(page.locator('.stage11-atlas-entry')).toContainText('2026-11-25');
 });

@@ -21,6 +21,12 @@ for(let i=1;i<5;i++){
 }
 chk(state.phase==='complete','complete');chk(daily.loadDaily(rounds,date).phase==='complete','restore complete');chk(daily.loadAtlas().length===1,'atlas created');chk(daily.loadAtlas()[0].plates.length===5,'five plates');
 chk(!daily.loadDaily(rounds,'2026-11-24'),'different day does not resurrect old run');
+chk(daily.loadDaily(rounds,date,daily.EDITION)?.phase==='complete','legacy checkpoint migrates on matching date and edition');
+const revised='preview-correction-v2';
+chk(daily.loadDaily(rounds,date,revised)===null,'a new edition cannot inherit the old checkpoint');
+chk(daily.saveDaily(engine.initialRun(rounds),rounds,date,revised),'scoped edition save');
+chk(daily.loadDaily(rounds,date,revised)?.phase==='choosing','scoped edition can reload');
+chk(daily.loadDaily(rounds,date,daily.EDITION)?.phase==='complete','scoped edition leaves legacy checkpoint intact');
 let invalid=JSON.parse(mem[daily.PROGRESS_KEY]);invalid.completed[0].selected=['XX'];mem[daily.PROGRESS_KEY]=JSON.stringify(invalid);chk(daily.loadDaily(rounds,date)===null,'invalid saved code rejected');
 invalid=JSON.parse(mem[daily.PROGRESS_KEY]);invalid.completed[0].selected=['US','US'];mem[daily.PROGRESS_KEY]=JSON.stringify(invalid);chk(daily.loadDaily(rounds,date)===null,'duplicate selected codes rejected');
 invalid=JSON.parse(mem[daily.PROGRESS_KEY]);invalid.edition='wrong edition';mem[daily.PROGRESS_KEY]=JSON.stringify(invalid);chk(daily.loadDaily(rounds,date)===null,'wrong edition rejected');

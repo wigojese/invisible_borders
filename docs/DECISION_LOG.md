@@ -26,3 +26,4 @@ Records decisions, with the distinction between prior owner instructions and imp
 | 2026-11-24 | Owner, “approve and continue” | Approved the Step 1 build verification and authorized Step 2. |
 | 2026-11-24 | Owner, “approve, commit and continue” | Approved the Step 2 integration and authorized Step 3. |
 | 2026-11-24 | Owner, “i want to commint everything you did in gihthub, approve and continue” | Approved Step 3, authorized committing the work to GitHub and authorized Step 4. |
+| 2026-11-24 | Owner, “approve the Step 4 provenance work and authorize Step 5” | Approved Step 4 source provenance and authorized Step 5. Independent editorial sign-off remains open. |

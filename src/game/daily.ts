@@ -15,21 +15,21 @@ export function localDay(now = new Date()): string {
   return `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
 }
 function storage(): Storage | null {try {return typeof window==='undefined'?null:window.localStorage;}catch{return null;}}
-export function checkpointFromRun(state: RunState, rounds: readonly PlayRound[], day: string): Checkpoint {
+export function checkpointFromRun(state: RunState, rounds: readonly PlayRound[], day: string, edition = EDITION): Checkpoint {
   return {
-    edition: EDITION, day, active: state.active, phase:state.phase,
+    edition, day, active: state.active, phase:state.phase,
     completed: state.results.map((r,i)=>r?{id:rounds[i].id,selected:[...r.selected],skipped:r.skipped}:null).filter(r => r !== null),
     claims: state.phase==='choosing'?[...state.claims]:[],
     done: state.phase==='complete'
   };
 }
 /** Reconstruct results with the approved reducer: never trust scores saved in localStorage. */
-export function rehydrateCheckpoint(raw: unknown, rounds: readonly PlayRound[], day: string): RunState|null {
+export function rehydrateCheckpoint(raw: unknown, rounds: readonly PlayRound[], day: string, edition = EDITION): RunState|null {
   if(!raw||typeof raw!=='object'||!Array.isArray(rounds)||rounds.length!==5)return null;
   try {
     rounds.forEach(validateRound);
     const c=raw as Checkpoint;
-    if(c.edition!==EDITION||c.day!==day||!Array.isArray(c.completed)||!Array.isArray(c.claims)||typeof c.done!=='boolean'||c.completed.length>rounds.length||!Number.isInteger(c.active)||c.active<0||c.active>4||!['choosing','revealed','complete'].includes(c.phase))return null;
+    if(c.edition!==edition||c.day!==day||!Array.isArray(c.completed)||!Array.isArray(c.claims)||typeof c.done!=='boolean'||c.completed.length>rounds.length||!Number.isInteger(c.active)||c.active<0||c.active>4||!['choosing','revealed','complete'].includes(c.phase))return null;
     let state=initialRun(rounds);
     for(let i=0;i<c.completed.length;i++){
       const item=c.completed[i];
@@ -46,26 +46,39 @@ export function rehydrateCheckpoint(raw: unknown, rounds: readonly PlayRound[], 
     return new Set(state.claims).size===c.claims.length&&state.claims.length===c.claims.length?state:null;
   } catch {return null;}
 }
-export function loadDaily(rounds:readonly PlayRound[], day:string):RunState|null{
- const s=storage(); if(!s)return null;
- try{return rehydrateCheckpoint(JSON.parse(s.getItem(PROGRESS_KEY)||'null'),rounds,day)}catch{return null;}
+function progressKey(day: string, edition: string | undefined): string {
+  return edition ? `${PROGRESS_KEY}.${day}.${edition}` : PROGRESS_KEY;
 }
-export function saveDaily(state:RunState,rounds:readonly PlayRound[],day:string):boolean{
- const s=storage(); if(!s)return false;
- try{s.setItem(PROGRESS_KEY,JSON.stringify(checkpointFromRun(state,rounds,day)));if(state.phase==='complete')recordAtlas(state,rounds,day);return true}catch{return false;}
+export function loadDaily(rounds: readonly PlayRound[], day: string, edition?: string): RunState | null {
+  const s = storage();
+  if (!s) return null;
+  try {
+    const saved = s.getItem(progressKey(day, edition)) ??
+      (edition === EDITION ? s.getItem(PROGRESS_KEY) : null);
+    return rehydrateCheckpoint(JSON.parse(saved ?? 'null'), rounds, day, edition);
+  } catch { return null; }
+}
+export function saveDaily(state: RunState, rounds: readonly PlayRound[], day: string, edition?: string): boolean {
+  const s = storage();
+  if (!s) return false;
+  try {
+    s.setItem(progressKey(day, edition), JSON.stringify(checkpointFromRun(state, rounds, day, edition)));
+    if (state.phase === 'complete') recordAtlas(state, rounds, day, edition);
+    return true;
+  } catch { return false; }
 }
 export function loadAtlas():AtlasEntry[]{
  const s=storage();if(!s)return [];
  try{const parsed:unknown=JSON.parse(s.getItem(ATLAS_KEY)||'[]');if(!Array.isArray(parsed))return [];
-  return parsed.filter((r):r is AtlasEntry=>Boolean(r&&typeof r==='object'&&r.edition===EDITION&&/^\d{4}-\d{2}-\d{2}$/.test(r.day)&&Number.isInteger(r.total)&&Array.isArray(r.plates)&&r.plates.length===5&&r.plates.every((p:AtlasPlate)=>p&&typeof p.id==='string'&&Number.isInteger(p.score)&&p.score>=0&&p.score<=1000))).slice(-45).reverse();
+  return parsed.filter((r):r is AtlasEntry=>Boolean(r&&typeof r==='object'&&typeof r.edition==='string'&&r.edition.length>0&&/^\d{4}-\d{2}-\d{2}$/.test(r.day)&&Number.isInteger(r.total)&&Array.isArray(r.plates)&&r.plates.length===5&&r.plates.every((p:AtlasPlate)=>p&&typeof p.id==='string'&&Number.isInteger(p.score)&&p.score>=0&&p.score<=1000))).slice(-45).reverse();
  }catch{return []}
 }
-export function recordAtlas(state:RunState,rounds:readonly PlayRound[],day:string):void{
+export function recordAtlas(state:RunState,rounds:readonly PlayRound[],day:string,edition = EDITION):void{
  if(state.phase!=='complete'||state.results.length!==5||state.results.some(r=>!r))return;
  const s=storage();if(!s)return;
- const entry:AtlasEntry={edition:EDITION,day,total:state.results.reduce((n,r)=>n+(r?.score??0),0),plates:state.results.map((r,i)=>({id:rounds[i].id,score:r!.score,hits:r!.tp,extras:r!.fp,misses:r!.fn,skipped:r!.skipped}))};
+ const entry:AtlasEntry={edition,day,total:state.results.reduce((n,r)=>n+(r?.score??0),0),plates:state.results.map((r,i)=>({id:rounds[i].id,score:r!.score,hits:r!.tp,extras:r!.fp,misses:r!.fn,skipped:r!.skipped}))};
  try{
-  const current=loadAtlas().filter(x=>x.day!==day).reverse();
+  const current=loadAtlas().filter(x=>x.day!==day||x.edition!==edition).reverse();
   s.setItem(ATLAS_KEY,JSON.stringify([...current,entry].slice(-45)));
  }catch{/* storage blocked/full: local progress is best effort */}
 }

@@ -1,0 +1,13 @@
+3 dated editions, 10 new questions
+ib-cldr49-001: 16 checked, 8 matches
+ib-cldr49-002: 16 checked, 8 matches
+ib-cldr49-003: 16 checked, 8 matches
+ib-cldr49-004: 16 checked, 8 matches
+ib-cldr49-005: 16 checked, 8 matches
+Four file digests verified; three XML/JSON tables agree; 80 candidate slots matched.
+
+> invisible-borders@0.11.0-stage11 test:stage11-persistence
+> node tools/stage11_persistence_check.cjs
+
+Stage11 persistence model: 25 checks PASS (simulated localStorage, NOT actual browser-origin storage)
+0b53cc46b9677ef2be8acd62e7a579eed6cf28e67c8c999c59aa01a572e31bcd  public/data/geo/daily_preview_v1.json

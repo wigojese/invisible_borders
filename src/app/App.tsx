@@ -29,7 +29,7 @@ function Home() {
         <div className="hero-copy"><p className="eyebrow mono">FIELD NOTE N° 001 <span aria-hidden="true">—</span> A GAME OF HIDDEN LINES</p>
           <h1 id="headline">The world is divided in ways <em>no atlas shows.</em></h1>
           <p>Clocks. Calendars. Customs. Ordinary rules. Guess which places share them—and discover the borders hiding in plain sight.</p>
-          <p className="scope-note">STAGE 11 / LOCAL DAILY-FIVE TEST · NOT PUBLISHED</p>
+          <p className="scope-note">LOCAL DAILY PREVIEW · NOT PUBLISHED</p>
         </div>
         <a className="button button--dark play-button" href={hashFor('daily')}><span>OPEN THE ATLAS</span><span className="button-arrow" aria-hidden="true">↗</span></a>
       </div>
@@ -48,12 +48,12 @@ function Atlas() {
     <h1 id="atlas-title" className="display">THE MAPS <span>YOU FOUND.</span></h1>
     <p className="stage11-atlas-intro">Every completed five-round test on this device leaves a dated plate. Your scores stay in this browser. Clearing local storage or switching devices removes access; no account synchronisation exists.</p>
     {!entries.length?<div className="atlas-empty"><div className="atlas-symbol" aria-hidden="true">◎<span>✳</span></div><div><p className="serif-accent">The first page is still blank.</p><p>Complete all five prototype rounds to collect a numbered plate.</p><a className="button button--dark" href={hashFor('daily')}>START THE FIVE-ROUND TEST →</a></div></div>:
-    <div className="atlas-plates" style={{display:'grid',gap:'26px'}}>{entries.map((entry,i)=><article className="stage11-atlas-entry" key={entry.day}>
+    <div className="atlas-plates" style={{display:'grid',gap:'26px'}}>{entries.map((entry,i)=><article className="stage11-atlas-entry" key={`${entry.day}/${entry.edition}`}>
       <span className="mono">ATLAS PLATE N° {String(entries.length-i).padStart(3,'0')} · {entry.day}</span>
       <h2>FIVE HIDDEN BORDERS, ONE EXPEDITION.</h2>
       <strong className="atlas-score">{entry.total}<small> / 5000</small></strong>
       <ol>{entry.plates.map((plate,j)=><li key={plate.id}><span>FIELD {j+1} · {plate.skipped?'SKIPPED':`${plate.hits} HIT · ${plate.extras} EXTRA · ${plate.misses} MISSED`}</span><strong>{plate.score} / 1000</strong></li>)}</ol>
-      <p className="mono" style={{fontSize:'11px'}}>PRE-RELEASE CLDR 49 EXPERIMENT · NOT A VERIFIED PRODUCTION SCORE</p>
+      <p className="mono" style={{fontSize:'11px'}}>PRE-RELEASE DAILY PREVIEW · NOT A VERIFIED PRODUCTION SCORE</p>
     </article>)}</div>}
   </section>;
 }
@@ -63,7 +63,7 @@ function About() {
     <section className="inner-scene inner-scene--about" aria-labelledby="about-title">
       <div className="kicker mono">04 / FIELD GUIDE <span className="tag">STAGE 11</span></div>
       <h1 id="about-title" className="display">A MAP OF <span>WHAT WE DON'T</span> SEE.</h1>
-      <div className="about-grid"><div><p className="serif-accent">Not every border is political.</p><p><strong>Invisible Borders</strong> is a developing geography game about everyday conventions, with a risk-based Claim &amp; Lock mechanic and a bold illustrated atlas aesthetic.</p><p>Its eventual evidence will be versioned and sourced. Visual geography must remain separate from decoration. The five-round Stage 11 pilot uses Natural Earth 1:50m Admin 0 Countries v5.1.1 and answers checked against pinned CLDR 49 XML and JSON. The map follows Natural Earth’s de facto boundary conventions and marks disputes from the v5.1.1 snapshot. The pilot awaits independent editorial and geographic sign-off. This local-only pilot is not a publicly released rotating Daily.</p></div><div className="spec-plate mono"><span>PROTOTYPE / OPEN</span><strong>01 / Look</strong><strong>02 / Claim</strong><strong>03 / Reveal</strong><strong>04 / Collect</strong><small>ALL FOUR STEPS AVAILABLE IN LOCAL PRE-RELEASE FIVE-ROUND PILOT.</small></div></div>
+      <div className="about-grid"><div><p className="serif-accent">Not every border is political.</p><p><strong>Invisible Borders</strong> is a developing geography game about everyday conventions, with a risk-based Claim &amp; Lock mechanic and a bold illustrated atlas aesthetic.</p><p>Its eventual evidence will be versioned and sourced. Visual geography must remain separate from decoration. Each scheduled preview edition contains five rounds. The pilot uses Natural Earth 1:50m Admin 0 Countries v5.1.1 and answers derived from pinned CLDR 49 data. The map follows Natural Earth’s de facto boundary conventions and marks disputes from the v5.1.1 snapshot. The pilot awaits independent editorial and geographic sign-off. This local-only pilot is not a publicly released rotating Daily.</p></div><div className="spec-plate mono"><span>PROTOTYPE / OPEN</span><strong>01 / Look</strong><strong>02 / Claim</strong><strong>03 / Reveal</strong><strong>04 / Collect</strong><small>ALL FOUR STEPS AVAILABLE IN LOCAL PRE-RELEASE FIVE-ROUND PILOT.</small></div></div>
     </section>
   );
 }

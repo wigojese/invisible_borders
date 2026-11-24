@@ -1,0 +1,432 @@
+{
+  "format": "invisible-borders/daily-preview/v1",
+  "editions": [
+    {
+      "day": "2026-11-24",
+      "id": "cldr49-stage11-editorial-pilot-001",
+      "roundIds": [
+        "ib-cldr49-001",
+        "ib-cldr49-002",
+        "ib-cldr49-003",
+        "ib-cldr49-004",
+        "ib-cldr49-005"
+      ]
+    },
+    {
+      "day": "2026-11-25",
+      "id": "ib-preview-2026-11-25-v1",
+      "roundIds": [
+        "ib-daily-preview-001-v1",
+        "ib-daily-preview-002-v1",
+        "ib-daily-preview-003-v1",
+        "ib-daily-preview-004-v1",
+        "ib-daily-preview-005-v1"
+      ]
+    },
+    {
+      "day": "2026-11-26",
+      "id": "ib-preview-2026-11-26-v1",
+      "roundIds": [
+        "ib-daily-preview-006-v1",
+        "ib-daily-preview-007-v1",
+        "ib-daily-preview-008-v1",
+        "ib-daily-preview-009-v1",
+        "ib-daily-preview-010-v1"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "id": "ib-daily-preview-001-v1",
+      "topic": "clock",
+      "prompt": "Which places have a 12-hour clock as the preferred regional format in Unicode CLDR 49?",
+      "eligible": [
+        "US",
+        "CA",
+        "MX",
+        "AU",
+        "NZ",
+        "SG",
+        "IN",
+        "KR",
+        "GB",
+        "FR",
+        "DE",
+        "JP"
+      ],
+      "answers": [
+        "US",
+        "CA",
+        "MX",
+        "AU",
+        "NZ",
+        "SG",
+        "IN",
+        "KR"
+      ],
+      "editorial": {
+        "revealHeadline": "A clock has more than one format.",
+        "explanation": "The preferred hour cycle is a regional format default. Language or device preferences can override it.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — timeData/hours",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    },
+    {
+      "id": "ib-daily-preview-002-v1",
+      "topic": "paper",
+      "prompt": "Which places have US Letter as the default paper size in Unicode CLDR 49?",
+      "eligible": [
+        "US",
+        "CA",
+        "MX",
+        "GB",
+        "FR",
+        "DE",
+        "NZ",
+        "AU",
+        "BR",
+        "GE",
+        "JP",
+        "CH"
+      ],
+      "answers": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "editorial": {
+        "revealHeadline": "Paper has borders too.",
+        "explanation": "The listed places have a US Letter override. The other eligible regions use the A4 world default when no size is specified.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — measurementData/paperSize",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    },
+    {
+      "id": "ib-daily-preview-003-v1",
+      "topic": "currency",
+      "prompt": "Which places list the euro as tender in Unicode CLDR 49 on the release date?",
+      "eligible": [
+        "FR",
+        "DE",
+        "ES",
+        "IT",
+        "CA",
+        "CH",
+        "PL",
+        "SE",
+        "US",
+        "GB",
+        "JP",
+        "AU"
+      ],
+      "answers": [
+        "FR",
+        "DE",
+        "ES",
+        "IT"
+      ],
+      "editorial": {
+        "revealHeadline": "Money has its own map.",
+        "explanation": "The source lists currencies with validity dates. A match means the euro is listed as tender on 22 October 2026.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — currencyData/region",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    },
+    {
+      "id": "ib-daily-preview-004-v1",
+      "topic": "language",
+      "prompt": "Which places does Unicode CLDR 49 mark with official status for French?",
+      "eligible": [
+        "FR",
+        "CA",
+        "CH",
+        "GB",
+        "IT",
+        "DE",
+        "ES",
+        "SE",
+        "JP",
+        "GE",
+        "BR",
+        "US"
+      ],
+      "answers": [
+        "FR",
+        "CA",
+        "CH"
+      ],
+      "editorial": {
+        "revealHeadline": "Official languages cross borders.",
+        "explanation": "This matches the source’s official status for the French language entry at territory level. Usage and population figures are outside the question.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — territoryInfo/territory/languagePopulation",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    },
+    {
+      "id": "ib-daily-preview-005-v1",
+      "topic": "weekend",
+      "prompt": "Which places have Saturday as the default end of the weekend in Unicode CLDR 49?",
+      "eligible": [
+        "BH",
+        "EG",
+        "IL",
+        "QA",
+        "KW",
+        "JO",
+        "AE",
+        "JP",
+        "AU",
+        "GE",
+        "FR",
+        "US"
+      ],
+      "answers": [
+        "BH",
+        "EG",
+        "IL",
+        "QA",
+        "KW",
+        "JO"
+      ],
+      "editorial": {
+        "revealHeadline": "The weekend ends on different days.",
+        "explanation": "Weekend end is a locale setting. It does not predict a person’s working days.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — weekData/weekendEnd",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    },
+    {
+      "id": "ib-daily-preview-006-v1",
+      "topic": "clock",
+      "prompt": "Which places have a 24-hour clock as the preferred regional format in Unicode CLDR 49?",
+      "eligible": [
+        "GE",
+        "DE",
+        "JP",
+        "PL",
+        "SE",
+        "CH",
+        "IN",
+        "MX",
+        "US",
+        "SG",
+        "AU",
+        "NZ"
+      ],
+      "answers": [
+        "GE",
+        "DE",
+        "JP",
+        "PL",
+        "SE",
+        "CH"
+      ],
+      "editorial": {
+        "revealHeadline": "A clock has more than one format.",
+        "explanation": "CLDR’s regional hour-cycle preference is a display convention. Other formats may still be supported.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — timeData/hours",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    },
+    {
+      "id": "ib-daily-preview-007-v1",
+      "topic": "currency",
+      "prompt": "Which places does Unicode CLDR 49 list with an active tender currency formatted with zero standard fraction digits?",
+      "eligible": [
+        "JP",
+        "KR",
+        "IQ",
+        "IR",
+        "AU",
+        "CA",
+        "DE",
+        "GB",
+        "CH",
+        "MX",
+        "BR",
+        "NZ"
+      ],
+      "answers": [
+        "JP",
+        "KR",
+        "IQ",
+        "IR"
+      ],
+      "editorial": {
+        "revealHeadline": "Money has its own map.",
+        "explanation": "The check uses the currency’s standard display precision and tender validity on 22 October 2026. Cash rounding and currency subdivisions are separate.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — currencyData/fractions and region",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    },
+    {
+      "id": "ib-daily-preview-008-v1",
+      "topic": "language",
+      "prompt": "Which places does Unicode CLDR 49 mark with official status for Arabic?",
+      "eligible": [
+        "AE",
+        "BH",
+        "EG",
+        "IQ",
+        "JO",
+        "KW",
+        "QA",
+        "SA",
+        "CH",
+        "GB",
+        "IR",
+        "IN"
+      ],
+      "answers": [
+        "AE",
+        "BH",
+        "EG",
+        "IQ",
+        "JO",
+        "KW",
+        "QA",
+        "SA"
+      ],
+      "editorial": {
+        "revealHeadline": "Official languages cross borders.",
+        "explanation": "The exact Arabic language entry must have official status at territory level in the data. This says nothing about individual language use.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — territoryInfo/territory/languagePopulation",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    },
+    {
+      "id": "ib-daily-preview-009-v1",
+      "topic": "currency",
+      "prompt": "Which places does Unicode CLDR 49 list with an active tender currency formatted with three standard fraction digits?",
+      "eligible": [
+        "BH",
+        "JO",
+        "KW",
+        "QA",
+        "SA",
+        "AE",
+        "US",
+        "CH",
+        "GE",
+        "CA",
+        "JP",
+        "KR"
+      ],
+      "answers": [
+        "BH",
+        "JO",
+        "KW"
+      ],
+      "editorial": {
+        "revealHeadline": "Money has its own map.",
+        "explanation": "The source sets three standard display digits for qualifying currencies. The check uses tender validity on 22 October 2026.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — currencyData/fractions and region",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    },
+    {
+      "id": "ib-daily-preview-010-v1",
+      "topic": "language",
+      "prompt": "Which places does Unicode CLDR 49 mark with official or de facto official status for English?",
+      "eligible": [
+        "US",
+        "CA",
+        "AU",
+        "NZ",
+        "SG",
+        "IN",
+        "GB",
+        "FR",
+        "IT",
+        "DE",
+        "JP",
+        "BR"
+      ],
+      "answers": [
+        "US",
+        "CA",
+        "AU",
+        "NZ",
+        "SG",
+        "IN",
+        "GB"
+      ],
+      "editorial": {
+        "revealHeadline": "Official languages cross borders.",
+        "explanation": "Both named status values qualify for the exact English entry. Regional-only status, speaker counts and individual usage are outside the rule.",
+        "scopeNotice": "Only the 12 candidates in this round are scored.",
+        "uncertaintyLabel": "Source-backed preview content. Independent editorial review is pending.",
+        "provenance": {
+          "title": "Unicode CLDR 49 — territoryInfo/territory/languagePopulation",
+          "publisher": "Unicode, Inc.",
+          "version": "CLDR 49",
+          "releaseDate": "2026-10-22",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+        }
+      }
+    }
+  ]
+}

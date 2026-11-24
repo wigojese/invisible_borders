@@ -11,13 +11,50 @@ type Feature = { id: string; name: string; path: string; point: [number, number]
 type Round = { id: string; prompt: string; eligible: string[]; answers: string[] };
 type Bundle = {format:string;status:string; viewBox:[number,number,number,number]; projection:string;source:{dataset:string;scale:string;upstreamRelease:string;productionBlocked:boolean};features:Feature[];disputedLines:{id:number;path:string}[];roster:Record<string,Territory>;pilots:Round[]};
 type Editorial = { revealHeadline:string; explanation:string; scopeNotice:string; uncertaintyLabel:string; provenance:{title:string; publisher:string; version:string; url:string; releaseDate:string; documentationUrl?:string} };
+type Edition = { day: string; id: string; roundIds: string[] };
+type Schedule = { format: string; editions: Edition[]; rounds: (Round & { editorial: Editorial; topic: string })[] };
+type ResolvedEdition = { day: string; id: string; rounds: Round[] };
+type Content = { geo: Bundle; copy: Record<string, Editorial>; editions: ResolvedEdition[] };
+const ARCHIVE_DAY = new URLSearchParams(window.location.search).get('edition');
+
+function resolveSchedule(geo: Bundle, copy: Record<string, Editorial>, schedule: Schedule): Content {
+  if (schedule.format !== 'invisible-borders/daily-preview/v1') throw new Error('Unknown Daily schedule format');
+  const rounds = new Map(geo.pilots.map(round => [round.id, round]));
+  const editorials = { ...copy };
+  for (const round of schedule.rounds) {
+    if (rounds.has(round.id)) throw new Error('Duplicate question ID');
+    rounds.set(round.id, round);
+    editorials[round.id] = round.editorial;
+  }
+  const days = new Set<string>();
+  const editionIds = new Set<string>();
+  const used = new Set<string>();
+  const prompts = new Set<string>();
+  const editions = schedule.editions.map(({ day, id, roundIds }) => {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || new Date(day).toJSON()?.slice(0,10) !== day || days.has(day) || !id || editionIds.has(id) || roundIds.length !== 5) {
+      throw new Error('Invalid Daily edition');
+    }
+    days.add(day);
+    editionIds.add(id);
+    return { day, id, rounds: roundIds.map(roundId => {
+      const round = rounds.get(roundId);
+      if (!round || !editorials[roundId] || used.has(roundId) || prompts.has(round.prompt.trim().toLowerCase())) throw new Error('Unknown or repeated question');
+      validateRound(round);
+      if (round.eligible.some(code => !geo.roster[code])) throw new Error('Unmapped Daily candidate');
+      used.add(roundId);
+      prompts.add(round.prompt.trim().toLowerCase());
+      return round;
+    }) };
+  });
+  return { geo, copy: editorials, editions };
+}
+
 type Mode='select'|'move';
 const WIDTH=900,HEIGHT=452,INITIAL={x:0,y:0,width:WIDTH,height:HEIGHT};
 const labels:Record<Outcome,string>={hit:'HIT',extra:'EXTRA',missed:'MISSED',ignored:'NOT A MATCH'};
 
 export function GeoLab(){
-  const [data,setData]=useState<Bundle|null>(null);
-  const [editorials,setEditorials]=useState<Record<string,Editorial>|null>(null);
+  const [content,setContent]=useState<Content|null>(null);
   const [error,setError]=useState('');
   const [run,setRun]=useState<RunState|null>(null);
   const [mode,setMode]=useState<Mode>('select');
@@ -28,37 +65,71 @@ export function GeoLab(){
   const [saveNotice,setSaveNotice]=useState('');
   const [day,setDay]=useState(()=>localDay());
   const drag=useRef<null|{x:number;y:number;origin:typeof INITIAL}>(null);
+  const edition = content?.editions.find(item => item.day === (ARCHIVE_DAY ?? day) && item.day <= day);
   useEffect(()=>{
-    let alive=true;
+    let alive = true;
     Promise.all([
       fetch('/data/geo/natural_earth_50m_pilot.json').then(r=>{if(!r.ok)throw new Error(`Geography HTTP ${r.status}`);return r.json() as Promise<Bundle>}),
       fetch('/data/geo/stage11_reveal_copy.json').then(r=>{if(!r.ok)throw new Error(`Editorial data HTTP ${r.status}`);return r.json() as Promise<Record<string,Editorial>>}),
-    ]).then(([geo,copy])=>{
-      geo.pilots.forEach(validateRound);
-      if(geo.pilots.some(r=>!copy[r.id]))throw new Error('Missing verified editorial copy');
-      if(alive){
-        const today=localDay();
-        setDay(today);
-        setData(geo);
-        setEditorials(copy);
-        setRun(loadDaily(geo.pilots,today)??initialRun(geo.pilots));
-        setError('');
-      }
+      fetch('/data/geo/daily_preview_v1.json').then(r=>{if(!r.ok)throw new Error(`Daily schedule HTTP ${r.status}`);return r.json() as Promise<Schedule>}),
+    ]).then(([geo,copy,schedule])=>{
+      const loaded = resolveSchedule(geo,copy,schedule);
+      if (!alive) return;
+      const today = localDay();
+      const selected = loaded.editions.find(item => item.day === (ARCHIVE_DAY ?? today) && item.day <= today);
+      setDay(today);
+      setContent(loaded);
+      if (selected) setRun((!ARCHIVE_DAY && loadDaily(selected.rounds, today, selected.id)) || initialRun(selected.rounds));
     }).catch(e=>{if(alive)setError(e instanceof Error?e.message:'Data load failed')});
     return ()=>{alive=false};
   },[]);
-  const dispatch=(a:RunAction)=>{if(!data)return;setRun(s=>s?reduceRun(s,a,data.pilots):s)};
+  const dispatch = (action:RunAction) => {
+    if (edition) setRun(state => state ? reduceRun(state, action, edition.rounds) : state);
+  };
   useEffect(()=>{
-    if(!data||!run||practice)return;
-    const saved=saveDaily(run,data.pilots,day);
+    if(!edition||!run||practice||ARCHIVE_DAY)return;
+    const saved=saveDaily(run,edition.rounds,day,edition.id);
     // The notice reflects the result of the localStorage write.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setSaveNotice(saved?'Saved on this device':'Local saving is unavailable; progress may be lost');
-  },[run,data,practice,day]);
-  useEffect(()=>{const handle=()=>{const today=localDay();if(today!==day&&data){setDay(today);setRun(loadDaily(data.pilots,today)??initialRun(data.pilots));setPractice(false);}};document.addEventListener('visibilitychange',handle);return()=>document.removeEventListener('visibilitychange',handle)},[data,day]);
+  },[run,edition,practice,day]);
+  useEffect(()=>{
+    const refresh = () => {
+      const today = localDay();
+      if (today === day || !content) return;
+      const selected = content.editions.find(item => item.day === (ARCHIVE_DAY ?? today) && item.day <= today);
+      setDay(today);
+      if (ARCHIVE_DAY && edition === selected) return;
+      setRun(selected ? ((!ARCHIVE_DAY && loadDaily(selected.rounds, today, selected.id)) || initialRun(selected.rounds)) : null);
+      setPractice(false);
+      setViewport(INITIAL);
+      setMode('select');
+      setNotice('A new local date has opened.');
+    };
+    const timer = window.setInterval(refresh, 15_000);
+    document.addEventListener('visibilitychange', refresh);
+    window.addEventListener('focus', refresh);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener('visibilitychange', refresh);
+      window.removeEventListener('focus', refresh);
+    };
+  },[content,day,edition]);
   if(error)return <div className="geo-error" role="alert"><h2>THE DATA IS MISSING</h2><p>{error}. We cannot safely score an unverified question.</p><button onClick={()=>window.location.reload()}>RETRY</button></div>;
-  if(!data||!run||!editorials)return <div className="geo-loading" role="status">PREPARING THE MAP INSTRUMENT…</div>;
-  const round=data.pilots[run.active],copy=editorials[round.id],result=run.results[run.active];
+  if(!content)return <div className="geo-loading" role="status">PREPARING THE MAP INSTRUMENT…</div>;
+  const archiveLinks = <details>
+    <summary>PREVIEW EDITION ARCHIVE</summary>
+    <ul>{content.editions.filter(item=>item.day<=day).map(item=><li key={item.id}><a href={`?edition=${item.day}#/daily`}>{item.day}</a></li>)}</ul>
+    {ARCHIVE_DAY&&<a href={window.location.pathname+'#/daily'}>RETURN TO TODAY</a>}
+  </details>;
+  if(!edition||!run)return <section className="geolab">
+    <h1 className="display geo-heading">NO EDITION FOR THIS DATE</h1>
+    <p>Preview editions are scheduled for 24–26 November 2026. Past editions can be played from the archive.</p>
+    {archiveLinks}
+  </section>;
+  const {geo:data, copy:editorials} = content;
+  const rounds = edition.rounds;
+  const round=rounds[run.active],copy=editorials[round.id],result=run.results[run.active];
   const revealed=run.phase!=='choosing';
   const eligible=new Set(round.eligible),claimed=new Set(run.claims);
   const byFeatureId=new Map(Object.entries(data.roster).map(([code,item])=>[item.featureId,code]));
@@ -80,20 +151,20 @@ export function GeoLab(){
   const advance=()=>{dispatch({type:'NEXT'});setViewport(INITIAL);setMode('select');setNotice('Next round opened.');};
   const total=run.results.reduce((sum,item)=>sum+(item?.score??0),0);
   return <section className="geolab stage10 stage12" data-scene={['ib-cldr49-003','ib-cldr49-005'].includes(round.id)?'weekend':'calendar'} data-phase={revealed?'revealed':'choosing'} aria-labelledby="lab-title">
-    <div className="geo-topline mono"><span>02 / THE DAILY EXPEDITION</span><span className="geo-status">STAGE 11 · DAILY-FIVE PILOT</span></div>
+    <div className="geo-topline mono"><span>02 / THE DAILY EXPEDITION</span><span className="geo-status">DAILY PREVIEW</span></div>
     <h1 className="display geo-heading" id="lab-title">THE MAP <span>HAS EDGES.</span><br/>THE RULES DON'T.</h1>
     <p className="geo-subtitle">Select the countries that match a researched rule. <strong>Lock to see what you found—and what you missed.</strong></p>
-    <p className="stage11-save-note mono" aria-live="polite">{practice?'PRACTICE MODE · NO SAVING':`LOCAL TEST DATE ${day} · ${saveNotice}`}</p>
-    <div className="geo-warning" role="note"><strong>FIVE-ROUND PRE-RELEASE PILOT / NOT A PUBLISHED DAILY.</strong> Pilot answers were checked against pinned CLDR 49 source files. Independent editorial review is pending. Map: Natural Earth 1:50m Admin 0 Countries v5.1.1, shown as a v5.1.1 historical snapshot with de facto boundaries. Dashed lines indicate disputed boundaries in that source. Markers help select Singapore, Bahrain and Qatar. Independent geographic review is pending. Same test questions repeat on new dates.</div>
+    <p className="stage11-save-note mono" aria-live="polite">{ARCHIVE_DAY?`ARCHIVE ${edition.day} · NO SAVING`:practice?'PRACTICE MODE · NO SAVING':`LOCAL DATE ${day} · ${saveNotice}`}</p>
+    <div className="geo-warning" role="note"><strong>FIVE-ROUND PRE-RELEASE PILOT / NOT A PUBLISHED DAILY.</strong> Pilot answers were checked against pinned CLDR 49 source files. Independent editorial review is pending. Map: Natural Earth 1:50m Admin 0 Countries v5.1.1, shown as a v5.1.1 historical snapshot with de facto boundaries. Dashed lines indicate disputed boundaries in that source. Markers help select Singapore, Bahrain and Qatar. Independent geographic review is pending. Each scheduled date has a different set of questions.</div>
     {run.phase==='complete'?<section className="pilot-complete" aria-label="Pilot complete">
-      <span className="mono">{practice?'PRACTICE / COMPLETE':'LOCAL DAILY TEST / COMPLETE'}</span><h2 className="display">THE LINES <em>YOU FOUND.</em></h2><strong className="pilot-total">{total}<small> / 5000</small></strong>
-      <p>Five CLDR-based test rounds completed. The score and atlas are saved locally for this date, unless you're in unsaved practice mode. This is not a released rotating Daily or a public leaderboard.</p>
+      <span className="mono">{ARCHIVE_DAY||practice?'PRACTICE / COMPLETE':'LOCAL DAILY TEST / COMPLETE'}</span><h2 className="display">THE LINES <em>YOU FOUND.</em></h2><strong className="pilot-total">{total}<small> / 5000</small></strong>
+      <p>{ARCHIVE_DAY||practice?'Five rounds complete. Archive and practice scores are not saved.':'Five rounds complete. Your atlas plate is stored locally when browser saving is available.'}</p>
       <ol>{run.results.map((r,i)=><li key={i}>PLATE {String(i+1).padStart(2,'0')} <strong>{r?.score ?? 0} / 1000</strong>{r?.skipped?' · SKIPPED':''}</li>)}</ol>
-      <a className="stage11-atlas-link" href="#/atlas">OPEN YOUR PERSONAL ATLAS →</a><button onClick={()=>{setPractice(true);setRun(initialRun(data.pilots));setViewport(INITIAL);setMode('select');setNotice('Unsaved practice restarted.')}}>PRACTICE AGAIN — UNSAVED ↺</button>
+      <a className="stage11-atlas-link" href="#/atlas">OPEN YOUR PERSONAL ATLAS →</a><button onClick={()=>{setPractice(true);setRun(initialRun(rounds));setViewport(INITIAL);setMode('select');setNotice('Unsaved practice restarted.')}}>PRACTICE AGAIN — UNSAVED ↺</button>
     </section>:<div className="geo-main">
       <div className="geo-instrument">
         <div className="stage12-moodstrip" aria-hidden="true"/>
-        <div className="geo-question mono"><span>ROUND {run.active+1} / {data.pilots.length}</span><span>{round.eligible.length} ELIGIBLE PLACES</span></div>
+        <div className="geo-question mono"><span>ROUND {run.active+1} / {rounds.length}</span><span>{round.eligible.length} ELIGIBLE PLACES</span></div>
         <h2>{round.prompt}</h2>
         <div className="geo-map-frame">
           <svg className={`geo-canvas geo-canvas--${mode} ${revealed?'geo-canvas--revealed':''}`} viewBox={`${viewport.x} ${viewport.y} ${viewport.width} ${viewport.height}`} xmlns="http://www.w3.org/2000/svg" aria-label="World map. The territory list below is the accessible alternative." onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={()=>drag.current=null} onPointerCancel={()=>drag.current=null}>
@@ -126,8 +197,8 @@ export function GeoLab(){
         <button className="geo-roster-toggle" aria-expanded={listOpen} onClick={()=>setListOpen(!listOpen)}>CANDIDATE TERRITORIES <span>{listOpen?'−':'+'}</span></button>
         {listOpen&&<div className="geo-roster" role="group" aria-label="Eligible territory list">{round.eligible.map(code=>{const t=data.roster[code],held=claimed.has(code),status=outcome(code);return <button key={code} data-code={code} className={`geo-roster-item ${held?'selected':''} ${status?'result-'+status:''}`} disabled={revealed} aria-pressed={held} onClick={()=>{if(mode==='move')setMode('select');dispatch({type:'TOGGLE',code});setNotice(`${t.name} ${held?'removed':'claimed'}.`)}}><span className="geo-check" aria-hidden="true">{status?({hit:'✓',extra:'×',missed:'○',ignored:'–'}[status]):held?'✓':'+'}</span><span>{t.name}{t.markerOffset&&<small>LOCATION MARKER</small>}{status&&<small>{labels[status]}</small>}</span></button>})}</div>}
         <div className="geo-a11y-status" aria-live="polite">{notice}</div>
-        {!revealed?<div className="commit-zone"><p className="mono">ONE COMMITMENT PER ROUND · NO TIMER</p><button className="commit-button" disabled={!run.claims.length} onClick={()=>{dispatch({type:'LOCK'});setNotice('Answer locked. Inspect the results.')}}>LOCK THE MAP ↗</button><button className="skip-button" onClick={()=>{dispatch({type:'SKIP'});setNotice('Round skipped. Score is zero.')}}>SKIP / REVEAL WITHOUT CLAIMS</button></div>:result&&<section className="reveal-zone" aria-label="Answer reveal" aria-live="polite"><span className="mono">FIELD RESULT / {result.skipped?'SKIPPED':'COMMITTED'}</span><strong className="reveal-score">{result.score}<small> / 1000</small></strong><div className="reveal-counts"><span><b>{result.tp}</b> HIT</span><span><b>{result.fp}</b> EXTRA</span><span><b>{result.fn}</b> MISSED</span></div><p className="reveal-plain">You found {result.tp} of {result.totalAnswers} matching places and added {result.fp} extras. Selecting all places earns zero.</p><h3>{copy.revealHeadline}</h3><p>{copy.explanation}</p><p className="geo-source-note">{copy.scopeNotice}</p><details><summary>HOW SCORE & SOURCE WORK</summary><p>Your exact set earns 1,000. The score balances finding true places with avoiding extras, after removing the points for blindly selecting all 16. Each country counts once, regardless of land area.</p><p>{copy.uncertaintyLabel}</p><p><a href={copy.provenance.url} target="_blank" rel="noreferrer">{copy.provenance.title} ({copy.provenance.version})</a> — {copy.provenance.publisher}; published {copy.provenance.releaseDate}. The source is about recorded calendar defaults, not everyone's habits.</p></details><button className="commit-button next-button" onClick={advance}>{run.active<data.pilots.length-1?'NEXT ROUND →':'SEE YOUR ATLAS →'}</button></section>}
+        {!revealed?<div className="commit-zone"><p className="mono">ONE COMMITMENT PER ROUND · NO TIMER</p><button className="commit-button" disabled={!run.claims.length} onClick={()=>{dispatch({type:'LOCK'});setNotice('Answer locked. Inspect the results.')}}>LOCK THE MAP ↗</button><button className="skip-button" onClick={()=>{dispatch({type:'SKIP'});setNotice('Round skipped. Score is zero.')}}>SKIP / REVEAL WITHOUT CLAIMS</button></div>:result&&<section className="reveal-zone" aria-label="Answer reveal" aria-live="polite"><span className="mono">FIELD RESULT / {result.skipped?'SKIPPED':'COMMITTED'}</span><strong className="reveal-score">{result.score}<small> / 1000</small></strong><div className="reveal-counts"><span><b>{result.tp}</b> HIT</span><span><b>{result.fp}</b> EXTRA</span><span><b>{result.fn}</b> MISSED</span></div><p className="reveal-plain">You found {result.tp} of {result.totalAnswers} matching places and added {result.fp} extras. Selecting all places earns zero.</p><h3>{copy.revealHeadline}</h3><p>{copy.explanation}</p><p className="geo-source-note">{copy.scopeNotice}</p><details><summary>HOW SCORE & SOURCE WORK</summary><p>Your exact set earns 1,000. The score balances finding true places with avoiding extras, after removing the points for selecting every candidate. Each country counts once, regardless of land area.</p><p>{copy.uncertaintyLabel}</p><p><a href={copy.provenance.url} target="_blank" rel="noreferrer">{copy.provenance.title} ({copy.provenance.version})</a> — {copy.provenance.publisher}; published {copy.provenance.releaseDate}. The score uses the named source rule for this round.</p></details><button className="commit-button next-button" onClick={advance}>{run.active<rounds.length-1?'NEXT ROUND →':'SEE YOUR ATLAS →'}</button></section>}
       </div>
     </div>}
-  </section>;
+  {archiveLinks}</section>;
 }
