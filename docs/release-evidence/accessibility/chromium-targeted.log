@@ -1,0 +1,21 @@
+[WebServer] (node:7728) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:7741) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 5 tests using 1 worker
+
+(node:7759) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › tests/accessibility.spec.ts:5:1 › keyboard claim, reveal, inspect and advance keep focus in the round (1.7s)
+  ✓  2 [chromium] › tests/accessibility.spec.ts:43:1 › 320 and 640 CSS-pixel reflow preserves controls with forced colors and reduced motion (1.4s)
+  ✓  3 [chromium] › tests/accessibility.spec.ts:74:1 › emulated mobile touch can claim a small country via its roster and zoom the map (2.7s)
+  ✓  4 [chromium] › tests/accessibility.spec.ts:100:1 › denied local storage still allows a round and reports the saving failure (1.0s)
+  ✓  5 [chromium] › tests/accessibility.spec.ts:113:1 › an Atlas-only quota error is reported after finishing the five rounds (4.3s)
+
+  5 passed (15.1s)
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

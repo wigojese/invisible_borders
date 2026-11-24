@@ -1,0 +1,94 @@
+[WebServer] (node:7153) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:7166) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 5 tests using 1 worker
+
+(node:7184) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [chromium] › tests/accessibility.spec.ts:5:1 › keyboard claim, reveal, inspect and advance keep focus in the round (6.8s)
+(node:7300) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  2 [chromium] › tests/accessibility.spec.ts:36:1 › 320 and 640 CSS-pixel reflow preserves controls with forced colors and reduced motion (1.7s)
+  ✓  3 [chromium] › tests/accessibility.spec.ts:67:1 › emulated mobile touch can claim a small country via its roster and zoom the map (2.8s)
+  ✓  4 [chromium] › tests/accessibility.spec.ts:93:1 › denied local storage still allows a round and reports the saving failure (1.8s)
+  ✘  5 [chromium] › tests/accessibility.spec.ts:106:1 › an Atlas-only quota error is reported after finishing the five rounds (9.0s)
+
+
+  1) [chromium] › tests/accessibility.spec.ts:5:1 › keyboard claim, reveal, inspect and advance keep focus in the round
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('region', { name: 'Answer reveal' })
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('region', { name: 'Answer reveal' }) with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Answer reveal' })
+        14 × locator resolved to <section aria-live="polite" class="reveal-zone" aria-label="Answer reveal">…</section>
+           - unexpected value "inactive"
+
+
+      21 |   await page.keyboard.press('Enter');
+      22 |   const reveal = page.getByRole('region', { name: 'Answer reveal' });
+    > 23 |   await expect(reveal).toBeFocused();
+         |                        ^
+      24 |   await expect(first).toBeDisabled();
+      25 |   await page.keyboard.press('Tab');
+      26 |   await expect(page.getByRole('button', { name: 'Inspect places' })).toBeFocused();
+        at /workspace/work/invisible_borders/tests/accessibility.spec.ts:23:24
+
+    Error Context: test-results/accessibility-keyboard-cla-e48b1-nce-keep-focus-in-the-round-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/accessibility-keyboard-cla-e48b1-nce-keep-focus-in-the-round-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/accessibility-keyboard-cla-e48b1-nce-keep-focus-in-the-round-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › tests/accessibility.spec.ts:106:1 › an Atlas-only quota error is reported after finishing the five rounds
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText(/local saving is unavailable/i)
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText(/local saving is unavailable/i) with timeout 5000ms
+      - waiting for getByText(/local saving is unavailable/i)
+
+
+      119 |   }
+      120 |   await expect(page.getByRole('region', { name: 'Pilot complete' })).toBeVisible();
+    > 121 |   await expect(page.getByText(/local saving is unavailable/i)).toBeVisible();
+          |                                                                ^
+      122 | });
+      123 |
+        at /workspace/work/invisible_borders/tests/accessibility.spec.ts:121:64
+
+    Error Context: test-results/accessibility-an-Atlas-onl-1ea00-r-finishing-the-five-rounds-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/accessibility-an-Atlas-onl-1ea00-r-finishing-the-five-rounds-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/accessibility-an-Atlas-onl-1ea00-r-finishing-the-five-rounds-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [chromium] › tests/accessibility.spec.ts:5:1 › keyboard claim, reveal, inspect and advance keep focus in the round
+    [chromium] › tests/accessibility.spec.ts:106:1 › an Atlas-only quota error is reported after finishing the five rounds
+  3 passed (30.4s)
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

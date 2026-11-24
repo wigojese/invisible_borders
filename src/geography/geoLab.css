@@ -58,3 +58,18 @@
 }
 
 .geo-key--disputed{height:0;border:0;border-top:2px dashed #753D51}
+
+.geo-inspect {
+  min-height: 44px;
+  padding: 6px 12px;
+  color: #20232a;
+  background: #fff4e0;
+  border: 2px solid #20232a;
+  font-weight: 800;
+}
+
+.geolab :is(.geo-roster, .reveal-zone, .pilot-complete, .geo-instrument h2):focus,
+.geolab .geo-inspect:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}

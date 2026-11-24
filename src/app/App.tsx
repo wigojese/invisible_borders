@@ -20,7 +20,7 @@ function Home() {
   return (
     <section className="home-scene" aria-labelledby="headline">
       <div className="hero-topline mono"><span>THE ATLAS OF THE UNSEEN</span><span>VOL. 001 / EXPERIMENTAL EDITION</span></div>
-      <div className="hero-type" aria-label="Invisible Borders">
+      <div className="hero-type" role="img" aria-label="Invisible Borders">
         <span className="display hero-word hero-word--first">INVISIBLE</span>
         <span className="display hero-word hero-word--second">BORDERS<span className="title-star" aria-hidden="true">✳</span></span>
       </div>
@@ -79,7 +79,10 @@ export function App() {
   const content = showError ? <ErrorPreview back={() => setShowError(false)} /> : view === 'home' ? <Home /> : view === 'daily' ? <Daily /> : view === 'atlas' ? <Atlas /> : <About />;
   return (
     <div className="site-shell">
-      <a className="skip-link" href="#main">Skip to content</a>
+      <a className="skip-link" href="#main" onClick={event=>{
+        event.preventDefault();
+        document.getElementById('main')?.focus();
+      }}>Skip to content</a>
       <header className="site-header"><a href={hashFor('home')} className="brand" aria-label="Invisible Borders home"><span aria-hidden="true" className="brand-mark">◉</span><span>IB<span className="brand-slash">/</span>ATLAS</span></a><Navigation active={view}/><span className="top-version mono">V1.1 / LOCAL PILOT</span></header>
       <main id="main" tabIndex={-1}>{content}</main>
       <footer className="site-footer"><span className="mono">© INVISIBLE BORDERS / EXPERIMENTAL ATLAS</span><span className="mono">STAGE 11 · NOT A RELEASED DAILY</span><button className="debug-error" type="button" onClick={() => setShowError(!showError)}>{showError ? 'Close error preview' : 'Preview error state'}</button></footer>

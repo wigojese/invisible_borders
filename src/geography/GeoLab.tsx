@@ -65,6 +65,21 @@ export function GeoLab(){
   const [saveNotice,setSaveNotice]=useState('');
   const [day,setDay]=useState(()=>localDay());
   const drag=useRef<null|{x:number;y:number;origin:typeof INITIAL}>(null);
+  const revealRef = useRef<HTMLElement>(null);
+  const nextPromptRef = useRef<HTMLHeadingElement>(null);
+  const completeRef = useRef<HTMLElement>(null);
+  const rosterRef = useRef<HTMLDivElement>(null);
+  const pendingFocus = useRef<'reveal'|'next'|'roster'|null>(null);
+  useEffect(()=>{
+    const target = pendingFocus.current;
+    const node = target === 'reveal' ? revealRef.current :
+      target === 'next' ? (nextPromptRef.current ?? completeRef.current) :
+      target === 'roster' ? rosterRef.current : null;
+    if (node) {
+      pendingFocus.current = null;
+      node.focus();
+    }
+  },[run,listOpen]);
   const edition = content?.editions.find(item => item.day === (ARCHIVE_DAY ?? day) && item.day <= day);
   useEffect(()=>{
     let alive = true;
@@ -148,7 +163,7 @@ export function GeoLab(){
   });
   const pointerDown=(e:ReactPointerEvent<SVGSVGElement>)=>{if(mode!=='move')return;drag.current={x:e.clientX,y:e.clientY,origin:viewport};e.currentTarget.setPointerCapture(e.pointerId);e.preventDefault()};
   const pointerMove=(e:ReactPointerEvent<SVGSVGElement>)=>{const d=drag.current;if(mode!=='move'||!d)return;const rect=e.currentTarget.getBoundingClientRect();const dx=(e.clientX-d.x)*d.origin.width/rect.width,dy=(e.clientY-d.y)*d.origin.height/rect.height;setViewport({...d.origin,x:Math.min(WIDTH-d.origin.width,Math.max(0,d.origin.x-dx)),y:Math.min(HEIGHT-d.origin.height,Math.max(0,d.origin.y-dy))})};
-  const advance=()=>{dispatch({type:'NEXT'});setViewport(INITIAL);setMode('select');setNotice('Next round opened.');};
+  const advance=()=>{pendingFocus.current='next';dispatch({type:'NEXT'});setViewport(INITIAL);setMode('select');setNotice('Next round opened.');};
   const total=run.results.reduce((sum,item)=>sum+(item?.score??0),0);
   return <section className="geolab stage10 stage12" data-scene={['ib-cldr49-003','ib-cldr49-005'].includes(round.id)?'weekend':'calendar'} data-phase={revealed?'revealed':'choosing'} aria-labelledby="lab-title">
     <div className="geo-topline mono"><span>02 / THE DAILY EXPEDITION</span><span className="geo-status">DAILY PREVIEW</span></div>
@@ -156,16 +171,16 @@ export function GeoLab(){
     <p className="geo-subtitle">Select the countries that match a researched rule. <strong>Lock to see what you found—and what you missed.</strong></p>
     <p className="stage11-save-note mono" aria-live="polite">{ARCHIVE_DAY?`ARCHIVE ${edition.day} · NO SAVING`:practice?'PRACTICE MODE · NO SAVING':`LOCAL DATE ${day} · ${saveNotice}`}</p>
     <div className="geo-warning" role="note"><strong>FIVE-ROUND PRE-RELEASE PILOT / NOT A PUBLISHED DAILY.</strong> Pilot answers were checked against pinned CLDR 49 source files. Independent editorial review is pending. Map: Natural Earth 1:50m Admin 0 Countries v5.1.1, shown as a v5.1.1 historical snapshot with de facto boundaries. Dashed lines indicate disputed boundaries in that source. Markers help select Singapore, Bahrain and Qatar. Independent geographic review is pending. Each scheduled date has a different set of questions.</div>
-    {run.phase==='complete'?<section className="pilot-complete" aria-label="Pilot complete">
+    {run.phase==='complete'?<section ref={completeRef} tabIndex={-1} className="pilot-complete" aria-label="Pilot complete">
       <span className="mono">{ARCHIVE_DAY||practice?'PRACTICE / COMPLETE':'LOCAL DAILY TEST / COMPLETE'}</span><h2 className="display">THE LINES <em>YOU FOUND.</em></h2><strong className="pilot-total">{total}<small> / 5000</small></strong>
       <p>{ARCHIVE_DAY||practice?'Five rounds complete. Archive and practice scores are not saved.':'Five rounds complete. Your atlas plate is stored locally when browser saving is available.'}</p>
       <ol>{run.results.map((r,i)=><li key={i}>PLATE {String(i+1).padStart(2,'0')} <strong>{r?.score ?? 0} / 1000</strong>{r?.skipped?' · SKIPPED':''}</li>)}</ol>
-      <a className="stage11-atlas-link" href="#/atlas">OPEN YOUR PERSONAL ATLAS →</a><button onClick={()=>{setPractice(true);setRun(initialRun(rounds));setViewport(INITIAL);setMode('select');setNotice('Unsaved practice restarted.')}}>PRACTICE AGAIN — UNSAVED ↺</button>
+      <a className="stage11-atlas-link" href="#/atlas">OPEN YOUR PERSONAL ATLAS →</a><button onClick={()=>{pendingFocus.current='next';setPractice(true);setRun(initialRun(rounds));setViewport(INITIAL);setMode('select');setNotice('Unsaved practice restarted.')}}>PRACTICE AGAIN — UNSAVED ↺</button>
     </section>:<div className="geo-main">
       <div className="geo-instrument">
         <div className="stage12-moodstrip" aria-hidden="true"/>
         <div className="geo-question mono"><span>ROUND {run.active+1} / {rounds.length}</span><span>{round.eligible.length} ELIGIBLE PLACES</span></div>
-        <h2>{round.prompt}</h2>
+        <h2 ref={nextPromptRef} tabIndex={-1}>{round.prompt}</h2>
         <div className="geo-map-frame">
           <svg className={`geo-canvas geo-canvas--${mode} ${revealed?'geo-canvas--revealed':''}`} viewBox={`${viewport.x} ${viewport.y} ${viewport.width} ${viewport.height}`} xmlns="http://www.w3.org/2000/svg" aria-label="World map. The territory list below is the accessible alternative." onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={()=>drag.current=null} onPointerCancel={()=>drag.current=null}>
             <defs><pattern id="ib-extra" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#EA6249"/><path d="M-2 7L7 -2 M3 9L9 3" stroke="#161927" strokeWidth="2"/></pattern><pattern id="ib-missed" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#F8CD52"/><circle cx="3.5" cy="3.5" r="1.8" fill="#172A47"/></pattern></defs>
@@ -194,10 +209,13 @@ export function GeoLab(){
       <div className="geo-roster-panel">
         <div className="geo-count"><strong>{run.claims.length}<span>/{round.eligible.length}</span></strong><span className="mono">{revealed?'CLAIMS LOCKED':'PLACES CLAIMED'}</span></div>
         {!revealed&&<div className="geo-actions"><button onClick={()=>dispatch({type:'UNDO'})} disabled={!run.claims.length}>UNDO</button><button onClick={()=>dispatch({type:'CLEAR'})} disabled={!run.claims.length}>CLEAR</button></div>}
-        <button className="geo-roster-toggle" aria-expanded={listOpen} onClick={()=>setListOpen(!listOpen)}>CANDIDATE TERRITORIES <span>{listOpen?'−':'+'}</span></button>
-        {listOpen&&<div className="geo-roster" role="group" aria-label="Eligible territory list">{round.eligible.map(code=>{const t=data.roster[code],held=claimed.has(code),status=outcome(code);return <button key={code} data-code={code} className={`geo-roster-item ${held?'selected':''} ${status?'result-'+status:''}`} disabled={revealed} aria-pressed={held} onClick={()=>{if(mode==='move')setMode('select');dispatch({type:'TOGGLE',code});setNotice(`${t.name} ${held?'removed':'claimed'}.`)}}><span className="geo-check" aria-hidden="true">{status?({hit:'✓',extra:'×',missed:'○',ignored:'–'}[status]):held?'✓':'+'}</span><span>{t.name}{t.markerOffset&&<small>LOCATION MARKER</small>}{status&&<small>{labels[status]}</small>}</span></button>})}</div>}
+        <button className="geo-roster-toggle" aria-expanded={listOpen} aria-controls={listOpen?'geo-territories':undefined} onClick={()=>setListOpen(!listOpen)}>CANDIDATE TERRITORIES <span>{listOpen?'−':'+'}</span></button>
+        {listOpen&&<div ref={rosterRef} id="geo-territories" tabIndex={revealed?0:undefined} className="geo-roster" role="group" aria-label="Eligible territory list">{round.eligible.map(code=>{const t=data.roster[code],held=claimed.has(code),status=outcome(code);return <button key={code} data-code={code} className={`geo-roster-item ${held?'selected':''} ${status?'result-'+status:''}`} disabled={revealed} aria-pressed={held} onClick={()=>{if(mode==='move')setMode('select');dispatch({type:'TOGGLE',code});setNotice(`${t.name} ${held?'removed':'claimed'}.`)}}><span className="geo-check" aria-hidden="true">{status?({hit:'✓',extra:'×',missed:'○',ignored:'–'}[status]):held?'✓':'+'}</span><span>{t.name}{t.markerOffset&&<small>LOCATION MARKER</small>}{status&&<small>{labels[status]}</small>}</span></button>})}</div>}
         <div className="geo-a11y-status" aria-live="polite">{notice}</div>
-        {!revealed?<div className="commit-zone"><p className="mono">ONE COMMITMENT PER ROUND · NO TIMER</p><button className="commit-button" disabled={!run.claims.length} onClick={()=>{dispatch({type:'LOCK'});setNotice('Answer locked. Inspect the results.')}}>LOCK THE MAP ↗</button><button className="skip-button" onClick={()=>{dispatch({type:'SKIP'});setNotice('Round skipped. Score is zero.')}}>SKIP / REVEAL WITHOUT CLAIMS</button></div>:result&&<section className="reveal-zone" aria-label="Answer reveal" aria-live="polite"><span className="mono">FIELD RESULT / {result.skipped?'SKIPPED':'COMMITTED'}</span><strong className="reveal-score">{result.score}<small> / 1000</small></strong><div className="reveal-counts"><span><b>{result.tp}</b> HIT</span><span><b>{result.fp}</b> EXTRA</span><span><b>{result.fn}</b> MISSED</span></div><p className="reveal-plain">You found {result.tp} of {result.totalAnswers} matching places and added {result.fp} extras. Selecting all places earns zero.</p><h3>{copy.revealHeadline}</h3><p>{copy.explanation}</p><p className="geo-source-note">{copy.scopeNotice}</p><details><summary>HOW SCORE & SOURCE WORK</summary><p>Your exact set earns 1,000. The score balances finding true places with avoiding extras, after removing the points for selecting every candidate. Each country counts once, regardless of land area.</p><p>{copy.uncertaintyLabel}</p><p><a href={copy.provenance.url} target="_blank" rel="noreferrer">{copy.provenance.title} ({copy.provenance.version})</a> — {copy.provenance.publisher}; published {copy.provenance.releaseDate}. The score uses the named source rule for this round.</p></details><button className="commit-button next-button" onClick={advance}>{run.active<rounds.length-1?'NEXT ROUND →':'SEE YOUR ATLAS →'}</button></section>}
+        {!revealed?<div className="commit-zone"><p className="mono">ONE COMMITMENT PER ROUND · NO TIMER</p><button className="commit-button" disabled={!run.claims.length} onClick={()=>{pendingFocus.current='reveal';dispatch({type:'LOCK'});setNotice('Answer locked. Inspect the results.')}}>LOCK THE MAP ↗</button><button className="skip-button" onClick={()=>{pendingFocus.current='reveal';dispatch({type:'SKIP'});setNotice('Round skipped. Score is zero.')}}>SKIP / REVEAL WITHOUT CLAIMS</button></div>:result&&<section ref={revealRef} tabIndex={-1} className="reveal-zone" aria-label="Answer reveal"><span className="mono">FIELD RESULT / {result.skipped?'SKIPPED':'COMMITTED'}</span><strong className="reveal-score">{result.score}<small> / 1000</small></strong><div className="reveal-counts"><span><b>{result.tp}</b> HIT</span><span><b>{result.fp}</b> EXTRA</span><span><b>{result.fn}</b> MISSED</span></div><p className="reveal-plain">You found {result.tp} of {result.totalAnswers} matching places and added {result.fp} extras. Selecting all places earns zero.</p><h3>{copy.revealHeadline}</h3><p>{copy.explanation}</p><p className="geo-source-note">{copy.scopeNotice}</p><button className="geo-inspect" type="button" onClick={()=>{
+          if(listOpen)rosterRef.current?.focus();
+          else{pendingFocus.current='roster';setListOpen(true);}
+        }}>Inspect places</button><details><summary>HOW SCORE & SOURCE WORK</summary><p>Your exact set earns 1,000. The score balances finding true places with avoiding extras, after removing the points for selecting every candidate. Each country counts once, regardless of land area.</p><p>{copy.uncertaintyLabel}</p><p><a href={copy.provenance.url} target="_blank" rel="noreferrer">{copy.provenance.title} ({copy.provenance.version})</a> — {copy.provenance.publisher}; published {copy.provenance.releaseDate}. The score uses the named source rule for this round.</p></details><button className="commit-button next-button" onClick={advance}>{run.active<rounds.length-1?'NEXT ROUND →':'SEE YOUR ATLAS →'}</button></section>}
       </div>
     </div>}
   {archiveLinks}</section>;
