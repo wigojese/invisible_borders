@@ -1,0 +1,58 @@
+$ npm run test:smoke
+
+> invisible-borders@0.11.0-stage11 test:smoke
+> playwright test
+
+
+Running 6 tests using 1 worker
+
+  ✓  1 [chromium] › tests/shell.spec.ts:11:1 › opening screen routes to the real five-round pilot, with release disclaimer (917ms)
+  ✓  2 [chromium] › tests/shell.spec.ts:20:1 › claiming, locking, navigating, and recovering from reload (1.6s)
+  ✓  3 [chromium] › tests/shell.spec.ts:37:1 › five skipped rounds produce a saved atlas; practice cannot overwrite it (2.8s)
+  ✓  4 [chromium] › tests/shell.spec.ts:57:1 › Natural Earth polygons and small-country markers work in the compiled map (1.6s)
+  ✓  5 [chromium] › tests/shell.spec.ts:88:1 › overseas map units never claim the parent and disputes do not intercept clicks (2.0s)
+  ✘  6 [chromium] › tests/shell.spec.ts:122:1 › local dates rotate the preview, preserve progress, and let past editions play unsaved (5.7s)
+
+
+  1) [chromium] › tests/shell.spec.ts:122:1 › local dates rotate the preview, preserve progress, and let past editions play unsaved 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: /Sunday as the default first day/ })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: /Sunday as the default first day/ }) with timeout 5000ms
+      - waiting for getByRole('heading', { name: /Sunday as the default first day/ })
+
+
+      122 | test('local dates rotate the preview, preserve progress, and let past editions play unsaved', async ({ page }) => {
+      123 |   await page.goto('/#/daily');
+    > 124 |   await expect(page.getByRole('heading', { name: /Sunday as the default first day/ })).toBeVisible();
+          |                                                                                        ^
+      125 |
+      126 |   await page.clock.setFixedTime(new Date(2026, 10, 25, 0, 1));
+      127 |   await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+        at /workspace/work/invisible_borders/tests/shell.spec.ts:124:88
+
+    Error Context: test-results/shell-local-dates-rotate-t-24661--past-editions-play-unsaved-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/shell-local-dates-rotate-t-24661--past-editions-play-unsaved-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/shell-local-dates-rotate-t-24661--past-editions-play-unsaved-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests/shell.spec.ts:122:1 › local dates rotate the preview, preserve progress, and let past editions play unsaved 
+  5 passed (17.9s)
+
+[WebServer] (node:5906) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:5924) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+

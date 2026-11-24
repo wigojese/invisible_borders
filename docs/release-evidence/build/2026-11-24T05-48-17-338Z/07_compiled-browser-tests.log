@@ -1,0 +1,22 @@
+$ npm run test:smoke
+
+> invisible-borders@0.11.0-stage11 test:smoke
+> playwright test
+
+
+Running 6 tests using 1 worker
+
+  ✓  1 [chromium] › tests/shell.spec.ts:11:1 › opening screen routes to the real five-round pilot, with release disclaimer (1.1s)
+  ✓  2 [chromium] › tests/shell.spec.ts:20:1 › claiming, locking, navigating, and recovering from reload (2.0s)
+  ✓  3 [chromium] › tests/shell.spec.ts:37:1 › five skipped rounds produce a saved atlas; practice cannot overwrite it (2.8s)
+  ✓  4 [chromium] › tests/shell.spec.ts:57:1 › Natural Earth polygons and small-country markers work in the compiled map (1.5s)
+  ✓  5 [chromium] › tests/shell.spec.ts:88:1 › overseas map units never claim the parent and disputes do not intercept clicks (1.4s)
+  ✓  6 [chromium] › tests/shell.spec.ts:122:1 › local dates rotate the preview, preserve progress, and let past editions play unsaved (5.2s)
+
+  6 passed (16.5s)
+
+[WebServer] (node:6513) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:6531) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
