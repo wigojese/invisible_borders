@@ -1,0 +1,17 @@
+$ npm run build
+
+> invisible-borders@0.11.0-stage11 build
+> tsc -b && vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 27 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.98 kB │ gzip:  0.61 kB
+dist/assets/index-D4CfPAP9.css   36.24 kB │ gzip:  8.50 kB
+dist/assets/index-Nan5FSLe.js   252.64 kB │ gzip: 79.42 kB │ map: 1,126.28 kB
+
+✓ built in 268ms
+
+

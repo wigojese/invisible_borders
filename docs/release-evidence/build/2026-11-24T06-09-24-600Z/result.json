@@ -1,0 +1,86 @@
+{
+  "phase": "RELEASE_READINESS_STEP_1_BUILD",
+  "mode": "--verify",
+  "checkedAt": "2026-11-24T06:09:24.601Z",
+  "machine": {
+    "node": "v24.22.3",
+    "platform": "linux",
+    "arch": "x64",
+    "hostname": "b7b95754e85a"
+  },
+  "requiredNodeCompatible": true,
+  "files": {
+    "packageJson": true,
+    "packageLock": true,
+    "nodeModules": true,
+    "compiledDist": true,
+    "compiledSmokeSuite": true,
+    "playwrightConfig": true,
+    "unitTests": true
+  },
+  "steps": [
+    {
+      "label": "npm-clean-install",
+      "started": "2026-11-24T06:09:24.602Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "01_npm-clean-install.log",
+      "passed": true
+    },
+    {
+      "label": "typecheck",
+      "started": "2026-11-24T06:09:29.678Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "02_typecheck.log",
+      "passed": true
+    },
+    {
+      "label": "lint",
+      "started": "2026-11-24T06:09:32.866Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "03_lint.log",
+      "passed": true
+    },
+    {
+      "label": "unit-tests",
+      "started": "2026-11-24T06:09:36.104Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "04_unit-tests.log",
+      "passed": true
+    },
+    {
+      "label": "production-build",
+      "started": "2026-11-24T06:09:37.142Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "05_production-build.log",
+      "passed": true
+    },
+    {
+      "label": "browser-install",
+      "started": "2026-11-24T06:09:41.191Z",
+      "exitCode": 0,
+      "error": null,
+      "log": "06_browser-install.log",
+      "passed": true
+    },
+    {
+      "label": "compiled-browser-tests",
+      "started": "2026-11-24T06:09:42.279Z",
+      "exitCode": 1,
+      "error": null,
+      "log": "07_compiled-browser-tests.log",
+      "passed": false
+    },
+    {
+      "label": "pipeline",
+      "passed": false,
+      "note": "Stopped on first failure. Investigate the preceding log and rerun from clean install."
+    }
+  ],
+  "buildGate": "BLOCKED",
+  "deploymentAuthorized": false
+}
