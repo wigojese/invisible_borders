@@ -29,3 +29,4 @@ Records decisions, with the distinction between prior owner instructions and imp
 | 2026-11-24 | Owner, “approve the Step 4 provenance work and authorize Step 5” | Approved Step 4 source provenance and authorized Step 5. Independent editorial sign-off remains open. |
 | 2026-11-24 | Owner, “approve the Step 5 and authorize Step 6” | Approved the Daily preview and authorized device and accessibility QA. |
 | 2026-11-24 | Owner, “approve the Step 6 results and authorize Step 7’s final audit” | Approved the completed browser QA and authorized the frozen-candidate audit. Physical-device QA remains open and deployment authorization is not granted. |
+| 2026-11-24 | Owner, “yes, approve” | Approved the Step 7 final audit and its NO-GO decision for candidate `c767838`. Public deployment remains prohibited. |
