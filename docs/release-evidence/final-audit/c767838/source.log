@@ -1,0 +1,16 @@
+Frozen source and toolchain
+c767838c8f33f95917422f556c223a08dd726e27
+v24.22.3
+11.19.1
+Python 3.12.14
+pyproj 3.7.2 shapely 2.1.2
+b562e4ee6f0567c14851519c12eaba3c697a5afd16d147d6f2bd88f334170bf2  package-lock.json
+248 features; 32 candidates; 5 unchanged rounds; 1538939 bytes
+ib-cldr49-001: 16 checked, 8 matches
+ib-cldr49-002: 16 checked, 8 matches
+ib-cldr49-003: 16 checked, 8 matches
+ib-cldr49-004: 16 checked, 8 matches
+ib-cldr49-005: 16 checked, 8 matches
+Four file digests verified; three XML/JSON tables agree; 80 candidate slots matched.
+3 dated editions, 10 new questions
+Step 1 audited lockfile and frozen candidate lockfile match byte for byte.

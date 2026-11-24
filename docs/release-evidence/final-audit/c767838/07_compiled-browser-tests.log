@@ -1,0 +1,27 @@
+$ npm run test:smoke
+
+> invisible-borders@0.11.0-stage11 test:smoke
+> playwright test
+
+
+Running 11 tests using 1 worker
+
+  ✓   1 [chromium] › tests/accessibility.spec.ts:5:1 › keyboard claim, reveal, inspect and advance keep focus in the round (3.4s)
+  ✓   2 [chromium] › tests/accessibility.spec.ts:43:1 › 320 and 640 CSS-pixel reflow preserves controls with forced colors and reduced motion (2.5s)
+  ✓   3 [chromium] › tests/accessibility.spec.ts:74:1 › emulated mobile touch can claim a small country via its roster and zoom the map (5.5s)
+  ✓   4 [chromium] › tests/accessibility.spec.ts:100:1 › denied local storage still allows a round and reports the saving failure (2.1s)
+  ✓   5 [chromium] › tests/accessibility.spec.ts:113:1 › an Atlas-only quota error is reported after finishing the five rounds (3.1s)
+  ✓   6 [chromium] › tests/shell.spec.ts:11:1 › opening screen routes to the real five-round pilot, with release disclaimer (903ms)
+  ✓   7 [chromium] › tests/shell.spec.ts:20:1 › claiming, locking, navigating, and recovering from reload (1.9s)
+  ✓   8 [chromium] › tests/shell.spec.ts:37:1 › five skipped rounds produce a saved atlas; practice cannot overwrite it (2.9s)
+  ✓   9 [chromium] › tests/shell.spec.ts:57:1 › Natural Earth polygons and small-country markers work in the compiled map (1.7s)
+  ✓  10 [chromium] › tests/shell.spec.ts:88:1 › overseas map units never claim the parent and disputes do not intercept clicks (1.3s)
+  ✓  11 [chromium] › tests/shell.spec.ts:122:1 › local dates rotate the preview, preserve progress, and let past editions play unsaved (5.2s)
+
+  11 passed (34.3s)
+
+[WebServer] (node:11210) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:11239) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+

@@ -1,6 +1,6 @@
 {
   "project": "invisible-borders",
-  "asOf": "2026-11-23",
+  "asOf": "2026-11-24",
   "stage13OwnerApproved": true,
   "stage14Status": "approved_for_handoff_only",
   "publicRelease": "NO_GO",
@@ -10,32 +10,32 @@
     {
       "id": "GEO-50M",
       "status": "blocked",
-      "evidence": null
+      "evidence": "docs/RELEASE_STEP_3_CROSSWALK.md"
     },
     {
       "id": "BUILD",
       "status": "blocked",
-      "evidence": null
+      "evidence": "docs/release-evidence/final-audit/c767838/result.json"
     },
     {
       "id": "CLDR-PROVENANCE",
       "status": "blocked",
-      "evidence": null
+      "evidence": "docs/RELEASE_STEP_4_CLDR.md"
     },
     {
       "id": "EDITORIAL",
       "status": "blocked",
-      "evidence": null
+      "evidence": "docs/RELEASE_STEP_4_CLDR.md#editorial-review-record"
     },
     {
       "id": "DEVICE-A11Y",
       "status": "blocked",
-      "evidence": null
+      "evidence": "docs/RELEASE_STEP_6_DEVICE_A11Y.md"
     },
     {
       "id": "DAILY-ROTATION",
       "status": "blocked",
-      "evidence": null
+      "evidence": "docs/RELEASE_STEP_5_DAILY.md"
     },
     {
       "id": "OWNER-PUBLISH",

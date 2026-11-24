@@ -1,0 +1,5 @@
+
+> invisible-borders@0.11.0-stage11 test:stage11-persistence
+> node tools/stage11_persistence_check.cjs
+
+Stage11 persistence model: 25 checks PASS (simulated localStorage, NOT actual browser-origin storage)
