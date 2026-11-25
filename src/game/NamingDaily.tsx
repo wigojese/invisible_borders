@@ -66,6 +66,7 @@ function Challenge({edition,practice,today}:{edition:typeof editions[number];pra
     if (!current.start || stamp<opens || stamp>=ends) return;
     const name=countries[code].name;
     if(current.found.includes(code)) setNotice(`${name} already counted.`);
+    else if(!(code in puzzle.values))setNotice(`No reported value for ${name} in this dataset.`);
     else if(!puzzle.answers.includes(code)) setNotice(`${name} does not match this rule.`);
     else {changeRound({...current,found:[...current.found,code]});setNotice(`${name} · +1`);}
   }
@@ -85,8 +86,7 @@ function Challenge({edition,practice,today}:{edition:typeof editions[number];pra
       <div className="geo-question mono"><span>Round {run.active+1} / 5</span><span>{current.found.length} named</span></div>
       {phase==='ready'?<><h2>How many countries can you name?</h2><p>Start to reveal the rule. You get 3 seconds to prepare, then 30 seconds to type a country or tap it on the map. Each different correct country earns one point.</p><button className="commit-button" onClick={start}>Start round</button></>:<>
         <h2>{puzzle.prompt}</h2>
-        {puzzle.field==='languages' && <p>CLDR is the Unicode Common Locale Data Repository. De facto official means official in practice.</p>}
-        {puzzle.field==='area' && <p>Area is shown in square kilometres (km²), then square miles (mi²).</p>}
+        {puzzle.prompt.includes('GDP') && <p>GDP means gross domestic product, the value produced in an economy.</p>}
         {phase==='prepare' && <p role="status">Get ready · {seconds}</p>}
         {phase==='play' && <>
           <p className="naming-clock" role="timer">{seconds}s</p>
@@ -95,8 +95,9 @@ function Challenge({edition,practice,today}:{edition:typeof editions[number];pra
           {!practice && <button disabled={Boolean(hint)} onClick={async()=>setHint(await redeemDailyHint(today,hintId))}>{hint===hintId?`One match begins with ${countries[clueCode].name[0]}.`:hint?'Daily hint used':'Use daily hint'}</button>}
         </>}
         {phase==='result' && <>
+          <p>{Object.keys(puzzle.values).length} countries reported data. <a href={puzzle.source}>World Bank · {puzzle.title} ({puzzle.year})</a></p>
           <h3>Time’s up · {current.found.length} of {puzzle.answers.length} named</h3>
-          <details><summary>See matching countries</summary><p>{puzzle.answers.map(code=>countries[code].name).sort().join(', ')}</p></details>
+          <details><summary>See matching countries</summary><p>{puzzle.answers.map(code=>countries[code].name+' · '+puzzle.values[code]!.toLocaleString('en',{maximumFractionDigits:2})+' '+puzzle.unit).sort().join('; ')}</p></details>
           {practice?<><button onClick={start}>Try again</button> <a href={`?naming=${editions[(editions.indexOf(edition)+(run.active===4?1:0))%editions.length].day}&round=${(run.active+1)%5+1}#/daily`}>Next practice puzzle →</a></>:
             run.active<4?<button className="commit-button" onClick={next}>Next round</button>:<p><strong>{run.rounds.reduce((n,r)=>n+r.found.length,0)} countries named across five rounds.</strong> <a href="#/atlas">Open your personal Atlas</a></p>}
         </>}
@@ -105,7 +106,7 @@ function Challenge({edition,practice,today}:{edition:typeof editions[number];pra
       <GuessMap enabled={phase==='play'} found={current.found} onGuess={acceptCountry}/>
     </article>
     {saveError && <p role="status">Local saving is unavailable on this device.</p>}
-    <details className="daily-notes"><summary>Countries and sources</summary><p>All 197 countries in this edition can be entered: the 193 United Nations members, Palestine, Vatican City, Kosovo and Taiwan. Each round scores the countries that meet its rule. Names, capitals and borders follow the <a href="https://github.com/mledoze/countries/tree/5d15c0ff8c87ef2f1f8e944093522d4b2de2dd5b">Countries database (ODbL 1.0)</a>, with Sri Lanka’s sea boundary excluded. Language rules use <a href="https://cldr.unicode.org/">Unicode CLDR 49</a>.</p></details>
+    <details className="daily-notes"><summary>Countries and sources</summary><p>All 197 countries in this edition can be entered: the 193 United Nations members, Palestine, Vatican City, Kosovo and Taiwan. Each statistics round uses a dated World Development Indicators series. Missing observations are excluded. Country names follow the <a href="https://github.com/mledoze/countries/tree/5d15c0ff8c87ef2f1f8e944093522d4b2de2dd5b">Countries database (ODbL 1.0)</a>.</p></details>
     <a href="?map=1#/daily">Play the map edition</a>
   </section>;
 }

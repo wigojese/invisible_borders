@@ -1,0 +1,3562 @@
+[
+  {
+    "name": "Albert Einstein",
+    "aliases": [],
+    "born": 1879,
+    "birthplace": "Ulm, Germany",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+    "clues": [
+      "Light",
+      "Clocks",
+      "Relativity",
+      "Born in Germany",
+      "Sole recipient · Physics",
+      "Born in 1879",
+      "Birth city: Ulm",
+      "Nobel award, 1921"
+    ]
+  },
+  {
+    "name": "Max Planck",
+    "aliases": [
+      "Max Karl Ernst Ludwig Planck"
+    ],
+    "born": 1858,
+    "birthplace": "Kiel, Germany",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1918/planck/facts/",
+    "clues": [
+      "Heat",
+      "Radiation",
+      "Energy quanta",
+      "Born in Germany",
+      "Sole recipient · Physics",
+      "Born in 1858",
+      "Birth city: Kiel",
+      "Nobel award, 1918"
+    ]
+  },
+  {
+    "name": "Niels Bohr",
+    "aliases": [
+      "Niels Henrik David Bohr"
+    ],
+    "born": 1885,
+    "birthplace": "Copenhagen, Denmark",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1922/bohr/facts/",
+    "clues": [
+      "Atoms",
+      "Orbits",
+      "Copenhagen",
+      "Born in Denmark",
+      "Sole recipient · Physics",
+      "Born in 1885",
+      "Birth city: Copenhagen",
+      "Nobel award, 1922"
+    ]
+  },
+  {
+    "name": "Werner Heisenberg",
+    "aliases": [
+      "Werner Karl Heisenberg"
+    ],
+    "born": 1901,
+    "birthplace": "Würzburg, Germany",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1932/heisenberg/facts/",
+    "clues": [
+      "Matrices",
+      "Momentum",
+      "Uncertainty",
+      "Born in Germany",
+      "Sole recipient · Physics",
+      "Born in 1901",
+      "Birth city: Würzburg",
+      "Nobel award, 1932"
+    ]
+  },
+  {
+    "name": "Erwin Schrödinger",
+    "aliases": [],
+    "born": 1887,
+    "birthplace": "Vienna, Austria",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1933/schrodinger/facts/",
+    "clues": [
+      "Waves",
+      "A cat",
+      "Quantum mechanics",
+      "Born in Austria",
+      "Shared prize · Physics",
+      "Born in 1887",
+      "Birth city: Vienna",
+      "Nobel award, 1933"
+    ]
+  },
+  {
+    "name": "Paul A.M. Dirac",
+    "aliases": [
+      "Paul Adrien Maurice Dirac"
+    ],
+    "born": 1902,
+    "birthplace": "Bristol, United Kingdom",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1933/dirac/facts/",
+    "clues": [
+      "Equations",
+      "Antimatter",
+      "The positron",
+      "Born in United Kingdom",
+      "Shared prize · Physics",
+      "Born in 1902",
+      "Birth city: Bristol",
+      "Nobel award, 1933"
+    ]
+  },
+  {
+    "name": "Enrico Fermi",
+    "aliases": [],
+    "born": 1901,
+    "birthplace": "Rome, Italy",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1938/fermi/facts/",
+    "clues": [
+      "Neutrons",
+      "Chicago",
+      "Nuclear reactors",
+      "Born in Italy",
+      "Sole recipient · Physics",
+      "Born in 1901",
+      "Birth city: Rome",
+      "Nobel award, 1938"
+    ]
+  },
+  {
+    "name": "Wolfgang Pauli",
+    "aliases": [],
+    "born": 1900,
+    "birthplace": "Vienna, Austria",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1945/pauli/facts/",
+    "clues": [
+      "Electrons",
+      "Quantum numbers",
+      "Exclusion principle",
+      "Born in Austria",
+      "Sole recipient · Physics",
+      "Born in 1900",
+      "Birth city: Vienna",
+      "Nobel award, 1945"
+    ]
+  },
+  {
+    "name": "Max Born",
+    "aliases": [],
+    "born": 1882,
+    "birthplace": "Wroclaw, Poland",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1954/born/facts/",
+    "clues": [
+      "Waves",
+      "Probability",
+      "Quantum mechanics",
+      "Born in Poland",
+      "Shared prize · Physics",
+      "Born in 1882",
+      "Birth city: Wroclaw",
+      "Nobel award, 1954"
+    ]
+  },
+  {
+    "name": "Louis de Broglie",
+    "aliases": [
+      "Prince Louis-Victor Pierre Raymond de Broglie"
+    ],
+    "born": 1892,
+    "birthplace": "Dieppe, France",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1929/broglie/facts/",
+    "clues": [
+      "Matter",
+      "Wavelengths",
+      "Wave–particle duality",
+      "Born in France",
+      "Sole recipient · Physics",
+      "Born in 1892",
+      "Birth city: Dieppe",
+      "Nobel award, 1929"
+    ]
+  },
+  {
+    "name": "Ernest Rutherford",
+    "aliases": [],
+    "born": 1871,
+    "birthplace": "Nelson, New Zealand",
+    "region": "Oceania",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/facts/",
+    "clues": [
+      "Atoms",
+      "Alpha particles",
+      "The nuclear model",
+      "Born in New Zealand",
+      "Sole recipient · Chemistry",
+      "Born in 1871",
+      "Birth city: Nelson",
+      "Nobel award, 1908"
+    ]
+  },
+  {
+    "name": "James Chadwick",
+    "aliases": [],
+    "born": 1891,
+    "birthplace": "Manchester, United Kingdom",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1935/chadwick/facts/",
+    "clues": [
+      "Particles",
+      "Beryllium",
+      "The neutron",
+      "Born in United Kingdom",
+      "Sole recipient · Physics",
+      "Born in 1891",
+      "Birth city: Manchester",
+      "Nobel award, 1935"
+    ]
+  },
+  {
+    "name": "Wilhelm Conrad Röntgen",
+    "aliases": [],
+    "born": 1845,
+    "birthplace": "Remscheid, Germany",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/",
+    "clues": [
+      "Glass tubes",
+      "A hand image",
+      "X-rays",
+      "Born in Germany",
+      "Sole recipient · Physics",
+      "Born in 1845",
+      "Birth city: Remscheid",
+      "Nobel award, 1901"
+    ]
+  },
+  {
+    "name": "Henri Becquerel",
+    "aliases": [
+      "Antoine Henri Becquerel"
+    ],
+    "born": 1852,
+    "birthplace": "Paris, France",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1903/becquerel/facts/",
+    "clues": [
+      "Uranium",
+      "Photographic plates",
+      "Spontaneous radiation",
+      "Born in France",
+      "Shared prize · Physics",
+      "Born in 1852",
+      "Birth city: Paris",
+      "Nobel award, 1903"
+    ]
+  },
+  {
+    "name": "Pierre Curie",
+    "aliases": [],
+    "born": 1859,
+    "birthplace": "Paris, France",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1903/pierre-curie/facts/",
+    "clues": [
+      "Crystals",
+      "Magnetism",
+      "Radium",
+      "Born in France",
+      "Shared prize · Physics",
+      "Born in 1859",
+      "Birth city: Paris",
+      "Nobel award, 1903"
+    ]
+  },
+  {
+    "name": "Irène Joliot-Curie",
+    "aliases": [],
+    "born": 1897,
+    "birthplace": "Paris, France",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1935/joliot-curie/facts/",
+    "clues": [
+      "Particles",
+      "Aluminium",
+      "Artificial radioactivity",
+      "Born in France",
+      "Shared prize · Chemistry",
+      "Born in 1897",
+      "Birth city: Paris",
+      "Nobel award, 1935"
+    ]
+  },
+  {
+    "name": "Murray Gell-Mann",
+    "aliases": [],
+    "born": 1929,
+    "birthplace": "New York, NY, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1969/gell-mann/facts/",
+    "clues": [
+      "Particles",
+      "Symmetry",
+      "Quarks",
+      "Born in USA",
+      "Sole recipient · Physics",
+      "Born in 1929",
+      "Birth city: New York, NY",
+      "Nobel award, 1969"
+    ]
+  },
+  {
+    "name": "Peter Higgs",
+    "aliases": [
+      "Peter W. Higgs"
+    ],
+    "born": 1929,
+    "birthplace": "Newcastle upon Tyne, United Kingdom",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2013/higgs/facts/",
+    "clues": [
+      "Mass",
+      "Fields",
+      "A boson",
+      "Born in United Kingdom",
+      "Shared prize · Physics",
+      "Born in 1929",
+      "Birth city: Newcastle upon Tyne",
+      "Nobel award, 2013"
+    ]
+  },
+  {
+    "name": "Roger Penrose",
+    "aliases": [],
+    "born": 1931,
+    "birthplace": "Colchester, United Kingdom",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2020/penrose/facts/",
+    "clues": [
+      "Geometry",
+      "Singularities",
+      "Black holes",
+      "Born in United Kingdom",
+      "Shared prize · Physics",
+      "Born in 1931",
+      "Birth city: Colchester",
+      "Nobel award, 2020"
+    ]
+  },
+  {
+    "name": "Andrea Ghez",
+    "aliases": [],
+    "born": 1965,
+    "birthplace": "New York, NY, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2020/ghez/facts/",
+    "clues": [
+      "Orbits",
+      "Infrared light",
+      "Our galaxy’s centre",
+      "Born in USA",
+      "Shared prize · Physics",
+      "Born in 1965",
+      "Birth city: New York, NY",
+      "Nobel award, 2020"
+    ]
+  },
+  {
+    "name": "Reinhard Genzel",
+    "aliases": [],
+    "born": 1952,
+    "birthplace": "Bad Homburg vor der Höhe, Germany",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2020/genzel/facts/",
+    "clues": [
+      "Stars",
+      "Infrared astronomy",
+      "A galactic black hole",
+      "Born in Germany",
+      "Shared prize · Physics",
+      "Born in 1952",
+      "Birth city: Bad Homburg vor der Höhe",
+      "Nobel award, 2020"
+    ]
+  },
+  {
+    "name": "Subrahmanyan Chandrasekhar",
+    "aliases": [],
+    "born": 1910,
+    "birthplace": "Lahore, Pakistan",
+    "region": "Asia",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/",
+    "clues": [
+      "Stars",
+      "Gravity",
+      "White dwarfs",
+      "Born in Pakistan",
+      "Shared prize · Physics",
+      "Born in 1910",
+      "Birth city: Lahore",
+      "Nobel award, 1983"
+    ]
+  },
+  {
+    "name": "Hans Bethe",
+    "aliases": [
+      "Hans Albrecht Bethe"
+    ],
+    "born": 1906,
+    "birthplace": "Strasbourg, France",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1967/bethe/facts/",
+    "clues": [
+      "Stars",
+      "Fusion",
+      "Stellar energy",
+      "Born in France",
+      "Sole recipient · Physics",
+      "Born in 1906",
+      "Birth city: Strasbourg",
+      "Nobel award, 1967"
+    ]
+  },
+  {
+    "name": "Arno Penzias",
+    "aliases": [
+      "Arno Allan Penzias"
+    ],
+    "born": 1933,
+    "birthplace": "Munich, Germany",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1978/penzias/facts/",
+    "clues": [
+      "Antennas",
+      "Microwaves",
+      "Cosmic background radiation",
+      "Born in Germany",
+      "Shared prize · Physics",
+      "Born in 1933",
+      "Birth city: Munich",
+      "Nobel award, 1978"
+    ]
+  },
+  {
+    "name": "George F. Smoot",
+    "aliases": [],
+    "born": 1945,
+    "birthplace": "Yukon, FL, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2006/smoot/facts/",
+    "clues": [
+      "Satellites",
+      "Temperature ripples",
+      "The early universe",
+      "Born in USA",
+      "Shared prize · Physics",
+      "Born in 1945",
+      "Birth city: Yukon, FL",
+      "Nobel award, 2006"
+    ]
+  },
+  {
+    "name": "Saul Perlmutter",
+    "aliases": [],
+    "born": 1959,
+    "birthplace": "Champaign-Urbana, IL, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2011/perlmutter/facts/",
+    "clues": [
+      "Supernovae",
+      "Distances",
+      "Cosmic acceleration",
+      "Born in USA",
+      "Shared prize · Physics",
+      "Born in 1959",
+      "Birth city: Champaign-Urbana, IL",
+      "Nobel award, 2011"
+    ]
+  },
+  {
+    "name": "Adam G. Riess",
+    "aliases": [],
+    "born": 1969,
+    "birthplace": "Washington, D.C., USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2011/riess/facts/",
+    "clues": [
+      "Supernovae",
+      "Expansion",
+      "Dark energy",
+      "Born in USA",
+      "Shared prize · Physics",
+      "Born in 1969",
+      "Birth city: Washington, D.C.",
+      "Nobel award, 2011"
+    ]
+  },
+  {
+    "name": "Rainer Weiss",
+    "aliases": [],
+    "born": 1932,
+    "birthplace": "Berlin, Germany",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2017/weiss/facts/",
+    "clues": [
+      "Lasers",
+      "Interferometry",
+      "Gravitational waves",
+      "Born in Germany",
+      "Shared prize · Physics",
+      "Born in 1932",
+      "Birth city: Berlin",
+      "Nobel award, 2017"
+    ]
+  },
+  {
+    "name": "Donna Strickland",
+    "aliases": [],
+    "born": 1959,
+    "birthplace": "Guelph, Canada",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2018/strickland/facts/",
+    "clues": [
+      "Optics",
+      "Amplification",
+      "Ultrashort laser pulses",
+      "Born in Canada",
+      "Shared prize · Physics",
+      "Born in 1959",
+      "Birth city: Guelph",
+      "Nobel award, 2018"
+    ]
+  },
+  {
+    "name": "Gérard Mourou",
+    "aliases": [],
+    "born": 1944,
+    "birthplace": "Albertville, France",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2018/mourou/facts/",
+    "clues": [
+      "Lasers",
+      "Chirped pulses",
+      "Optics",
+      "Born in France",
+      "Shared prize · Physics",
+      "Born in 1944",
+      "Birth city: Albertville",
+      "Nobel award, 2018"
+    ]
+  },
+  {
+    "name": "Arthur Ashkin",
+    "aliases": [],
+    "born": 1922,
+    "birthplace": "New York, NY, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2018/ashkin/facts/",
+    "clues": [
+      "Light",
+      "Tiny particles",
+      "Optical tweezers",
+      "Born in USA",
+      "Shared prize · Physics",
+      "Born in 1922",
+      "Birth city: New York, NY",
+      "Nobel award, 2018"
+    ]
+  },
+  {
+    "name": "Alain Aspect",
+    "aliases": [],
+    "born": 1947,
+    "birthplace": "Agen, France",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2022/aspect/facts/",
+    "clues": [
+      "Photons",
+      "Entanglement",
+      "Bell tests",
+      "Born in France",
+      "Shared prize · Physics",
+      "Born in 1947",
+      "Birth city: Agen",
+      "Nobel award, 2022"
+    ]
+  },
+  {
+    "name": "Anton Zeilinger",
+    "aliases": [],
+    "born": 1945,
+    "birthplace": "Ried im Innkreis, Austria",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2022/zeilinger/facts/",
+    "clues": [
+      "Photons",
+      "Entanglement",
+      "Quantum teleportation",
+      "Born in Austria",
+      "Shared prize · Physics",
+      "Born in 1945",
+      "Birth city: Ried im Innkreis",
+      "Nobel award, 2022"
+    ]
+  },
+  {
+    "name": "Andre Geim",
+    "aliases": [],
+    "born": 1958,
+    "birthplace": "Sochi, Russia",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2010/geim/facts/",
+    "clues": [
+      "Carbon",
+      "Adhesive tape",
+      "Graphene",
+      "Born in Russia",
+      "Shared prize · Physics",
+      "Born in 1958",
+      "Birth city: Sochi",
+      "Nobel award, 2010"
+    ]
+  },
+  {
+    "name": "Konstantin Novoselov",
+    "aliases": [],
+    "born": 1974,
+    "birthplace": "Nizhny Tagil, Russia",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2010/novoselov/facts/",
+    "clues": [
+      "Carbon sheets",
+      "Two dimensions",
+      "Graphene",
+      "Born in Russia",
+      "Shared prize · Physics",
+      "Born in 1974",
+      "Birth city: Nizhny Tagil",
+      "Nobel award, 2010"
+    ]
+  },
+  {
+    "name": "Shuji Nakamura",
+    "aliases": [],
+    "born": 1954,
+    "birthplace": "Ikata, Japan",
+    "region": "Asia",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2014/nakamura/facts/",
+    "clues": [
+      "Semiconductors",
+      "Lighting",
+      "Blue LEDs",
+      "Born in Japan",
+      "Shared prize · Physics",
+      "Born in 1954",
+      "Birth city: Ikata",
+      "Nobel award, 2014"
+    ]
+  },
+  {
+    "name": "Isamu Akasaki",
+    "aliases": [],
+    "born": 1929,
+    "birthplace": "Chiran, Japan",
+    "region": "Asia",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2014/akasaki/facts/",
+    "clues": [
+      "Crystals",
+      "Gallium nitride",
+      "Blue LEDs",
+      "Born in Japan",
+      "Shared prize · Physics",
+      "Born in 1929",
+      "Birth city: Chiran",
+      "Nobel award, 2014"
+    ]
+  },
+  {
+    "name": "Charles K. Kao",
+    "aliases": [
+      "Charles Kuen Kao"
+    ],
+    "born": 1933,
+    "birthplace": "Shanghai, China",
+    "region": "Asia",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/2009/kao/facts/",
+    "clues": [
+      "Glass",
+      "Signals",
+      "Optical fibres",
+      "Born in China",
+      "Shared prize · Physics",
+      "Born in 1933",
+      "Birth city: Shanghai",
+      "Nobel award, 2009"
+    ]
+  },
+  {
+    "name": "Dennis Gabor",
+    "aliases": [],
+    "born": 1900,
+    "birthplace": "Budapest, Hungary",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1971/gabor/facts/",
+    "clues": [
+      "Waves",
+      "Images",
+      "Holography",
+      "Born in Hungary",
+      "Sole recipient · Physics",
+      "Born in 1900",
+      "Birth city: Budapest",
+      "Nobel award, 1971"
+    ]
+  },
+  {
+    "name": "John Bardeen",
+    "aliases": [],
+    "born": 1908,
+    "birthplace": "Madison, WI, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1956/bardeen/facts/",
+    "clues": [
+      "Electronics",
+      "Transistors",
+      "Superconductivity",
+      "Born in USA",
+      "Shared prize · Physics",
+      "Born in 1908",
+      "Birth city: Madison, WI",
+      "Nobel award, 1956"
+    ]
+  },
+  {
+    "name": "Walter H. Brattain",
+    "aliases": [
+      "Walter Houser Brattain"
+    ],
+    "born": 1902,
+    "birthplace": "Amoy, China",
+    "region": "Asia",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1956/brattain/facts/",
+    "clues": [
+      "Crystals",
+      "Bell Labs",
+      "The transistor",
+      "Born in China",
+      "Shared prize · Physics",
+      "Born in 1902",
+      "Birth city: Amoy",
+      "Nobel award, 1956"
+    ]
+  },
+  {
+    "name": "William B. Shockley",
+    "aliases": [
+      "William Bradford Shockley"
+    ],
+    "born": 1910,
+    "birthplace": "London, United Kingdom",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1956/shockley/facts/",
+    "clues": [
+      "Semiconductors",
+      "Amplifiers",
+      "Transistors",
+      "Born in United Kingdom",
+      "Shared prize · Physics",
+      "Born in 1910",
+      "Birth city: London",
+      "Nobel award, 1956"
+    ]
+  },
+  {
+    "name": "Charles H. Townes",
+    "aliases": [
+      "Charles Hard Townes"
+    ],
+    "born": 1915,
+    "birthplace": "Greenville, SC, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/physics/1964/townes/facts/",
+    "clues": [
+      "Microwaves",
+      "Amplification",
+      "The maser",
+      "Born in USA",
+      "Shared prize · Physics",
+      "Born in 1915",
+      "Birth city: Greenville, SC",
+      "Nobel award, 1964"
+    ]
+  },
+  {
+    "name": "Ahmed Zewail",
+    "aliases": [
+      "Ahmed H. Zewail"
+    ],
+    "born": 1946,
+    "birthplace": "Damanhur, Egypt",
+    "region": "Africa",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1999/zewail/facts/",
+    "clues": [
+      "Lasers",
+      "Chemical reactions",
+      "Femtoseconds",
+      "Born in Egypt",
+      "Sole recipient · Chemistry",
+      "Born in 1946",
+      "Birth city: Damanhur",
+      "Nobel award, 1999"
+    ]
+  },
+  {
+    "name": "Dorothy Crowfoot Hodgkin",
+    "aliases": [],
+    "born": 1910,
+    "birthplace": "Cairo, Egypt",
+    "region": "Africa",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/",
+    "clues": [
+      "Crystals",
+      "X-rays",
+      "Vitamin B12",
+      "Born in Egypt",
+      "Sole recipient · Chemistry",
+      "Born in 1910",
+      "Birth city: Cairo",
+      "Nobel award, 1964"
+    ]
+  },
+  {
+    "name": "Linus Pauling",
+    "aliases": [
+      "Linus Carl Pauling"
+    ],
+    "born": 1901,
+    "birthplace": "Portland, OR, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1954/pauling/facts/",
+    "clues": [
+      "Molecules",
+      "Bonds",
+      "Peace campaigning",
+      "Born in USA",
+      "Sole recipient · Chemistry",
+      "Born in 1901",
+      "Birth city: Portland, OR",
+      "Nobel award, 1954"
+    ]
+  },
+  {
+    "name": "Fritz Haber",
+    "aliases": [],
+    "born": 1868,
+    "birthplace": "Wroclaw, Poland",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1918/haber/facts/",
+    "clues": [
+      "Nitrogen",
+      "Ammonia",
+      "Fertilizer",
+      "Born in Poland",
+      "Sole recipient · Chemistry",
+      "Born in 1868",
+      "Birth city: Wroclaw",
+      "Nobel award, 1918"
+    ]
+  },
+  {
+    "name": "Carl Bosch",
+    "aliases": [],
+    "born": 1874,
+    "birthplace": "Cologne, Germany",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1931/bosch/facts/",
+    "clues": [
+      "Pressure",
+      "Industrial chemistry",
+      "Ammonia synthesis",
+      "Born in Germany",
+      "Shared prize · Chemistry",
+      "Born in 1874",
+      "Birth city: Cologne",
+      "Nobel award, 1931"
+    ]
+  },
+  {
+    "name": "Svante Arrhenius",
+    "aliases": [
+      "Svante August Arrhenius"
+    ],
+    "born": 1859,
+    "birthplace": "Vik, Sweden",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1903/arrhenius/facts/",
+    "clues": [
+      "Ions",
+      "Solutions",
+      "The greenhouse effect",
+      "Born in Sweden",
+      "Sole recipient · Chemistry",
+      "Born in 1859",
+      "Birth city: Vik",
+      "Nobel award, 1903"
+    ]
+  },
+  {
+    "name": "Jacobus H. van 't Hoff",
+    "aliases": [
+      "Jacobus Henricus van 't Hoff"
+    ],
+    "born": 1852,
+    "birthplace": "Rotterdam, the Netherlands",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1901/hoff/facts/",
+    "clues": [
+      "Molecules",
+      "Space",
+      "Stereochemistry",
+      "Born in the Netherlands",
+      "Sole recipient · Chemistry",
+      "Born in 1852",
+      "Birth city: Rotterdam",
+      "Nobel award, 1901"
+    ]
+  },
+  {
+    "name": "Frederick Sanger",
+    "aliases": [],
+    "born": 1918,
+    "birthplace": "Rendcombe, United Kingdom",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1958/sanger/facts/",
+    "clues": [
+      "Proteins",
+      "Insulin",
+      "DNA sequencing",
+      "Born in United Kingdom",
+      "Sole recipient · Chemistry",
+      "Born in 1918",
+      "Birth city: Rendcombe",
+      "Nobel award, 1958"
+    ]
+  },
+  {
+    "name": "Jennifer A. Doudna",
+    "aliases": [],
+    "born": 1964,
+    "birthplace": "Washington, D.C., USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2020/doudna/facts/",
+    "clues": [
+      "RNA",
+      "Molecular scissors",
+      "CRISPR",
+      "Born in USA",
+      "Shared prize · Chemistry",
+      "Born in 1964",
+      "Birth city: Washington, D.C.",
+      "Nobel award, 2020"
+    ]
+  },
+  {
+    "name": "Emmanuelle Charpentier",
+    "aliases": [],
+    "born": 1968,
+    "birthplace": "Juvisy-sur-Orge, France",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2020/charpentier/facts/",
+    "clues": [
+      "Bacteria",
+      "Guide RNA",
+      "CRISPR",
+      "Born in France",
+      "Shared prize · Chemistry",
+      "Born in 1968",
+      "Birth city: Juvisy-sur-Orge",
+      "Nobel award, 2020"
+    ]
+  },
+  {
+    "name": "Ada E. Yonath",
+    "aliases": [],
+    "born": 1939,
+    "birthplace": "Jerusalem, Israel",
+    "region": "Asia",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2009/yonath/facts/",
+    "clues": [
+      "Crystals",
+      "Proteins",
+      "Ribosomes",
+      "Born in Israel",
+      "Shared prize · Chemistry",
+      "Born in 1939",
+      "Birth city: Jerusalem",
+      "Nobel award, 2009"
+    ]
+  },
+  {
+    "name": "Thomas A. Steitz",
+    "aliases": [],
+    "born": 1940,
+    "birthplace": "Milwaukee, WI, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2009/steitz/facts/",
+    "clues": [
+      "RNA",
+      "Structure",
+      "Ribosomes",
+      "Born in USA",
+      "Shared prize · Chemistry",
+      "Born in 1940",
+      "Birth city: Milwaukee, WI",
+      "Nobel award, 2009"
+    ]
+  },
+  {
+    "name": "Venkatraman Ramakrishnan",
+    "aliases": [],
+    "born": 1952,
+    "birthplace": "Chidambaram, Tamil Nadu, India",
+    "region": "Asia",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2009/ramakrishnan/facts/",
+    "clues": [
+      "Molecular structure",
+      "Protein synthesis",
+      "Ribosomes",
+      "Born in India",
+      "Shared prize · Chemistry",
+      "Born in 1952",
+      "Birth city: Chidambaram, Tamil Nadu",
+      "Nobel award, 2009"
+    ]
+  },
+  {
+    "name": "Frances H. Arnold",
+    "aliases": [],
+    "born": 1956,
+    "birthplace": "Pittsburgh, PA, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2018/arnold/facts/",
+    "clues": [
+      "Enzymes",
+      "Selection",
+      "Directed evolution",
+      "Born in USA",
+      "Shared prize · Chemistry",
+      "Born in 1956",
+      "Birth city: Pittsburgh, PA",
+      "Nobel award, 2018"
+    ]
+  },
+  {
+    "name": "George P. Smith",
+    "aliases": [],
+    "born": 1941,
+    "birthplace": "Norwalk, CT, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2018/smith/facts/",
+    "clues": [
+      "Viruses",
+      "Peptides",
+      "Phage display",
+      "Born in USA",
+      "Shared prize · Chemistry",
+      "Born in 1941",
+      "Birth city: Norwalk, CT",
+      "Nobel award, 2018"
+    ]
+  },
+  {
+    "name": "Akira Yoshino",
+    "aliases": [],
+    "born": 1948,
+    "birthplace": "Suita, Japan",
+    "region": "Asia",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2019/yoshino/facts/",
+    "clues": [
+      "Energy storage",
+      "Electrodes",
+      "Lithium-ion batteries",
+      "Born in Japan",
+      "Shared prize · Chemistry",
+      "Born in 1948",
+      "Birth city: Suita",
+      "Nobel award, 2019"
+    ]
+  },
+  {
+    "name": "John B. Goodenough",
+    "aliases": [
+      "John Goodenough"
+    ],
+    "born": 1922,
+    "birthplace": "Jena, Germany",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/facts/",
+    "clues": [
+      "Materials",
+      "Cathodes",
+      "Rechargeable batteries",
+      "Born in Germany",
+      "Shared prize · Chemistry",
+      "Born in 1922",
+      "Birth city: Jena",
+      "Nobel award, 2019"
+    ]
+  },
+  {
+    "name": "Carolyn Bertozzi",
+    "aliases": [
+      "Carolyn R. Bertozzi"
+    ],
+    "born": 1966,
+    "birthplace": "Boston, MA, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2022/bertozzi/facts/",
+    "clues": [
+      "Cells",
+      "Sugars",
+      "Bioorthogonal chemistry",
+      "Born in USA",
+      "Shared prize · Chemistry",
+      "Born in 1966",
+      "Birth city: Boston, MA",
+      "Nobel award, 2022"
+    ]
+  },
+  {
+    "name": "K. Barry Sharpless",
+    "aliases": [
+      "Barry Sharpless"
+    ],
+    "born": 1941,
+    "birthplace": "Philadelphia, PA, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2001/sharpless/facts/",
+    "clues": [
+      "Molecules",
+      "Catalysis",
+      "Click chemistry",
+      "Born in USA",
+      "Shared prize · Chemistry",
+      "Born in 1941",
+      "Birth city: Philadelphia, PA",
+      "Nobel award, 2001"
+    ]
+  },
+  {
+    "name": "John B. Fenn",
+    "aliases": [],
+    "born": 1917,
+    "birthplace": "New York, NY, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/2002/fenn/facts/",
+    "clues": [
+      "Ions",
+      "Droplets",
+      "Electrospray",
+      "Born in USA",
+      "Shared prize · Chemistry",
+      "Born in 1917",
+      "Birth city: New York, NY",
+      "Nobel award, 2002"
+    ]
+  },
+  {
+    "name": "Mario J. Molina",
+    "aliases": [],
+    "born": 1943,
+    "birthplace": "Mexico City, Mexico",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1995/molina/facts/",
+    "clues": [
+      "Atmosphere",
+      "CFCs",
+      "The ozone layer",
+      "Born in Mexico",
+      "Shared prize · Chemistry",
+      "Born in 1943",
+      "Birth city: Mexico City",
+      "Nobel award, 1995"
+    ]
+  },
+  {
+    "name": "F. Sherwood Rowland",
+    "aliases": [],
+    "born": 1927,
+    "birthplace": "Delaware, OH, USA",
+    "region": "North America",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1995/rowland/facts/",
+    "clues": [
+      "Atmospheric chemistry",
+      "Refrigerants",
+      "Ozone depletion",
+      "Born in USA",
+      "Shared prize · Chemistry",
+      "Born in 1927",
+      "Birth city: Delaware, OH",
+      "Nobel award, 1995"
+    ]
+  },
+  {
+    "name": "Paul J. Crutzen",
+    "aliases": [],
+    "born": 1933,
+    "birthplace": "Amsterdam, the Netherlands",
+    "region": "Europe",
+    "category": "Science",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1995/crutzen/facts/",
+    "clues": [
+      "Atmosphere",
+      "Nitrogen oxides",
+      "Stratospheric ozone",
+      "Born in the Netherlands",
+      "Shared prize · Chemistry",
+      "Born in 1933",
+      "Birth city: Amsterdam",
+      "Nobel award, 1995"
+    ]
+  },
+  {
+    "name": "Sir Alexander Fleming",
+    "aliases": [],
+    "born": 1881,
+    "birthplace": "Lochfield, Scotland",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/",
+    "clues": [
+      "Mould",
+      "Bacteria",
+      "Penicillin",
+      "Born in Scotland",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1881",
+      "Birth city: Lochfield",
+      "Nobel award, 1945"
+    ]
+  },
+  {
+    "name": "Ernst B. Chain",
+    "aliases": [
+      "Ernst Boris Chain"
+    ],
+    "born": 1906,
+    "birthplace": "Berlin, Germany",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1945/chain/facts/",
+    "clues": [
+      "Biochemistry",
+      "Antibiotics",
+      "Penicillin",
+      "Born in Germany",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1906",
+      "Birth city: Berlin",
+      "Nobel award, 1945"
+    ]
+  },
+  {
+    "name": "Sir Howard Florey",
+    "aliases": [
+      "Sir Howard Walter Florey"
+    ],
+    "born": 1898,
+    "birthplace": "Adelaide, Australia",
+    "region": "Oceania",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1945/florey/facts/",
+    "clues": [
+      "Medicine",
+      "Oxford",
+      "Penicillin",
+      "Born in Australia",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1898",
+      "Birth city: Adelaide",
+      "Nobel award, 1945"
+    ]
+  },
+  {
+    "name": "Robert Koch",
+    "aliases": [],
+    "born": 1843,
+    "birthplace": "Clausthal-Zellerfeld, Germany",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1905/koch/facts/",
+    "clues": [
+      "Bacteria",
+      "Tuberculosis",
+      "Postulates",
+      "Born in Germany",
+      "Sole recipient · Physiology or Medicine",
+      "Born in 1843",
+      "Birth city: Clausthal-Zellerfeld",
+      "Nobel award, 1905"
+    ]
+  },
+  {
+    "name": "Ronald Ross",
+    "aliases": [],
+    "born": 1857,
+    "birthplace": "Almora, India",
+    "region": "Asia",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1902/ross/facts/",
+    "clues": [
+      "Mosquitoes",
+      "Parasites",
+      "Malaria",
+      "Born in India",
+      "Sole recipient · Physiology or Medicine",
+      "Born in 1857",
+      "Birth city: Almora",
+      "Nobel award, 1902"
+    ]
+  },
+  {
+    "name": "Alphonse Laveran",
+    "aliases": [
+      "Charles Louis Alphonse Laveran"
+    ],
+    "born": 1845,
+    "birthplace": "Paris, France",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1907/laveran/facts/",
+    "clues": [
+      "Blood",
+      "Microscopy",
+      "Malaria parasites",
+      "Born in France",
+      "Sole recipient · Physiology or Medicine",
+      "Born in 1845",
+      "Birth city: Paris",
+      "Nobel award, 1907"
+    ]
+  },
+  {
+    "name": "Tu Youyou",
+    "aliases": [
+      "Youyou Tu"
+    ],
+    "born": 1930,
+    "birthplace": "Zhejiang Ningbo, China",
+    "region": "Asia",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/",
+    "clues": [
+      "Plants",
+      "Malaria",
+      "Artemisinin",
+      "Born in China",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1930",
+      "Birth city: Zhejiang Ningbo",
+      "Nobel award, 2015"
+    ]
+  },
+  {
+    "name": "Barry J. Marshall",
+    "aliases": [],
+    "born": 1951,
+    "birthplace": "Kalgoorlie, Australia",
+    "region": "Oceania",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2005/marshall/facts/",
+    "clues": [
+      "Stomachs",
+      "Bacteria",
+      "Peptic ulcers",
+      "Born in Australia",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1951",
+      "Birth city: Kalgoorlie",
+      "Nobel award, 2005"
+    ]
+  },
+  {
+    "name": "J. Robin Warren",
+    "aliases": [],
+    "born": 1937,
+    "birthplace": "Adelaide, Australia",
+    "region": "Oceania",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2005/warren/facts/",
+    "clues": [
+      "Pathology",
+      "Stomach tissue",
+      "Helicobacter pylori",
+      "Born in Australia",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1937",
+      "Birth city: Adelaide",
+      "Nobel award, 2005"
+    ]
+  },
+  {
+    "name": "Barbara McClintock",
+    "aliases": [],
+    "born": 1902,
+    "birthplace": "Hartford, CT, USA",
+    "region": "North America",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/",
+    "clues": [
+      "Maize",
+      "Chromosomes",
+      "Jumping genes",
+      "Born in USA",
+      "Sole recipient · Physiology or Medicine",
+      "Born in 1902",
+      "Birth city: Hartford, CT",
+      "Nobel award, 1983"
+    ]
+  },
+  {
+    "name": "James Watson",
+    "aliases": [
+      "James Dewey Watson"
+    ],
+    "born": 1928,
+    "birthplace": "Chicago, IL, USA",
+    "region": "North America",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1962/watson/facts/",
+    "clues": [
+      "DNA",
+      "Base pairs",
+      "The double helix",
+      "Born in USA",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1928",
+      "Birth city: Chicago, IL",
+      "Nobel award, 1962"
+    ]
+  },
+  {
+    "name": "Francis Crick",
+    "aliases": [
+      "Francis Harry Compton Crick"
+    ],
+    "born": 1916,
+    "birthplace": "Northampton, United Kingdom",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1962/crick/facts/",
+    "clues": [
+      "Proteins",
+      "Genetic code",
+      "The double helix",
+      "Born in United Kingdom",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1916",
+      "Birth city: Northampton",
+      "Nobel award, 1962"
+    ]
+  },
+  {
+    "name": "Maurice Wilkins",
+    "aliases": [
+      "Maurice Hugh Frederick Wilkins"
+    ],
+    "born": 1916,
+    "birthplace": "Pongaroa, New Zealand",
+    "region": "Oceania",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1962/wilkins/facts/",
+    "clues": [
+      "Fibres",
+      "X-ray diffraction",
+      "DNA structure",
+      "Born in New Zealand",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1916",
+      "Birth city: Pongaroa",
+      "Nobel award, 1962"
+    ]
+  },
+  {
+    "name": "Elizabeth H. Blackburn",
+    "aliases": [],
+    "born": 1948,
+    "birthplace": "Hobart, Tasmania, Australia",
+    "region": "Oceania",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2009/blackburn/facts/",
+    "clues": [
+      "Chromosomes",
+      "Cell division",
+      "Telomeres",
+      "Born in Australia",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1948",
+      "Birth city: Hobart, Tasmania",
+      "Nobel award, 2009"
+    ]
+  },
+  {
+    "name": "Carol W. Greider",
+    "aliases": [],
+    "born": 1961,
+    "birthplace": "San Diego, CA, USA",
+    "region": "North America",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2009/greider/facts/",
+    "clues": [
+      "Chromosome ends",
+      "Enzymes",
+      "Telomerase",
+      "Born in USA",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1961",
+      "Birth city: San Diego, CA",
+      "Nobel award, 2009"
+    ]
+  },
+  {
+    "name": "Shinya Yamanaka",
+    "aliases": [],
+    "born": 1962,
+    "birthplace": "Osaka, Japan",
+    "region": "Asia",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2012/yamanaka/facts/",
+    "clues": [
+      "Cells",
+      "Reprogramming",
+      "Induced pluripotency",
+      "Born in Japan",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1962",
+      "Birth city: Osaka",
+      "Nobel award, 2012"
+    ]
+  },
+  {
+    "name": "Sir John B. Gurdon",
+    "aliases": [],
+    "born": 1933,
+    "birthplace": "Dippenhall, United Kingdom",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2012/gurdon/facts/",
+    "clues": [
+      "Frogs",
+      "Nuclei",
+      "Cell reprogramming",
+      "Born in United Kingdom",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1933",
+      "Birth city: Dippenhall",
+      "Nobel award, 2012"
+    ]
+  },
+  {
+    "name": "Svante Pääbo",
+    "aliases": [],
+    "born": 1955,
+    "birthplace": "Stockholm, Sweden",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2022/paabo/facts/",
+    "clues": [
+      "Fossils",
+      "Ancient DNA",
+      "Neanderthals",
+      "Born in Sweden",
+      "Sole recipient · Physiology or Medicine",
+      "Born in 1955",
+      "Birth city: Stockholm",
+      "Nobel award, 2022"
+    ]
+  },
+  {
+    "name": "Katalin Karikó",
+    "aliases": [],
+    "born": 1955,
+    "birthplace": "Szolnok, Hungary",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2023/kariko/facts/",
+    "clues": [
+      "RNA",
+      "Vaccines",
+      "Modified nucleosides",
+      "Born in Hungary",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1955",
+      "Birth city: Szolnok",
+      "Nobel award, 2023"
+    ]
+  },
+  {
+    "name": "Drew Weissman",
+    "aliases": [],
+    "born": 1959,
+    "birthplace": "Lexington, MA, USA",
+    "region": "North America",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/2023/weissman/facts/",
+    "clues": [
+      "Immunity",
+      "Vaccines",
+      "Messenger RNA",
+      "Born in USA",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1959",
+      "Birth city: Lexington, MA",
+      "Nobel award, 2023"
+    ]
+  },
+  {
+    "name": "Ivan Pavlov",
+    "aliases": [
+      "Ivan Petrovich Pavlov"
+    ],
+    "born": 1849,
+    "birthplace": "Ryazan, Russia",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1904/pavlov/facts/",
+    "clues": [
+      "Digestion",
+      "Dogs",
+      "Conditioned reflexes",
+      "Born in Russia",
+      "Sole recipient · Physiology or Medicine",
+      "Born in 1849",
+      "Birth city: Ryazan",
+      "Nobel award, 1904"
+    ]
+  },
+  {
+    "name": "Konrad Lorenz",
+    "aliases": [],
+    "born": 1903,
+    "birthplace": "Vienna, Austria",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1973/lorenz/facts/",
+    "clues": [
+      "Animals",
+      "Geese",
+      "Imprinting",
+      "Born in Austria",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1903",
+      "Birth city: Vienna",
+      "Nobel award, 1973"
+    ]
+  },
+  {
+    "name": "Karl von Frisch",
+    "aliases": [],
+    "born": 1886,
+    "birthplace": "Vienna, Austria",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1973/frisch/facts/",
+    "clues": [
+      "Insects",
+      "Communication",
+      "The waggle dance",
+      "Born in Austria",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1886",
+      "Birth city: Vienna",
+      "Nobel award, 1973"
+    ]
+  },
+  {
+    "name": "Santiago Ramón y Cajal",
+    "aliases": [],
+    "born": 1852,
+    "birthplace": "Petilla de Aragón, Spain",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1906/cajal/facts/",
+    "clues": [
+      "Drawing",
+      "Microscopy",
+      "Neurons",
+      "Born in Spain",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1852",
+      "Birth city: Petilla de Aragón",
+      "Nobel award, 1906"
+    ]
+  },
+  {
+    "name": "Camillo Golgi",
+    "aliases": [],
+    "born": 1843,
+    "birthplace": "Corteno, Italy",
+    "region": "Europe",
+    "category": "Medicine",
+    "source": "https://www.nobelprize.org/prizes/medicine/1906/golgi/facts/",
+    "clues": [
+      "Cells",
+      "Silver staining",
+      "The nervous system",
+      "Born in Italy",
+      "Shared prize · Physiology or Medicine",
+      "Born in 1843",
+      "Birth city: Corteno",
+      "Nobel award, 1906"
+    ]
+  },
+  {
+    "name": "Seamus Heaney",
+    "aliases": [],
+    "born": 1939,
+    "birthplace": "Casteldàwson, Northern Ireland",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1995/heaney/facts/",
+    "clues": [
+      "Poetry",
+      "Peat bogs",
+      "Digging",
+      "Born in Northern Ireland",
+      "Sole recipient · Literature",
+      "Born in 1939",
+      "Birth city: Casteldàwson",
+      "Nobel award, 1995"
+    ]
+  },
+  {
+    "name": "Toni Morrison",
+    "aliases": [],
+    "born": 1931,
+    "birthplace": "Lorain, OH, USA",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1993/morrison/facts/",
+    "clues": [
+      "Novels",
+      "Memory",
+      "Beloved",
+      "Born in USA",
+      "Sole recipient · Literature",
+      "Born in 1931",
+      "Birth city: Lorain, OH",
+      "Nobel award, 1993"
+    ]
+  },
+  {
+    "name": "Ernest Hemingway",
+    "aliases": [
+      "Ernest Miller Hemingway"
+    ],
+    "born": 1899,
+    "birthplace": "Oak Park, IL, USA",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1954/hemingway/facts/",
+    "clues": [
+      "Short stories",
+      "Fishing",
+      "The Old Man and the Sea",
+      "Born in USA",
+      "Sole recipient · Literature",
+      "Born in 1899",
+      "Birth city: Oak Park, IL",
+      "Nobel award, 1954"
+    ]
+  },
+  {
+    "name": "John Steinbeck",
+    "aliases": [],
+    "born": 1902,
+    "birthplace": "Salinas, CA, USA",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1962/steinbeck/facts/",
+    "clues": [
+      "California",
+      "Migrant workers",
+      "The Grapes of Wrath",
+      "Born in USA",
+      "Sole recipient · Literature",
+      "Born in 1902",
+      "Birth city: Salinas, CA",
+      "Nobel award, 1962"
+    ]
+  },
+  {
+    "name": "William Faulkner",
+    "aliases": [],
+    "born": 1897,
+    "birthplace": "New Albany, MS, USA",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1949/faulkner/facts/",
+    "clues": [
+      "Mississippi",
+      "Fictional county",
+      "The Sound and the Fury",
+      "Born in USA",
+      "Sole recipient · Literature",
+      "Born in 1897",
+      "Birth city: New Albany, MS",
+      "Nobel award, 1949"
+    ]
+  },
+  {
+    "name": "Gabriel García Márquez",
+    "aliases": [],
+    "born": 1927,
+    "birthplace": "Aracataca, Colombia",
+    "region": "South America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1982/marquez/facts/",
+    "clues": [
+      "Novels",
+      "Macondo",
+      "One Hundred Years of Solitude",
+      "Born in Colombia",
+      "Sole recipient · Literature",
+      "Born in 1927",
+      "Birth city: Aracataca",
+      "Nobel award, 1982"
+    ]
+  },
+  {
+    "name": "Pablo Neruda",
+    "aliases": [],
+    "born": 1904,
+    "birthplace": "Parral, Chile",
+    "region": "South America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1971/neruda/facts/",
+    "clues": [
+      "Poems",
+      "Diplomacy",
+      "Elemental Odes",
+      "Born in Chile",
+      "Sole recipient · Literature",
+      "Born in 1904",
+      "Birth city: Parral",
+      "Nobel award, 1971"
+    ]
+  },
+  {
+    "name": "Gabriela Mistral",
+    "aliases": [],
+    "born": 1889,
+    "birthplace": "Vicuña, Chile",
+    "region": "South America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1945/mistral/facts/",
+    "clues": [
+      "Poetry",
+      "Teaching",
+      "Desolación",
+      "Born in Chile",
+      "Sole recipient · Literature",
+      "Born in 1889",
+      "Birth city: Vicuña",
+      "Nobel award, 1945"
+    ]
+  },
+  {
+    "name": "Mario Vargas Llosa",
+    "aliases": [],
+    "born": 1936,
+    "birthplace": "Arequipa, Peru",
+    "region": "South America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/facts/",
+    "clues": [
+      "Novels",
+      "Peru",
+      "The Feast of the Goat",
+      "Born in Peru",
+      "Sole recipient · Literature",
+      "Born in 1936",
+      "Birth city: Arequipa",
+      "Nobel award, 2010"
+    ]
+  },
+  {
+    "name": "Octavio Paz",
+    "aliases": [],
+    "born": 1914,
+    "birthplace": "Mexico City, Mexico",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1990/paz/facts/",
+    "clues": [
+      "Poetry",
+      "Diplomacy",
+      "The Labyrinth of Solitude",
+      "Born in Mexico",
+      "Sole recipient · Literature",
+      "Born in 1914",
+      "Birth city: Mexico City",
+      "Nobel award, 1990"
+    ]
+  },
+  {
+    "name": "Miguel Angel Asturias",
+    "aliases": [],
+    "born": 1899,
+    "birthplace": "Guatemala City, Guatemala",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1967/asturias/facts/",
+    "clues": [
+      "Novels",
+      "Guatemala",
+      "Men of Maize",
+      "Born in Guatemala",
+      "Sole recipient · Literature",
+      "Born in 1899",
+      "Birth city: Guatemala City",
+      "Nobel award, 1967"
+    ]
+  },
+  {
+    "name": "Albert Camus",
+    "aliases": [],
+    "born": 1913,
+    "birthplace": "Mondovi, Algeria",
+    "region": "Africa",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1957/camus/facts/",
+    "clues": [
+      "Algeria",
+      "Absurdism",
+      "The Stranger",
+      "Born in Algeria",
+      "Sole recipient · Literature",
+      "Born in 1913",
+      "Birth city: Mondovi",
+      "Nobel award, 1957"
+    ]
+  },
+  {
+    "name": "Jean-Paul Sartre",
+    "aliases": [],
+    "born": 1905,
+    "birthplace": "Paris, France",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1964/sartre/facts/",
+    "clues": [
+      "Philosophy",
+      "Existentialism",
+      "No Exit",
+      "Born in France",
+      "Sole recipient · Literature",
+      "Born in 1905",
+      "Birth city: Paris",
+      "Nobel award, 1964"
+    ]
+  },
+  {
+    "name": "Samuel Beckett",
+    "aliases": [],
+    "born": 1906,
+    "birthplace": "Dublin, Ireland",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1969/beckett/facts/",
+    "clues": [
+      "Stage",
+      "Bilingual writing",
+      "Waiting for Godot",
+      "Born in Ireland",
+      "Sole recipient · Literature",
+      "Born in 1906",
+      "Birth city: Dublin",
+      "Nobel award, 1969"
+    ]
+  },
+  {
+    "name": "George Bernard Shaw",
+    "aliases": [],
+    "born": 1856,
+    "birthplace": "Dublin, Ireland",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1925/shaw/facts/",
+    "clues": [
+      "Theatre",
+      "Satire",
+      "Pygmalion",
+      "Born in Ireland",
+      "Sole recipient · Literature",
+      "Born in 1856",
+      "Birth city: Dublin",
+      "Nobel award, 1925"
+    ]
+  },
+  {
+    "name": "Harold Pinter",
+    "aliases": [],
+    "born": 1930,
+    "birthplace": "London, United Kingdom",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2005/pinter/facts/",
+    "clues": [
+      "Theatre",
+      "Pauses",
+      "The Birthday Party",
+      "Born in United Kingdom",
+      "Sole recipient · Literature",
+      "Born in 1930",
+      "Birth city: London",
+      "Nobel award, 2005"
+    ]
+  },
+  {
+    "name": "Dario Fo",
+    "aliases": [],
+    "born": 1926,
+    "birthplace": "Leggiuno-Sangiano, Italy",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1997/fo/facts/",
+    "clues": [
+      "Theatre",
+      "Satire",
+      "Accidental Death of an Anarchist",
+      "Born in Italy",
+      "Sole recipient · Literature",
+      "Born in 1926",
+      "Birth city: Leggiuno-Sangiano",
+      "Nobel award, 1997"
+    ]
+  },
+  {
+    "name": "Luigi Pirandello",
+    "aliases": [],
+    "born": 1867,
+    "birthplace": "Agrigento, Sicily, Italy",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1934/pirandello/facts/",
+    "clues": [
+      "Theatre",
+      "Identity",
+      "Six Characters in Search of an Author",
+      "Born in Italy",
+      "Sole recipient · Literature",
+      "Born in 1867",
+      "Birth city: Agrigento, Sicily",
+      "Nobel award, 1934"
+    ]
+  },
+  {
+    "name": "Eugene O'Neill",
+    "aliases": [
+      "Eugene Gladstone O'Neill"
+    ],
+    "born": 1888,
+    "birthplace": "New York, NY, USA",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1936/oneill/facts/",
+    "clues": [
+      "American drama",
+      "Family",
+      "Long Day’s Journey into Night",
+      "Born in USA",
+      "Sole recipient · Literature",
+      "Born in 1888",
+      "Birth city: New York, NY",
+      "Nobel award, 1936"
+    ]
+  },
+  {
+    "name": "Wole Soyinka",
+    "aliases": [],
+    "born": 1934,
+    "birthplace": "Abeokuta, Nigeria",
+    "region": "Africa",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1986/soyinka/facts/",
+    "clues": [
+      "Theatre",
+      "Yoruba traditions",
+      "Death and the King’s Horseman",
+      "Born in Nigeria",
+      "Sole recipient · Literature",
+      "Born in 1934",
+      "Birth city: Abeokuta",
+      "Nobel award, 1986"
+    ]
+  },
+  {
+    "name": "Nadine Gordimer",
+    "aliases": [],
+    "born": 1923,
+    "birthplace": "Springs, South Africa",
+    "region": "Africa",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1991/gordimer/facts/",
+    "clues": [
+      "Fiction",
+      "Apartheid",
+      "July’s People",
+      "Born in South Africa",
+      "Sole recipient · Literature",
+      "Born in 1923",
+      "Birth city: Springs",
+      "Nobel award, 1991"
+    ]
+  },
+  {
+    "name": "J. M. Coetzee",
+    "aliases": [
+      "John M. Coetzee"
+    ],
+    "born": 1940,
+    "birthplace": "Cape Town, South Africa",
+    "region": "Africa",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2003/coetzee/facts/",
+    "clues": [
+      "Novels",
+      "South Africa",
+      "Disgrace",
+      "Born in South Africa",
+      "Sole recipient · Literature",
+      "Born in 1940",
+      "Birth city: Cape Town",
+      "Nobel award, 2003"
+    ]
+  },
+  {
+    "name": "Naguib Mahfouz",
+    "aliases": [],
+    "born": 1911,
+    "birthplace": "Cairo, Egypt",
+    "region": "Africa",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1988/mahfouz/facts/",
+    "clues": [
+      "Novels",
+      "Egypt",
+      "The Cairo Trilogy",
+      "Born in Egypt",
+      "Sole recipient · Literature",
+      "Born in 1911",
+      "Birth city: Cairo",
+      "Nobel award, 1988"
+    ]
+  },
+  {
+    "name": "Orhan Pamuk",
+    "aliases": [],
+    "born": 1952,
+    "birthplace": "Istanbul, Turkey",
+    "region": "Asia",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2006/pamuk/facts/",
+    "clues": [
+      "Novels",
+      "Istanbul",
+      "My Name Is Red",
+      "Born in Turkey",
+      "Sole recipient · Literature",
+      "Born in 1952",
+      "Birth city: Istanbul",
+      "Nobel award, 2006"
+    ]
+  },
+  {
+    "name": "Kazuo Ishiguro",
+    "aliases": [],
+    "born": 1954,
+    "birthplace": "Nagasaki, Japan",
+    "region": "Asia",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2017/ishiguro/facts/",
+    "clues": [
+      "Memory",
+      "An English butler",
+      "The Remains of the Day",
+      "Born in Japan",
+      "Sole recipient · Literature",
+      "Born in 1954",
+      "Birth city: Nagasaki",
+      "Nobel award, 2017"
+    ]
+  },
+  {
+    "name": "Yasunari Kawabata",
+    "aliases": [],
+    "born": 1899,
+    "birthplace": "Osaka, Japan",
+    "region": "Asia",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1968/kawabata/facts/",
+    "clues": [
+      "Novels",
+      "Japan",
+      "Snow Country",
+      "Born in Japan",
+      "Sole recipient · Literature",
+      "Born in 1899",
+      "Birth city: Osaka",
+      "Nobel award, 1968"
+    ]
+  },
+  {
+    "name": "Kenzaburo Oe",
+    "aliases": [],
+    "born": 1935,
+    "birthplace": "Uchiko, Japan",
+    "region": "Asia",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1994/oe/facts/",
+    "clues": [
+      "Novels",
+      "Japan",
+      "A Personal Matter",
+      "Born in Japan",
+      "Sole recipient · Literature",
+      "Born in 1935",
+      "Birth city: Uchiko",
+      "Nobel award, 1994"
+    ]
+  },
+  {
+    "name": "Mo Yan",
+    "aliases": [],
+    "born": 1956,
+    "birthplace": "Gaomi, China",
+    "region": "Asia",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2012/yan/facts/",
+    "clues": [
+      "Novels",
+      "Shandong",
+      "Red Sorghum",
+      "Born in China",
+      "Sole recipient · Literature",
+      "Born in 1956",
+      "Birth city: Gaomi",
+      "Nobel award, 2012"
+    ]
+  },
+  {
+    "name": "Han Kang",
+    "aliases": [
+      "Kang Han"
+    ],
+    "born": 1970,
+    "birthplace": "Gwangju, South Korea",
+    "region": "Asia",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2024/han/facts/",
+    "clues": [
+      "Fiction",
+      "South Korea",
+      "The Vegetarian",
+      "Born in South Korea",
+      "Sole recipient · Literature",
+      "Born in 1970",
+      "Birth city: Gwangju",
+      "Nobel award, 2024"
+    ]
+  },
+  {
+    "name": "Pearl Buck",
+    "aliases": [],
+    "born": 1892,
+    "birthplace": "Hillsboro, WV, USA",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1938/buck/facts/",
+    "clues": [
+      "Novels",
+      "China",
+      "The Good Earth",
+      "Born in USA",
+      "Sole recipient · Literature",
+      "Born in 1892",
+      "Birth city: Hillsboro, WV",
+      "Nobel award, 1938"
+    ]
+  },
+  {
+    "name": "Doris Lessing",
+    "aliases": [],
+    "born": 1919,
+    "birthplace": "Kermanshah, Iran",
+    "region": "Asia",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2007/lessing/facts/",
+    "clues": [
+      "Fiction",
+      "Notebooks",
+      "The Golden Notebook",
+      "Born in Iran",
+      "Sole recipient · Literature",
+      "Born in 1919",
+      "Birth city: Kermanshah",
+      "Nobel award, 2007"
+    ]
+  },
+  {
+    "name": "Alice Munro",
+    "aliases": [],
+    "born": 1931,
+    "birthplace": "Wingham, Canada",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2013/munro/facts/",
+    "clues": [
+      "Ontario",
+      "Short stories",
+      "Runaway",
+      "Born in Canada",
+      "Sole recipient · Literature",
+      "Born in 1931",
+      "Birth city: Wingham",
+      "Nobel award, 2013"
+    ]
+  },
+  {
+    "name": "Annie Ernaux",
+    "aliases": [],
+    "born": 1940,
+    "birthplace": "Lillebonne, France",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2022/ernaux/facts/",
+    "clues": [
+      "Autobiography",
+      "Memory",
+      "The Years",
+      "Born in France",
+      "Sole recipient · Literature",
+      "Born in 1940",
+      "Birth city: Lillebonne",
+      "Nobel award, 2022"
+    ]
+  },
+  {
+    "name": "Olga Tokarczuk",
+    "aliases": [],
+    "born": 1962,
+    "birthplace": "Sulechów, Poland",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2018/tokarczuk/facts/",
+    "clues": [
+      "Fiction",
+      "Travel",
+      "Flights",
+      "Born in Poland",
+      "Sole recipient · Literature",
+      "Born in 1962",
+      "Birth city: Sulechów",
+      "Nobel award, 2018"
+    ]
+  },
+  {
+    "name": "Svetlana Alexievich",
+    "aliases": [],
+    "born": 1948,
+    "birthplace": "Ivano-Frankivsk, Ukraine",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2015/alexievich/facts/",
+    "clues": [
+      "Interviews",
+      "Oral history",
+      "Voices from Chernobyl",
+      "Born in Ukraine",
+      "Sole recipient · Literature",
+      "Born in 1948",
+      "Birth city: Ivano-Frankivsk",
+      "Nobel award, 2015"
+    ]
+  },
+  {
+    "name": "Boris Pasternak",
+    "aliases": [
+      "Boris Leonidovich Pasternak"
+    ],
+    "born": 1890,
+    "birthplace": "Moscow, Russia",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1958/pasternak/facts/",
+    "clues": [
+      "Poetry",
+      "Russia",
+      "Doctor Zhivago",
+      "Born in Russia",
+      "Sole recipient · Literature",
+      "Born in 1890",
+      "Birth city: Moscow",
+      "Nobel award, 1958"
+    ]
+  },
+  {
+    "name": "Aleksandr Solzhenitsyn",
+    "aliases": [
+      "Aleksandr Isayevich Solzhenitsyn"
+    ],
+    "born": 1918,
+    "birthplace": "Kislovodsk, Russia",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1970/solzhenitsyn/facts/",
+    "clues": [
+      "Fiction",
+      "Prison camps",
+      "The Gulag Archipelago",
+      "Born in Russia",
+      "Sole recipient · Literature",
+      "Born in 1918",
+      "Birth city: Kislovodsk",
+      "Nobel award, 1970"
+    ]
+  },
+  {
+    "name": "Hermann Hesse",
+    "aliases": [],
+    "born": 1877,
+    "birthplace": "Calw, Germany",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1946/hesse/facts/",
+    "clues": [
+      "Novels",
+      "Spiritual journeys",
+      "Siddhartha",
+      "Born in Germany",
+      "Sole recipient · Literature",
+      "Born in 1877",
+      "Birth city: Calw",
+      "Nobel award, 1946"
+    ]
+  },
+  {
+    "name": "Thomas Mann",
+    "aliases": [],
+    "born": 1875,
+    "birthplace": "Lübeck, Germany",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1929/mann/facts/",
+    "clues": [
+      "Novels",
+      "A sanatorium",
+      "The Magic Mountain",
+      "Born in Germany",
+      "Sole recipient · Literature",
+      "Born in 1875",
+      "Birth city: Lübeck",
+      "Nobel award, 1929"
+    ]
+  },
+  {
+    "name": "Günter Grass",
+    "aliases": [],
+    "born": 1927,
+    "birthplace": "Gdansk, Poland",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1999/grass/facts/",
+    "clues": [
+      "Novels",
+      "Danzig",
+      "The Tin Drum",
+      "Born in Poland",
+      "Sole recipient · Literature",
+      "Born in 1927",
+      "Birth city: Gdansk",
+      "Nobel award, 1999"
+    ]
+  },
+  {
+    "name": "José Saramago",
+    "aliases": [],
+    "born": 1922,
+    "birthplace": "Azinhaga, Portugal",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1998/saramago/facts/",
+    "clues": [
+      "Novels",
+      "Portugal",
+      "Blindness",
+      "Born in Portugal",
+      "Sole recipient · Literature",
+      "Born in 1922",
+      "Birth city: Azinhaga",
+      "Nobel award, 1998"
+    ]
+  },
+  {
+    "name": "William Golding",
+    "aliases": [],
+    "born": 1911,
+    "birthplace": "Newquay, United Kingdom",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1983/golding/facts/",
+    "clues": [
+      "Schoolboys",
+      "An island",
+      "Lord of the Flies",
+      "Born in United Kingdom",
+      "Sole recipient · Literature",
+      "Born in 1911",
+      "Birth city: Newquay",
+      "Nobel award, 1983"
+    ]
+  },
+  {
+    "name": "Rudyard Kipling",
+    "aliases": [],
+    "born": 1865,
+    "birthplace": "Mumbai, India",
+    "region": "Asia",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1907/kipling/facts/",
+    "clues": [
+      "Verse",
+      "India",
+      "The Jungle Book",
+      "Born in India",
+      "Sole recipient · Literature",
+      "Born in 1865",
+      "Birth city: Mumbai",
+      "Nobel award, 1907"
+    ]
+  },
+  {
+    "name": "T.S. Eliot",
+    "aliases": [
+      "Thomas Stearns Eliot"
+    ],
+    "born": 1888,
+    "birthplace": "St. Louis, MO, USA",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1948/eliot/facts/",
+    "clues": [
+      "Verse",
+      "Modernism",
+      "The Waste Land",
+      "Born in USA",
+      "Sole recipient · Literature",
+      "Born in 1888",
+      "Birth city: St. Louis, MO",
+      "Nobel award, 1948"
+    ]
+  },
+  {
+    "name": "Bob Dylan",
+    "aliases": [],
+    "born": 1941,
+    "birthplace": "Duluth, MN, USA",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2016/dylan/facts/",
+    "clues": [
+      "Songwriting",
+      "Harmonica",
+      "Blowin’ in the Wind",
+      "Born in USA",
+      "Sole recipient · Literature",
+      "Born in 1941",
+      "Birth city: Duluth, MN",
+      "Nobel award, 2016"
+    ]
+  },
+  {
+    "name": "Louise Glück",
+    "aliases": [],
+    "born": 1943,
+    "birthplace": "New York, NY, USA",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/2020/gluck/facts/",
+    "clues": [
+      "Poetry",
+      "Mythology",
+      "The Wild Iris",
+      "Born in USA",
+      "Sole recipient · Literature",
+      "Born in 1943",
+      "Birth city: New York, NY",
+      "Nobel award, 2020"
+    ]
+  },
+  {
+    "name": "Derek Walcott",
+    "aliases": [],
+    "born": 1930,
+    "birthplace": "Castries, Saint Lucia",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1992/walcott/facts/",
+    "clues": [
+      "Poetry",
+      "Caribbean islands",
+      "Omeros",
+      "Born in Saint Lucia",
+      "Sole recipient · Literature",
+      "Born in 1930",
+      "Birth city: Castries",
+      "Nobel award, 1992"
+    ]
+  },
+  {
+    "name": "Saint-John Perse",
+    "aliases": [],
+    "born": 1887,
+    "birthplace": "Pointe-à-Pitre, Guadeloupe, France",
+    "region": "North America",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1960/perse/facts/",
+    "clues": [
+      "Poetry",
+      "Diplomacy",
+      "Anabase",
+      "Born in Guadeloupe, France",
+      "Sole recipient · Literature",
+      "Born in 1887",
+      "Birth city: Pointe-à-Pitre",
+      "Nobel award, 1960"
+    ]
+  },
+  {
+    "name": "Frédéric Mistral",
+    "aliases": [],
+    "born": 1830,
+    "birthplace": "Maillane, France",
+    "region": "Europe",
+    "category": "Literature",
+    "source": "https://www.nobelprize.org/prizes/literature/1904/mistral/facts/",
+    "clues": [
+      "Poetry",
+      "Provence",
+      "Occitan",
+      "Born in France",
+      "Shared prize · Literature",
+      "Born in 1830",
+      "Birth city: Maillane",
+      "Nobel award, 1904"
+    ]
+  },
+  {
+    "name": "Nelson Mandela",
+    "aliases": [
+      "Nelson Rolihlahla Mandela"
+    ],
+    "born": 1918,
+    "birthplace": "Mvezo, South Africa",
+    "region": "Africa",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1993/mandela/facts/",
+    "clues": [
+      "Law",
+      "Robben Island",
+      "South Africa’s presidency",
+      "Born in South Africa",
+      "Shared prize · Peace",
+      "Born in 1918",
+      "Birth city: Mvezo",
+      "Nobel award, 1993"
+    ]
+  },
+  {
+    "name": "Desmond Tutu",
+    "aliases": [
+      "Desmond Mpilo Tutu"
+    ],
+    "born": 1931,
+    "birthplace": "Klerksdorp, South Africa",
+    "region": "Africa",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1984/tutu/facts/",
+    "clues": [
+      "Clergy",
+      "Apartheid",
+      "Truth and Reconciliation",
+      "Born in South Africa",
+      "Sole recipient · Peace",
+      "Born in 1931",
+      "Birth city: Klerksdorp",
+      "Nobel award, 1984"
+    ]
+  },
+  {
+    "name": "Martin Luther King Jr.",
+    "aliases": [],
+    "born": 1929,
+    "birthplace": "Atlanta, GA, USA",
+    "region": "North America",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1964/king/facts/",
+    "clues": [
+      "Civil rights",
+      "Nonviolence",
+      "The March on Washington",
+      "Born in USA",
+      "Sole recipient · Peace",
+      "Born in 1929",
+      "Birth city: Atlanta, GA",
+      "Nobel award, 1964"
+    ]
+  },
+  {
+    "name": "Malala Yousafzai",
+    "aliases": [],
+    "born": 1997,
+    "birthplace": "Mingora, Pakistan",
+    "region": "Asia",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2014/yousafzai/facts/",
+    "clues": [
+      "Education",
+      "Swat Valley",
+      "Girls’ schooling",
+      "Born in Pakistan",
+      "Shared prize · Peace",
+      "Born in 1997",
+      "Birth city: Mingora",
+      "Nobel award, 2014"
+    ]
+  },
+  {
+    "name": "Kailash Satyarthi",
+    "aliases": [],
+    "born": 1954,
+    "birthplace": "Vidisha, India",
+    "region": "Asia",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2014/satyarthi/facts/",
+    "clues": [
+      "Children’s rights",
+      "Labour",
+      "A global march",
+      "Born in India",
+      "Shared prize · Peace",
+      "Born in 1954",
+      "Birth city: Vidisha",
+      "Nobel award, 2014"
+    ]
+  },
+  {
+    "name": "Mother Teresa",
+    "aliases": [
+      "Anjezë Gonxhe Bojaxhiu"
+    ],
+    "born": 1910,
+    "birthplace": "Skopje, North Macedonia",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1979/teresa/facts/",
+    "clues": [
+      "Charity",
+      "Calcutta",
+      "Missionaries of Charity",
+      "Born in North Macedonia",
+      "Sole recipient · Peace",
+      "Born in 1910",
+      "Birth city: Skopje",
+      "Nobel award, 1979"
+    ]
+  },
+  {
+    "name": "The 14th Dalai Lama",
+    "aliases": [
+      "The 14th Dalai Lama (Tenzin Gyatso)",
+      "Lhamo Thondup"
+    ],
+    "born": 1935,
+    "birthplace": "Taktser, China",
+    "region": "Asia",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1989/lama/facts/",
+    "clues": [
+      "Buddhism",
+      "Tibet",
+      "Dharamsala",
+      "Born in China",
+      "Sole recipient · Peace",
+      "Born in 1935",
+      "Birth city: Taktser",
+      "Nobel award, 1989"
+    ]
+  },
+  {
+    "name": "Muhammad Yunus",
+    "aliases": [],
+    "born": 1940,
+    "birthplace": "Chittagong, Bangladesh",
+    "region": "Asia",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2006/yunus/facts/",
+    "clues": [
+      "Economics",
+      "Microcredit",
+      "Grameen Bank",
+      "Born in Bangladesh",
+      "Shared prize · Peace",
+      "Born in 1940",
+      "Birth city: Chittagong",
+      "Nobel award, 2006"
+    ]
+  },
+  {
+    "name": "Kofi Annan",
+    "aliases": [
+      "Kofi Atta Annan"
+    ],
+    "born": 1938,
+    "birthplace": "Kumasi, Ghana",
+    "region": "Africa",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2001/annan/facts/",
+    "clues": [
+      "Diplomacy",
+      "Ghana",
+      "United Nations secretary-general",
+      "Born in Ghana",
+      "Shared prize · Peace",
+      "Born in 1938",
+      "Birth city: Kumasi",
+      "Nobel award, 2001"
+    ]
+  },
+  {
+    "name": "Dag Hammarskjöld",
+    "aliases": [
+      "Dag Hjalmar Agne Carl Hammarskjöld"
+    ],
+    "born": 1905,
+    "birthplace": "Jönköping, Sweden",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1961/hammarskjold/facts/",
+    "clues": [
+      "Diplomacy",
+      "Sweden",
+      "United Nations secretary-general",
+      "Born in Sweden",
+      "Sole recipient · Peace",
+      "Born in 1905",
+      "Birth city: Jönköping",
+      "Nobel award, 1961"
+    ]
+  },
+  {
+    "name": "Jimmy Carter",
+    "aliases": [
+      "James Earl Carter"
+    ],
+    "born": 1924,
+    "birthplace": "Plains, GA, USA",
+    "region": "North America",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2002/carter/facts/",
+    "clues": [
+      "Farming",
+      "Georgia",
+      "Camp David",
+      "Born in USA",
+      "Sole recipient · Peace",
+      "Born in 1924",
+      "Birth city: Plains, GA",
+      "Nobel award, 2002"
+    ]
+  },
+  {
+    "name": "Barack H. Obama",
+    "aliases": [
+      "Barack Hussein Obama",
+      "Barack Obama"
+    ],
+    "born": 1961,
+    "birthplace": "Honolulu, HI, USA",
+    "region": "North America",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2009/obama/facts/",
+    "clues": [
+      "Chicago",
+      "Law",
+      "The US presidency",
+      "Born in USA",
+      "Sole recipient · Peace",
+      "Born in 1961",
+      "Birth city: Honolulu, HI",
+      "Nobel award, 2009"
+    ]
+  },
+  {
+    "name": "Theodore Roosevelt",
+    "aliases": [
+      "Theodore Roosevelt Jr."
+    ],
+    "born": 1858,
+    "birthplace": "New York, NY, USA",
+    "region": "North America",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1906/roosevelt/facts/",
+    "clues": [
+      "Conservation",
+      "National parks",
+      "The Rough Riders",
+      "Born in USA",
+      "Sole recipient · Peace",
+      "Born in 1858",
+      "Birth city: New York, NY",
+      "Nobel award, 1906"
+    ]
+  },
+  {
+    "name": "Mikhail Gorbachev",
+    "aliases": [
+      "Mikhail Sergeyevich Gorbachev"
+    ],
+    "born": 1931,
+    "birthplace": "Privolnoye, Russia",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1990/gorbachev/facts/",
+    "clues": [
+      "Reform",
+      "Perestroika",
+      "Glasnost",
+      "Born in Russia",
+      "Sole recipient · Peace",
+      "Born in 1931",
+      "Birth city: Privolnoye",
+      "Nobel award, 1990"
+    ]
+  },
+  {
+    "name": "Aung San Suu Kyi",
+    "aliases": [
+      "Aung San Suu Kyi "
+    ],
+    "born": 1945,
+    "birthplace": "Yangon, Myanmar",
+    "region": "Asia",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1991/kyi/facts/",
+    "clues": [
+      "Myanmar",
+      "House arrest",
+      "National League for Democracy",
+      "Born in Myanmar",
+      "Sole recipient · Peace",
+      "Born in 1945",
+      "Birth city: Yangon",
+      "Nobel award, 1991"
+    ]
+  },
+  {
+    "name": "Ellen Johnson Sirleaf",
+    "aliases": [],
+    "born": 1938,
+    "birthplace": "Monrovia, Liberia",
+    "region": "Africa",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2011/johnson_sirleaf/facts/",
+    "clues": [
+      "Liberia",
+      "Finance",
+      "The presidency",
+      "Born in Liberia",
+      "Shared prize · Peace",
+      "Born in 1938",
+      "Birth city: Monrovia",
+      "Nobel award, 2011"
+    ]
+  },
+  {
+    "name": "Leymah Gbowee",
+    "aliases": [],
+    "born": 1972,
+    "birthplace": "Monrovia, Liberia",
+    "region": "Africa",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2011/gbowee/facts/",
+    "clues": [
+      "Peacebuilding",
+      "Liberia",
+      "Women’s peace movement",
+      "Born in Liberia",
+      "Shared prize · Peace",
+      "Born in 1972",
+      "Birth city: Monrovia",
+      "Nobel award, 2011"
+    ]
+  },
+  {
+    "name": "Rigoberta Menchú Tum",
+    "aliases": [],
+    "born": 1959,
+    "birthplace": "Aldea Chimel, Guatemala",
+    "region": "North America",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1992/tum/facts/",
+    "clues": [
+      "Indigenous rights",
+      "Guatemala",
+      "K’iche’ heritage",
+      "Born in Guatemala",
+      "Sole recipient · Peace",
+      "Born in 1959",
+      "Birth city: Aldea Chimel",
+      "Nobel award, 1992"
+    ]
+  },
+  {
+    "name": "Shirin Ebadi",
+    "aliases": [],
+    "born": 1947,
+    "birthplace": "Hamadan, Iran",
+    "region": "Asia",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2003/ebadi/facts/",
+    "clues": [
+      "Law",
+      "Iran",
+      "Human rights",
+      "Born in Iran",
+      "Sole recipient · Peace",
+      "Born in 1947",
+      "Birth city: Hamadan",
+      "Nobel award, 2003"
+    ]
+  },
+  {
+    "name": "Narges Mohammadi",
+    "aliases": [],
+    "born": 1972,
+    "birthplace": "Zanjan, Iran",
+    "region": "Asia",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2023/mohammadi/facts/",
+    "clues": [
+      "Activism",
+      "Iran",
+      "Women’s rights",
+      "Born in Iran",
+      "Sole recipient · Peace",
+      "Born in 1972",
+      "Birth city: Zanjan",
+      "Nobel award, 2023"
+    ]
+  },
+  {
+    "name": "Maria Ressa",
+    "aliases": [],
+    "born": 1963,
+    "birthplace": "Manila, Philippines",
+    "region": "Asia",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2021/ressa/facts/",
+    "clues": [
+      "Journalism",
+      "Philippines",
+      "Rappler",
+      "Born in Philippines",
+      "Shared prize · Peace",
+      "Born in 1963",
+      "Birth city: Manila",
+      "Nobel award, 2021"
+    ]
+  },
+  {
+    "name": "Dmitry Muratov",
+    "aliases": [
+      "Dmitry Andreyevich Muratov"
+    ],
+    "born": 1961,
+    "birthplace": "Samara, Russia",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2021/muratov/facts/",
+    "clues": [
+      "Journalism",
+      "Russia",
+      "Novaya Gazeta",
+      "Born in Russia",
+      "Shared prize · Peace",
+      "Born in 1961",
+      "Birth city: Samara",
+      "Nobel award, 2021"
+    ]
+  },
+  {
+    "name": "Nadia Murad",
+    "aliases": [
+      "Nadia Murad Basee Taha"
+    ],
+    "born": 1993,
+    "birthplace": "Kojo, Iraq",
+    "region": "Asia",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2018/murad/facts/",
+    "clues": [
+      "Human rights",
+      "Iraq",
+      "Yazidi advocacy",
+      "Born in Iraq",
+      "Shared prize · Peace",
+      "Born in 1993",
+      "Birth city: Kojo",
+      "Nobel award, 2018"
+    ]
+  },
+  {
+    "name": "Denis Mukwege",
+    "aliases": [],
+    "born": 1955,
+    "birthplace": "Bukavu, Democratic Republic of the Congo",
+    "region": "Africa",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/2018/mukwege/facts/",
+    "clues": [
+      "Medicine",
+      "Bukavu",
+      "Panzi Hospital",
+      "Born in Democratic Republic of the Congo",
+      "Shared prize · Peace",
+      "Born in 1955",
+      "Birth city: Bukavu",
+      "Nobel award, 2018"
+    ]
+  },
+  {
+    "name": "Henry Dunant",
+    "aliases": [
+      "Jean Henry Dunant"
+    ],
+    "born": 1828,
+    "birthplace": "Geneva, Switzerland",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1901/dunant/facts/",
+    "clues": [
+      "Solferino",
+      "Humanitarian aid",
+      "The Red Cross",
+      "Born in Switzerland",
+      "Shared prize · Peace",
+      "Born in 1828",
+      "Birth city: Geneva",
+      "Nobel award, 1901"
+    ]
+  },
+  {
+    "name": "Fridtjof Nansen",
+    "aliases": [],
+    "born": 1861,
+    "birthplace": "Oslo, Norway",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1922/nansen/facts/",
+    "clues": [
+      "Polar exploration",
+      "Refugees",
+      "Stateless passports",
+      "Born in Norway",
+      "Sole recipient · Peace",
+      "Born in 1861",
+      "Birth city: Oslo",
+      "Nobel award, 1922"
+    ]
+  },
+  {
+    "name": "Albert Schweitzer",
+    "aliases": [],
+    "born": 1875,
+    "birthplace": "Kaysersberg, France",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1952/schweitzer/facts/",
+    "clues": [
+      "Organ music",
+      "Medicine",
+      "Lambaréné",
+      "Born in France",
+      "Sole recipient · Peace",
+      "Born in 1875",
+      "Birth city: Kaysersberg",
+      "Nobel award, 1952"
+    ]
+  },
+  {
+    "name": "Jane Addams",
+    "aliases": [],
+    "born": 1860,
+    "birthplace": "Cedarville, IL, USA",
+    "region": "North America",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1931/addams/facts/",
+    "clues": [
+      "Chicago",
+      "Social reform",
+      "Hull House",
+      "Born in USA",
+      "Shared prize · Peace",
+      "Born in 1860",
+      "Birth city: Cedarville, IL",
+      "Nobel award, 1931"
+    ]
+  },
+  {
+    "name": "Bertha von Suttner",
+    "aliases": [
+      "Baroness Bertha Sophie Felicita von Suttner, née Countess Kinsky von Chinic und Tettau"
+    ],
+    "born": 1843,
+    "birthplace": "Prague, Czech Republic",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1905/suttner/facts/",
+    "clues": [
+      "Writing",
+      "Pacifism",
+      "Lay Down Your Arms",
+      "Born in Czech Republic",
+      "Sole recipient · Peace",
+      "Born in 1843",
+      "Birth city: Prague",
+      "Nobel award, 1905"
+    ]
+  },
+  {
+    "name": "Elie Wiesel",
+    "aliases": [],
+    "born": 1928,
+    "birthplace": "Sighet, Romania",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1986/wiesel/facts/",
+    "clues": [
+      "Memoir",
+      "Holocaust remembrance",
+      "Night",
+      "Born in Romania",
+      "Sole recipient · Peace",
+      "Born in 1928",
+      "Birth city: Sighet",
+      "Nobel award, 1986"
+    ]
+  },
+  {
+    "name": "José Ramos-Horta",
+    "aliases": [],
+    "born": 1949,
+    "birthplace": "Dili, East Timor",
+    "region": "Oceania",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1996/ramos-horta/facts/",
+    "clues": [
+      "Diplomacy",
+      "East Timor",
+      "Independence",
+      "Born in East Timor",
+      "Shared prize · Peace",
+      "Born in 1949",
+      "Birth city: Dili",
+      "Nobel award, 1996"
+    ]
+  },
+  {
+    "name": "John Hume",
+    "aliases": [],
+    "born": 1937,
+    "birthplace": "Londonderry, Northern Ireland",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1998/hume/facts/",
+    "clues": [
+      "Northern Ireland",
+      "Civil rights",
+      "Peace talks",
+      "Born in Northern Ireland",
+      "Shared prize · Peace",
+      "Born in 1937",
+      "Birth city: Londonderry",
+      "Nobel award, 1998"
+    ]
+  },
+  {
+    "name": "David Trimble",
+    "aliases": [],
+    "born": 1944,
+    "birthplace": "Belfast, Northern Ireland",
+    "region": "Europe",
+    "category": "Activism",
+    "source": "https://www.nobelprize.org/prizes/peace/1998/trimble/facts/",
+    "clues": [
+      "Northern Ireland",
+      "Unionism",
+      "The Good Friday Agreement",
+      "Born in Northern Ireland",
+      "Shared prize · Peace",
+      "Born in 1944",
+      "Birth city: Belfast",
+      "Nobel award, 1998"
+    ]
+  },
+  {
+    "name": "Amartya Sen",
+    "aliases": [],
+    "born": 1933,
+    "birthplace": "Santiniketan, India",
+    "region": "Asia",
+    "category": "Economics",
+    "source": "https://www.nobelprize.org/prizes/economic-sciences/1998/sen/facts/",
+    "clues": [
+      "Welfare",
+      "Famines",
+      "Capabilities",
+      "Born in India",
+      "Sole recipient · Economic Sciences",
+      "Born in 1933",
+      "Birth city: Santiniketan",
+      "Nobel award, 1998"
+    ]
+  },
+  {
+    "name": "Esther Duflo",
+    "aliases": [],
+    "born": 1972,
+    "birthplace": "Paris, France",
+    "region": "Europe",
+    "category": "Economics",
+    "source": "https://www.nobelprize.org/prizes/economic-sciences/2019/duflo/facts/",
+    "clues": [
+      "Poverty",
+      "Field experiments",
+      "Development economics",
+      "Born in France",
+      "Shared prize · Economic Sciences",
+      "Born in 1972",
+      "Birth city: Paris",
+      "Nobel award, 2019"
+    ]
+  },
+  {
+    "name": "Abhijit Banerjee",
+    "aliases": [],
+    "born": 1961,
+    "birthplace": "Mumbai, India",
+    "region": "Asia",
+    "category": "Economics",
+    "source": "https://www.nobelprize.org/prizes/economic-sciences/2019/banerjee/facts/",
+    "clues": [
+      "Poverty",
+      "Randomized trials",
+      "Development economics",
+      "Born in India",
+      "Shared prize · Economic Sciences",
+      "Born in 1961",
+      "Birth city: Mumbai",
+      "Nobel award, 2019"
+    ]
+  },
+  {
+    "name": "Elinor Ostrom",
+    "aliases": [],
+    "born": 1933,
+    "birthplace": "Los Angeles, CA, USA",
+    "region": "North America",
+    "category": "Economics",
+    "source": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/",
+    "clues": [
+      "Institutions",
+      "Shared resources",
+      "The commons",
+      "Born in USA",
+      "Shared prize · Economic Sciences",
+      "Born in 1933",
+      "Birth city: Los Angeles, CA",
+      "Nobel award, 2009"
+    ]
+  },
+  {
+    "name": "Daniel Kahneman",
+    "aliases": [],
+    "born": 1934,
+    "birthplace": "Tel Aviv, Israel",
+    "region": "Asia",
+    "category": "Economics",
+    "source": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/",
+    "clues": [
+      "Psychology",
+      "Judgment",
+      "Prospect theory",
+      "Born in Israel",
+      "Shared prize · Economic Sciences",
+      "Born in 1934",
+      "Birth city: Tel Aviv",
+      "Nobel award, 2002"
+    ]
+  },
+  {
+    "name": "Paul Krugman",
+    "aliases": [],
+    "born": 1953,
+    "birthplace": "New York, NY, USA",
+    "region": "North America",
+    "category": "Economics",
+    "source": "https://www.nobelprize.org/prizes/economic-sciences/2008/krugman/facts/",
+    "clues": [
+      "Trade",
+      "Geography",
+      "Increasing returns",
+      "Born in USA",
+      "Sole recipient · Economic Sciences",
+      "Born in 1953",
+      "Birth city: New York, NY",
+      "Nobel award, 2008"
+    ]
+  },
+  {
+    "name": "Claudia Goldin",
+    "aliases": [],
+    "born": 1946,
+    "birthplace": "New York, NY, USA",
+    "region": "North America",
+    "category": "Economics",
+    "source": "https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/facts/",
+    "clues": [
+      "Labour",
+      "Economic history",
+      "The gender earnings gap",
+      "Born in USA",
+      "Sole recipient · Economic Sciences",
+      "Born in 1946",
+      "Birth city: New York, NY",
+      "Nobel award, 2023"
+    ]
+  },
+  {
+    "name": "Milton Friedman",
+    "aliases": [],
+    "born": 1912,
+    "birthplace": "Brooklyn, NY, USA",
+    "region": "North America",
+    "category": "Economics",
+    "source": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/facts/",
+    "clues": [
+      "Money",
+      "Consumption",
+      "Monetarism",
+      "Born in USA",
+      "Sole recipient · Economic Sciences",
+      "Born in 1912",
+      "Birth city: Brooklyn, NY",
+      "Nobel award, 1976"
+    ]
+  },
+  {
+    "name": "Angus Deaton",
+    "aliases": [],
+    "born": 1945,
+    "birthplace": "Edinburgh, Scotland",
+    "region": "Europe",
+    "category": "Economics",
+    "source": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/facts/",
+    "clues": [
+      "Consumption",
+      "Poverty",
+      "Household surveys",
+      "Born in Scotland",
+      "Sole recipient · Economic Sciences",
+      "Born in 1945",
+      "Birth city: Edinburgh",
+      "Nobel award, 2015"
+    ]
+  }
+]

@@ -5,7 +5,7 @@ import json
 
 import xml.etree.ElementTree as ET
 
-from field_editions import build_fields
+from stat_rounds import map_editions
 from audit_cldr49_source import PUBLIC, SOURCE, checked_bytes
 
 OUTPUT = PUBLIC / "daily_preview_v1.json"
@@ -110,7 +110,7 @@ def build():
         {"day": "2026-11-25", "id": "ib-preview-2026-11-25-v1", "roundIds": [r["id"] for r in rounds[:5]]},
         {"day": "2026-11-26", "id": "ib-preview-2026-11-26-v1", "roundIds": [r["id"] for r in rounds[5:]]},
     ]
-    fields, new_rounds = build_fields(geo["roster"])
+    fields, new_rounds = map_editions(geo["roster"])
     return {"legacyEditions": editions, "format": "invisible-borders/daily-preview/v1", "editions": fields, "rounds": rounds + new_rounds}
 
 
@@ -125,4 +125,4 @@ if __name__ == "__main__":
             raise SystemExit("Daily manifest differs from the pinned source and question definitions")
     else:
         OUTPUT.write_bytes(encoded)
-    print(f"{len(manifest['editions'])} dated editions, {len(manifest['rounds'])} new questions")
+    print(f"{len(manifest['editions'])} dated editions, {sum(len(e['roundIds']) for e in manifest['editions'])} statistical questions")

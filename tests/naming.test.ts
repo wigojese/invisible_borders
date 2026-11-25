@@ -7,7 +7,7 @@ it('recognizes every country by its display name and common alternate spellings'
   expect(matchCountry('  sao tome and principe ')).toEqual(['ST']);
   expect(matchCountry('U.K.')).toEqual(['GB']);
 });
-it('evaluates all 50 levels worldwide, including island countries outside the map pilot',()=>{
+it('evaluates all 50 levels worldwide, using reported statistical observations',()=>{
   expect(editions).toHaveLength(10);
   for(const edition of editions){
     expect(edition.rounds).toHaveLength(5);
@@ -17,8 +17,9 @@ it('evaluates all 50 levels worldwide, including island countries outside the ma
       expect(new Set(answers).size).toBe(answers.length);
     }
   }
-  const islands=editions[0].rounds[0].answers;
-  expect(islands).toEqual(expect.arrayContaining(['IS','MG','LK','PH','KI','WS','JP']));
-  expect(islands).not.toContain('IE');
-  expect(islands).not.toContain('CA');
+  const first=editions[0].rounds[0];
+  expect(first.field).toBe('EG.ELC.RNEW.ZS');
+  expect(first.answers.sort()).toEqual(Object.keys(first.values).filter(c=>first.values[c]!>50).sort());
+  expect(first.answers).toContain('NO');
+  expect(first.answers).not.toContain('JP');
 });

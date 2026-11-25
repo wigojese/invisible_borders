@@ -22,7 +22,7 @@ export function DailyBar({day,run,practice}:{day:string;run:NamingRun;practice:b
         const started=!practice && run.rounds.some(r=>r.start>0);
         const options=started&&!submitted?{method:'POST',headers:{'Content-Type':'application/json'},
           body:JSON.stringify({player:playerId(),rounds:run.rounds.map(r=>r.found)})}:{};
-        const response=await fetch('/api/daily-average/'+day,{...options,signal:controller.signal});
+        const response=await fetch('/api/statistics-average/'+day,{...options,signal:controller.signal});
         if(!response.ok)throw Error();
         const data=await response.json();
         if(!controller.signal.aborted){submitted=true;setStats(data);setOffline(false);}

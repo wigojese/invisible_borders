@@ -1,12 +1,11 @@
 """Reproduce the worldwide timed naming bank from the archived country and CLDR data."""
 import argparse
-from datetime import date, timedelta
 import gzip
 import hashlib
 import json
-import xml.etree.ElementTree as ET
 
-from field_editions import DAYS, SOURCE, DIGEST, field_value, checked_bytes
+from field_editions import SOURCE, DIGEST
+from stat_rounds import editions_for
 
 OUTPUT = SOURCE.parents[2] / "src/game/worldNaming.json"
 
@@ -16,9 +15,6 @@ def build():
     assert hashlib.sha256(raw).hexdigest() == DIGEST
     rows = [c for c in json.loads(raw) if c["unMember"] or c["cca2"] in {"VA","PS","TW","XK"}]
     assert len(rows) == 197
-    xml = ET.fromstring(checked_bytes()["supplementalData.xml"])
-    languages = {r.get("type"): [v.get("type") for v in r if v.get("officialStatus") in {"official","de_facto_official"}]
-                 for r in xml.findall("territoryInfo/territory")}
     geo = json.loads((SOURCE.parents[2] / "public/data/geo/natural_earth_50m_pilot.json").read_bytes())
     features = {r["id"] for r in geo["features"]}
     special_ids = {"XK":"KOS","PS":"PSX","SS":"SDS"}
@@ -34,32 +30,7 @@ def build():
         countries[code] = dict(name=row["name"]["common"], aliases=aliases, feature=feature,
                                small=row["area"] < 2000)
     assert len({r["feature"] for r in countries.values()}) == len(countries)
-    editions = []
-    for index, puzzles in enumerate(DAYS):
-        rounds = []
-        for field, prompt, matches in puzzles:
-            answers = []
-            for row in rows:
-                code = row["cca2"]
-                if field == "languages":
-                    values = [languages.get(code, [])]
-                elif field == "capital":
-                    values = row["capital"]
-                elif field == "currency":
-                    values = [f"{c} — {v['name']}" for c,v in row["currencies"].items()]
-                elif field == "borders" and code == "LK":
-                    # The Palk Strait separates Sri Lanka and India. Drop the snapshot's maritime entry.
-                    values = [[]]
-                else:
-                    values = [field_value(row, field)]
-                if "France in Europe" in prompt and row["region"] != "Europe":
-                    continue
-                if any(matches(v) for v in values):
-                    answers.append(code)
-            assert answers and len(answers) == len(set(answers))
-            rounds.append(dict(prompt=prompt, field=field, answers=sorted(answers)))
-        editions.append(dict(day=str(date(2026,11,24)+timedelta(days=index)), rounds=rounds))
-    return dict(countries=countries, editions=editions)
+    return dict(countries=countries, editions=editions_for(countries))
 
 
 if __name__ == "__main__":

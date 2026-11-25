@@ -17,3 +17,23 @@
 .person-reveal a {text-decoration:underline}
 .person-reveal button {display:block;margin-top:10px}
 .person-rules {max-width:42rem}
+.deck-label {display:inline-flex;align-items:center;gap:10px;font-weight:bold}
+.deck-label select {padding:8px 10px;border:2px solid var(--ink);background:var(--paper-light);font:inherit}
+.ink-stamp {display:inline-grid;place-items:center;width:30px;height:30px;flex:none;background:var(--yellow);color:var(--ink);border:2px solid var(--ink);box-shadow:2px 2px var(--ink);transform:rotate(-3deg)}
+.ink-stamp svg {width:22px;height:22px}
+.stamp-hot,.stamp-activism,.stamp-visual {background:var(--coral)}
+.stamp-cold,.stamp-science,.stamp-music {background:var(--cobalt);color:white}
+.stamp-era,.stamp-medicine {background:var(--paper-light)}
+.person-meta strong {display:inline-flex;align-items:center;gap:8px;padding:0 8px 0 0}
+.person-meta .ink-stamp {margin:-2px 0 -2px -2px}
+.person-key {display:grid;gap:8px;margin:20px 0;font-size:.88rem}
+.person-key>div {display:grid;grid-template-columns:34px 4em 1fr;align-items:center;gap:6px}
+.person-history b {display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:4px 0}
+.person-history .ink-stamp {width:23px;height:23px}
+.person-history svg {width:16px;height:16px}
+.person-search {position:relative;flex:1 1 12rem;min-width:0}
+.person-search ul {position:absolute;top:100%;z-index:3;width:100%;margin:0;padding:0;list-style:none;max-height:15rem;overflow:auto;background:var(--paper-light);border:2px solid var(--ink);box-shadow:3px 4px var(--ink)}
+.person-search li {padding:9px;cursor:pointer}
+.person-search li:hover,.person-search [aria-selected=true] {background:var(--yellow)}
+.person-clues {display:flex;flex-wrap:wrap;align-items:baseline;gap:7px}
+.person-clues li {padding:5px 9px;border:2px solid var(--ink);background:var(--paper-light);box-shadow:2px 3px var(--ink);max-width:100%;overflow-wrap:break-word}

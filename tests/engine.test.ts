@@ -46,7 +46,8 @@ it('scores all fifty full-map puzzles and keeps every answer in the hint', () =>
       const round = rounds.get(id)!;
       topics.add(round.topic);
       prompts.add(round.prompt);
-      expect(round.eligible).toHaveLength(32);
+      expect(round.eligible.length).toBeGreaterThanOrEqual(12);
+      expect(round.eligible.length).toBeLessThanOrEqual(32);
       expect(evaluateRound(round, round.answers).score).toBe(1000);
       expect(evaluateRound(round, round.eligible).score).toBe(0);
       const hint = hintedCountries(round);

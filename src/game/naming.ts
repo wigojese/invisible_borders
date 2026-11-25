@@ -1,10 +1,11 @@
 import bank from './worldNaming.json';
 
-export const editions = bank.editions;
+type StatRound = {prompt:string; field:string; answers:string[]; values:Partial<Record<string,number>>; unit:string; year:number; title:string; source:string};
+export const editions:{day:string;rounds:StatRound[]}[] = bank.editions;
 export const countries: Record<string, {name:string; aliases:string[]; feature:string; small:boolean}> = bank.countries;
 export const PREP_MS = 3000;
 export const PLAY_MS = 30000;
-export const keyFor = (day:string) => 'invisibleBorders.naming.v1.'+day;
+export const keyFor = (day:string) => 'invisibleBorders.naming.stats.v1.'+day;
 type GuessState = {start:number; found:string[]};
 export type NamingRun = {active:number; rounds:GuessState[]};
 export const freshRun = (active=0):NamingRun => ({active,rounds:Array.from({length:5},()=>({start:0,found:[]}))});
@@ -36,8 +37,14 @@ export function readRun(day:string):NamingRun|null {
 }
 export function namingScores() {
   return editions.flatMap(({day})=>{
-    const run=readRun(day);
-    if (!run || !run.rounds.every(r=>r.start && Date.now()>=r.start+PREP_MS+PLAY_MS)) return [];
-    return [{day,total:run.rounds.reduce((sum,r)=>sum+r.found.length,0)}];
+    const runs=[{edition:'statistics',run:readRun(day)}];
+    try {
+      const classic=JSON.parse(localStorage.getItem('invisibleBorders.naming.v1.'+day)??'null') as NamingRun|null;
+      if(classic && Array.isArray(classic.rounds) && classic.rounds.length===5 &&
+        classic.rounds.every(r=>r && Array.isArray(r.found) && r.found.every(c=>Object.hasOwn(countries,c))))
+        runs.push({edition:'original',run:classic});
+    }catch{ /* A missing or damaged historical record does not affect this edition. */ }
+    return runs.flatMap(({edition,run})=>run && run.rounds.every(r=>r.start>0 && Date.now()>=r.start+PREP_MS+PLAY_MS)
+      ? [{day,edition,total:run.rounds.reduce((sum,r)=>sum+r.found.length,0)}]:[]);
   }).reverse();
 }

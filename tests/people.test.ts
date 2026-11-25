@@ -16,3 +16,14 @@ it('has eight distinct clues for each person and recognizes alternative spelling
   expect(findPerson('Georgia O\'Keeffe')?.born).toBe(1887);
   expect(findPerson('MOZART')?.born).toBe(1756);
 });
+
+it('has at least 200 distinct playable people and consistent categories and comparisons',()=>{
+  expect(new Set(people.map(p=>p.name)).size).toBe(people.length);
+  expect(people.length).toBeGreaterThanOrEqual(200);
+  expect(people.filter(p=>p.category==='Rulers').length).toBeGreaterThanOrEqual(10);
+  for(const person of people){
+    expect(person.clues).toHaveLength(8);
+    expect(['Europe','Asia','Africa','North America','South America','Oceania']).toContain(person.region);
+    expect(person.clues.every(c=>c.trim().length>0)).toBe(true);
+  }
+});

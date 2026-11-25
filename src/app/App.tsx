@@ -31,7 +31,7 @@ function Home() {
       <div className="hero-bottom">
         <div className="hero-copy"><p className="eyebrow mono">FIELD NOTE N° 001 <span aria-hidden="true">—</span> A GAME OF HIDDEN LINES</p>
           <h1 id="headline">The world is divided in ways <em>no atlas shows.</em></h1>
-          <p>Find the places that share a language, a currency or a border. Name as many matching countries as you can in 30 seconds. Five rounds each day.</p>
+          <p>Find the countries behind the numbers, from electricity to tourism. Name as many matching countries as you can in 30 seconds. Five rounds each day.</p>
           <p className="scope-note">LOCAL DAILY PREVIEW · NOT PUBLISHED</p>
         </div>
         <a className="button button--dark play-button" href={hashFor('daily')}><span>OPEN THE ATLAS</span><span className="button-arrow" aria-hidden="true">↗</span></a>
@@ -54,7 +54,7 @@ function Atlas() {
     <div className="kicker mono">03 / PERSONAL ATLAS <span className="tag">LOCAL DEVICE / PILOT</span></div>
     <h1 id="atlas-title" className="display">THE MAPS <span>YOU FOUND.</span></h1>
     <p className="stage11-atlas-intro">Every completed five-round test on this device leaves a dated plate. Your scores stay in this browser. Clearing local storage or switching devices removes access; no account synchronisation exists.</p>
-    {named.map(entry=><article className="stage11-atlas-entry" key={entry.day}><span className="mono">{entry.day} · WORLD NAMING</span><h2>{entry.total} countries named in five rounds</h2></article>)}
+    {named.map(entry=><article className="stage11-atlas-entry" key={entry.day+entry.edition}><span className="mono">{entry.day} · {entry.edition==='statistics'?'WORLD STATISTICS':'WORLD NAMING'}</span><h2>{entry.total} countries named in five rounds</h2></article>)}
     {!entries.length && !named.length?<div className="atlas-empty"><div className="atlas-symbol" aria-hidden="true">◎<span>✳</span></div><div><p className="serif-accent">The first page is still blank.</p><p>Complete all five prototype rounds to collect a numbered plate.</p><a className="button button--dark" href={hashFor('daily')}>START THE FIVE-ROUND TEST →</a></div></div>:
     <div className="atlas-plates" style={{display:'grid',gap:'26px'}}>{entries.map((entry,i)=><article className="stage11-atlas-entry" key={`${entry.day}/${entry.edition}`}>
       <span className="mono">ATLAS PLATE N° {String(entries.length-i).padStart(3,'0')} · {entry.day}</span>
@@ -71,7 +71,7 @@ function About() {
     <section className="inner-scene inner-scene--about" aria-labelledby="about-title">
       <div className="kicker mono">04 / FIELD GUIDE <span className="tag">STAGE 11</span></div>
       <h1 id="about-title" className="display">A MAP OF <span>WHAT WE DON'T</span> SEE.</h1>
-      <div className="about-grid"><div><p className="serif-accent">Not every border is political.</p><p><strong>Invisible Borders</strong> is a developing geography game about everyday conventions, with a timed worldwide naming challenge and a separate Claim &amp; Lock map edition and a bold illustrated atlas aesthetic.</p><p>Its eventual evidence will be versioned and sourced. Visual geography must remain separate from decoration. Each scheduled preview edition contains five rounds. The pilot uses Natural Earth 1:50m Admin 0 Countries v5.1.1 and a dated Countries database for the full-map editions and the Unicode Common Locale Data Repository (CLDR), a collection of language and regional conventions, for language rules and the original pilot. The map follows Natural Earth’s de facto boundary conventions and marks disputes from the v5.1.1 snapshot. The pilot awaits independent editorial and geographic sign-off. This local-only pilot is not a publicly released rotating Daily.</p></div><div className="spec-plate mono"><span>PROTOTYPE / OPEN</span><strong>01 / Look</strong><strong>02 / Claim</strong><strong>03 / Reveal</strong><strong>04 / Collect</strong><small>ALL FOUR STEPS AVAILABLE IN LOCAL PRE-RELEASE FIVE-ROUND PILOT.</small></div></div>
+      <div className="about-grid"><div><p className="serif-accent">Not every border is political.</p><p><strong>Invisible Borders</strong> is a geography game about the numbers behind everyday life. Type or tap countries in the timed Daily, play Claim &amp; Lock on the map, or guess a person from word clues.</p><p>Its eventual evidence will be versioned and sourced. Visual geography must remain separate from decoration. Each scheduled preview edition contains five rounds. The statistics questions use dated World Development Indicators. Each reveal links to its source. The map uses Natural Earth 1:50m Admin 0 Countries v5.1.1. The map follows Natural Earth’s de facto boundary conventions and marks disputes from the v5.1.1 snapshot. The pilot awaits independent editorial and geographic sign-off. This local-only pilot is not a publicly released rotating Daily.</p></div><div className="spec-plate mono"><span>PROTOTYPE / OPEN</span><strong>01 / Look</strong><strong>02 / Claim</strong><strong>03 / Reveal</strong><strong>04 / Collect</strong><small>ALL FOUR STEPS AVAILABLE IN LOCAL PRE-RELEASE FIVE-ROUND PILOT.</small></div></div>
     </section>
   );
 }

@@ -11,14 +11,14 @@ export function dailyAverage(): Plugin {
       const path=process.env.IB_AVERAGE_DB || resolve('.local/daily-average.sqlite');
       if (path!==':memory:') mkdirSync(dirname(path),{recursive:true});
       database=new DatabaseSync(path);
-      database.exec('CREATE TABLE IF NOT EXISTS players(day TEXT, player TEXT, score INTEGER NOT NULL, PRIMARY KEY(day,player))');
+      database.exec('CREATE TABLE IF NOT EXISTS stats_players(day TEXT, player TEXT, score INTEGER NOT NULL, PRIMARY KEY(day,player))');
     }
     return database;
   }
   const handle:Connect.NextHandleFunction=async(req,res,next)=>{
     const path=req.url?.split('?')[0];
-    if (!path?.startsWith('/api/daily-average/')) return next();
-    const day=path.slice('/api/daily-average/'.length);
+    if (!path?.startsWith('/api/statistics-average/')) return next();
+    const day=path.slice('/api/statistics-average/'.length);
     const edition=bank.editions.find(e=>e.day===day);
     res.setHeader('Cache-Control','no-store');
     res.setHeader('Content-Type','application/json');
@@ -39,9 +39,9 @@ export function dailyAverage(): Plugin {
              !answers.every(code=>edition.rounds[i].answers.includes(code)))return fail(400);
           score+=answers.length;
         }
-        db().prepare('INSERT INTO players VALUES(?,?,?) ON CONFLICT(day,player) DO UPDATE SET score=excluded.score WHERE excluded.score > score').run(day,payload.player,score);
+        db().prepare('INSERT INTO stats_players VALUES(?,?,?) ON CONFLICT(day,player) DO UPDATE SET score=excluded.score WHERE excluded.score > score').run(day,payload.player,score);
       } else if(req.method!=='GET')return fail(405);
-      const aggregate=db().prepare('SELECT count(*) AS players, avg(score) AS average FROM players WHERE day=?').get(day);
+      const aggregate=db().prepare('SELECT count(*) AS players, avg(score) AS average FROM stats_players WHERE day=?').get(day);
       res.end(JSON.stringify(aggregate));
     } catch {fail(503);}
   };

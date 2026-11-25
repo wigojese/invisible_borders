@@ -32,3 +32,23 @@ test('People opens from navigation, adds clues for new guesses and restores the 
   expect(await clues.allTextContents()).not.toEqual(start);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320);
 });
+
+test('suggestions wait for typing, allow keyboard selection and respect dismissal',async({page})=>{
+  await page.goto('/#/people');
+  const input=page.getByRole('combobox',{name:'Who is it?'});
+  await input.click();
+  await expect(page.getByRole('listbox')).toHaveCount(0);
+  await input.fill('einste');
+  await expect(page.getByRole('option',{name:'Albert Einstein'})).toBeVisible();
+  await input.press('Escape');
+  await expect(page.getByRole('listbox')).toHaveCount(0);
+  await input.fill('moz');
+  await input.press('ArrowDown');
+  await input.press('Enter');
+  await expect(input).toHaveValue('Wolfgang Amadeus Mozart');
+  await expect(page.getByRole('listbox')).toHaveCount(0);
+  await page.getByLabel('Play category').selectOption('Rulers');
+  await expect(page.locator('.person-meta strong')).toHaveText('Rulers');
+  await page.reload();
+  await expect(page.getByLabel('Play category')).toHaveValue('Rulers');
+});

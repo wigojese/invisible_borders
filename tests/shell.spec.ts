@@ -44,7 +44,7 @@ test('five skipped rounds produce a saved atlas; practice cannot overwrite it', 
     const reveal = page.getByRole('region', { name: 'Answer reveal' });
     await expect(reveal).toBeVisible();
     await reveal.getByText('HOW SCORE & SOURCE WORK', { exact: true }).click();
-    const expectedSource = i === 4 ? /raw.githubusercontent.com\/unicode-org\/cldr/ : /github.com\/mledoze\/countries\/blob/;
+    const expectedSource = /data\.worldbank\.org\/indicator\//;
     await expect(reveal.getByRole('link')).toHaveAttribute('href', expectedSource);
     await page.getByRole('button', { name: i === 4 ? /see your atlas/i : /next round/i }).click();
   }
@@ -128,12 +128,12 @@ test('overseas map units never claim the parent and disputes do not intercept cl
 
 test('local dates rotate the preview, preserve progress, and let past editions play unsaved', async ({ page }) => {
   await page.goto('/?map=1#/daily');
-  await expect(page.getByRole('heading', { name: /no listed land neighbours/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /electricity from renewable sources/i })).toBeVisible();
 
   await page.clock.setFixedTime(new Date(2026, 10, 25, 0, 1));
   await page.evaluate(() => window.dispatchEvent(new Event('focus')));
-  await expect(page.getByRole('heading', { name: /are landlocked/ })).toBeVisible();
-  await expect(page.locator('path.geo-country[role=button]')).toHaveCount(32);
+  await expect(page.getByRole('heading', { name: /international tourist arrivals/ })).toBeVisible();
+  await expect(page.locator('path.geo-country[role=button]')).toHaveCount(30);
   await page.locator('path.geo-country[data-code="US"]').press('Enter');
   await page.reload();
   await expect(page.locator('path.geo-country[role=button][data-code="US"]')).toHaveAttribute('aria-pressed', 'true');
@@ -150,7 +150,7 @@ test('local dates rotate the preview, preserve progress, and let past editions p
 
   await page.clock.setFixedTime(new Date(2026, 10, 26, 12));
   await page.goto('/?map=1#/daily');
-  await expect(page.getByRole('heading', { name: /list Portuguese/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /remittances received/ })).toBeVisible();
   await expect(page.locator('path.geo-country[role=button][data-code="US"]')).toHaveAttribute('aria-pressed', 'false');
 
   await page.clock.setFixedTime(new Date(2026, 11, 4, 12));
@@ -159,7 +159,7 @@ test('local dates rotate the preview, preserve progress, and let past editions p
   await page.getByText('Play any level · 10 days / 50 puzzles', { exact: true }).click();
   await page.getByRole('link', { name: '2026-11-24', exact: true }).click();
   await expect(page.getByText(/PRACTICE · 2026-11-24 · NO SAVING/)).toBeVisible();
-  await expect(page.getByRole('heading', { name: /no listed land neighbours/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /electricity from renewable sources/i })).toBeVisible();
   await skipFive();
   await page.getByRole('link', { name: /open your personal atlas/i }).click();
   await expect(page.locator('.stage11-atlas-entry')).toHaveCount(1);

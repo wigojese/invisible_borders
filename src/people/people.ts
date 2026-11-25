@@ -1,3 +1,5 @@
+import laureates from '../../data/people/laureates.json' with {type:'json'};
+import {rulers} from './rulers';
 export type Person = {
   name: string; category: string; region: string; birthplace: string; born: number;
   clues: string[]; source: string; aliases?: string[];
@@ -5,6 +7,8 @@ export type Person = {
 
 // Regions follow continents of birth. Clues progress from broad associations to signature works.
 export const people: Person[] = [
+  ...rulers,
+  ...laureates,
   {name:'Frida Kahlo', category:'Visual arts', region:'North America', birthplace:'Coyoacán, Mexico', born:1907,
     clues:['Oil paint','Self-portraits','A house turned museum','A childhood spent in Mexico','Monkeys in the frame','Married a muralist','The Blue House','The Two Fridas'],source:'Frida-Kahlo'},
   {name:'Katsushika Hokusai', aliases:['Hokusai'],category:'Visual arts',region:'Asia',birthplace:'Edo, Japan',born:1760,
@@ -40,6 +44,12 @@ export const people: Person[] = [
 ];
 
 const normalize=(s:string)=>s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+export function suggestPeople(query:string) {
+  const term=normalize(query);
+  if(!term)return [];
+  return people.filter(p=>[p.name,...(p.aliases??[])].some(n=>normalize(n).includes(term)))
+    .sort((a,b)=>a.name.localeCompare(b.name)).slice(0,8);
+}
 export function findPerson(name:string) {
   return people.find(person=>[person.name,...(person.aliases??[])].some(alias=>normalize(alias)===normalize(name)));
 }

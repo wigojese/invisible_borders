@@ -11,7 +11,7 @@ test('worldwide Daily enforces preparation and expiry, counts unique countries a
   await expect(input).toHaveCount(0);
   await page.clock.runFor(100);
   await expect(input).toBeFocused();
-  for(const [guess,message] of [['Iceland','Iceland · +1'],['Iceland','Iceland already counted.'],['Canada','Canada does not match this rule.'],['Sri Lanka','Sri Lanka · +1']]){
+  for(const [guess,message] of [['Canada','Canada · +1'],['Canada','Canada already counted.'],['Japan','Japan does not match this rule.'],['Norway','Norway · +1']]){
     await input.fill(guess);await input.press('Enter');
     await expect(page.getByRole('status')).toHaveText(message);
   }
@@ -20,7 +20,7 @@ test('worldwide Daily enforces preparation and expiry, counts unique countries a
   await expect(page.getByRole('timer')).toHaveText('10s');
   await page.clock.runFor(10000);
   await expect(input).toHaveCount(0);
-  await expect(page.getByRole('heading',{name:/Time’s up · 2 of 40 named/})).toBeVisible();
+  await expect(page.getByRole('heading',{name:/Time’s up · 2 of 59 named/})).toBeVisible();
   for(let i=1;i<5;i++){
     await page.getByRole('button',{name:'Next round'}).click();
     await page.getByRole('button',{name:'Start round'}).click();
@@ -65,7 +65,7 @@ test('country taps and typed guesses share points and two browsers share the dai
       await page.mouse.click(pt.x,pt.y);
       await expect(page.getByRole('status')).toHaveText('Brazil · +1');
       const input=page.getByLabel('Country name',{exact:true});
-      for(const country of ['Brazil','Canada','Mexico','Chile',...(page===pages[1]?['Peru','Cuba']:[])]){
+      for(const country of ['Brazil','Canada','Norway','Iceland',...(page===pages[1]?['Peru','Colombia']:[])]){
         await input.fill(country);await input.press('Enter');
         if(country==='Brazil')await expect(page.getByRole('status')).toHaveText('Brazil already counted.');
       }

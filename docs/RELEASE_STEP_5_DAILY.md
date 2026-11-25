@@ -30,8 +30,14 @@ npm run release:verify-build
 
 ## Playtest revision — 24 November 2026
 
-The current local preview has ten consecutive full-map editions from 24 November through 3 December 2026. Each date contains five different topics. All 32 mapped countries are playable in each new round. One optional hint per browser and local date marks half the nonmatches with a dashed outline in one round. Existing claims and the F0.7 calculation use the full playable map. Players use the neutral map with a pointer, touch, or keyboard. Every dated edition and each of its five puzzles is immediately accessible through the practice chooser. Practice does not write Daily checkpoints or Atlas scores.
+The 24 November revision introduced ten consecutive full-map editions from 24 November through 3 December 2026. Each date contains five different topics. All 32 mapped countries are playable in each new round. One optional hint per browser and local date marks half the nonmatches with a dashed outline in one round. Existing claims and the F0.7 calculation use the full playable map. Players use the neutral map with a pointer, touch, or keyboard. Every dated edition and each of its five puzzles is immediately accessible through the practice chooser. Practice does not write Daily checkpoints or Atlas scores.
 
 The three original editions described above retain their round data, date-only archive links and Atlas records. The archive also offers a link to resume an original same-day checkpoint. The revised editions use separate IDs.
 
 The 50 questions are defined in `tools/field_editions.py`. The generator checks the archived Countries database snapshot and CLDR source against their SHA-256 values. Each reveal identifies its source. Country classifications, border lists, names and statistics follow those snapshots. The Countries database is distributed under ODbL 1.0 with its license in `data/countries/LICENSE`. Independent factual and physical-device review remain open.
+
+## Statistics playtest revision — 25 November 2026
+
+The ten editions now ask five dated World Development Indicators questions apiece. Both geography games use the same 50 indicators. Timed naming accepts qualifying countries across its worldwide roster. Claim & Lock scores countries in its map roster with a reported observation for that round. Both modes compare the archived, unrounded values to the threshold in the prompt.
+
+The statistical editions have their own checkpoints and daily averages. Previous completed scores remain in the Atlas. The original CLDR pilot editions remain in the archive. See [the snapshot notes](../data/statistics/README.md) for sources and regeneration commands.
