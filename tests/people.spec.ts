@@ -25,7 +25,7 @@ test('People opens from navigation, adds clues for new guesses and restores the 
   await expect(page.locator('.person-history li')).toHaveCount(1);
   for(const p of others.slice(1,6))await guess(p.name);
   await expect(clues).toHaveCount(8);
-  await expect(page.getByRole('button',{name:'Reveal answer'})).toBeVisible();
+  await expect(page.getByRole('button',{name:'Give up'})).toBeVisible();
   await guess(answer.name);
   await expect(page.getByRole('heading',{name:answer.name})).toBeVisible();
   await page.getByRole('button',{name:/next person/i}).click();
@@ -68,5 +68,28 @@ test('players can inspect a clue and open all eight without guessing',async({pag
   for(let i=4;i<8;i++)await page.getByRole('button',{name:'Next clue'}).click();
   await expect(page.locator('.clue-text')).toHaveCount(8);
   await expect(page.locator('.person-history li')).toHaveCount(0);
-  await expect(page.getByRole('button',{name:'Reveal answer'})).toBeVisible();
+  await expect(page.getByRole('button',{name:'Give up'})).toBeVisible();
+});
+
+test('tooltip leaves clues in place, matches scroll, and give up works immediately',async({page})=>{
+  await page.goto('/#/people');
+  const info=page.getByRole('button',{name:/^Explain /}).first();
+  const before=await info.boundingBox();
+  await info.hover();
+  await expect(page.getByRole('tooltip')).toBeVisible();
+  expect(await info.boundingBox()).toEqual(before);
+  const input=page.getByLabel('Who is it?');
+  await input.fill('a');
+  const list=page.getByRole('listbox');
+  await list.hover();
+  await page.mouse.wheel(0,180);
+  await expect.poll(()=>list.evaluate(el=>el.scrollTop)).toBeGreaterThan(0);
+  await list.evaluate(el=>{el.scrollTop=0;});
+  for(let i=0;i<12;i++)await input.press('ArrowDown');
+  expect(await list.evaluate(el=>el.scrollTop)).toBeGreaterThan(0);
+  await input.press('Escape');
+  await page.getByRole('button',{name:'Give up'}).click();
+  await expect(page.locator('.person-reveal h2')).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole('button',{name:/Next person/})).toBeVisible();
 });

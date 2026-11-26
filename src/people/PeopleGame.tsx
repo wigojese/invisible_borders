@@ -39,6 +39,9 @@ export function PeopleGame(){
   const [open,setOpen]=useState(false);
   const [active,setActive]=useState(-1);
   const suggestions=open?suggestPeople(input):[];
+  useEffect(()=>{
+    if(open && active>=0)document.getElementById('person-option-'+active)?.scrollIntoView({block:'nearest'});
+  },[active,open]);
   const entry=useRef<HTMLInputElement>(null);
   const answer=findPerson(game.order[game.index])!;
   const solved=game.guesses.includes(answer.name);
@@ -65,6 +68,7 @@ export function PeopleGame(){
       <div className="person-meta mono"><strong><Stamp kind={answer.category}/>Category · {answer.category}</strong><span>{count} / 8 clues</span></div>
       <ol className="person-clues">{answer.clues.slice(0,count).map(clue=><li key={clue}><span className="clue-text">{clue}</span><ClueInfo clue={clue} category={answer.category}/></li>)}</ol>
       {!done&&count<8&&<button onClick={()=>{setGame({...game,extraClues:(game.extraClues??0)+1});setNotice("Another clue is open.");}}>Next clue</button>}
+      {!done&&<button onClick={()=>{setGame({...game,revealed:true});setNotice('Answer revealed.');}}>Give up</button>}
       {done?<div className="person-reveal"><h2>{answer.name}</h2><p>Born in {birthYear(answer.born)} · {answer.birthplace} · {answer.region}</p>
         <a href={answer.source.startsWith('https://')?answer.source:'https://www.britannica.com/biography/'+answer.source} target="_blank" rel="noreferrer">Read the biography ↗</a>
         <button onClick={()=>{setGame(game.index+1<game.order.length?{...game,index:game.index+1,extraClues:0,guesses:[],revealed:false}:newDeck());setNotice('');setInput('');}}>Next person →</button></div>:
@@ -74,10 +78,10 @@ export function PeopleGame(){
         onKeyDown={e=>{
           if(e.key==='Escape'){setOpen(false);setActive(-1);}
           if(!suggestions.length)return;
-          if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();setActive((active+(e.key==='ArrowDown'?1:-1)+suggestions.length)%suggestions.length);}
+          if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();setActive(active<0?(e.key==='ArrowDown'?0:suggestions.length-1):(active+(e.key==='ArrowDown'?1:-1)+suggestions.length)%suggestions.length);}
           if(e.key==='Enter'&&active>=0){e.preventDefault();setInput(suggestions[active].name);setOpen(false);setActive(-1);}
         }}/>
-        {suggestions.length>0&&<ul id="people-options" role="listbox" aria-label="Matching names">{suggestions.map((p,i)=><li key={p.name} id={'person-option-'+i} role="option" aria-selected={i===active}
+        {suggestions.length>0&&<ul onMouseDown={e=>e.preventDefault()} id="people-options" role="listbox" aria-label="Matching names">{suggestions.map((p,i)=><li key={p.name} id={'person-option-'+i} role="option" aria-selected={i===active}
           onMouseDown={e=>e.preventDefault()} onClick={()=>{setInput(p.name);setOpen(false);setActive(-1);entry.current?.focus();}}>{p.name}</li>)}</ul>}</section><button>Guess</button></div></form>}
       <p role="status">{notice}</p>
       {game.guesses.length>0&&<ul className="person-history">{[...game.guesses].reverse().map(name=>{
@@ -86,7 +90,7 @@ export function PeopleGame(){
         const heat=result.region==='Different region'?'Cold':Math.abs(answer.born-p.born)<=100?'Hot':'Warm';
         return <li key={name}><strong>{name}</strong><span>{p.region} · {birthYear(p.born)}</span><b>{p===answer?'Correct':<><Stamp kind={heat}/>{heat} · {result.region} <Stamp kind="Era"/>{result.time}</>}</b></li>;
       })}</ul>}
-      {!done&&count===8&&<button onClick={()=>{setGame({...game,revealed:true});setNotice('Answer revealed.');}}>Reveal answer</button>}
+
     </article>
     <div className="person-key">{[['Hot','Same region, within 100 years'],['Warm','Same region, over 100 years apart'],['Cold','Different region'],['Era','When the answer was born relative to your guess']].map(([label,text])=><div key={label}><Stamp kind={label}/><strong>{label}</strong><span>{text}</span></div>)}</div>
     <details className="person-rules"><summary>How to play</summary><p>Start with three clues. Choose Next clue or make a new incorrect guess to open another, up to eight. Your guess can come from any category. Compare continents of birth and birth years. A gap of exactly 100 years counts as the same era.</p></details>

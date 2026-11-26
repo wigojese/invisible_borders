@@ -54,7 +54,7 @@ export function suggestPeople(query:string) {
   const term=normalize(query);
   if(!term)return [];
   return people.filter(p=>[p.name,...(p.aliases??[])].some(n=>normalize(n).includes(term)))
-    .sort((a,b)=>a.name.localeCompare(b.name)).slice(0,8);
+    .sort((a,b)=>a.name.localeCompare(b.name));
 }
 export function findPerson(name:string) {
   return people.find(person=>[person.name,...(person.aliases??[])].some(alias=>normalize(alias)===normalize(name)));

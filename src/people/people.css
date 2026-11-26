@@ -32,13 +32,13 @@
 .person-history .ink-stamp {width:23px;height:23px}
 .person-history svg {width:16px;height:16px}
 .person-search {position:relative;flex:1 1 12rem;min-width:0}
-.person-search ul {position:absolute;top:100%;z-index:3;width:100%;margin:0;padding:0;list-style:none;max-height:15rem;overflow:auto;background:var(--paper-light);border:2px solid var(--ink);box-shadow:3px 4px var(--ink)}
+.person-search ul {position:absolute;top:100%;z-index:3;width:100%;margin:0;padding:0;list-style:none;max-height:min(15rem,40dvh);overflow-y:auto;touch-action:pan-y;background:var(--paper-light);border:2px solid var(--ink);box-shadow:3px 4px var(--ink)}
 .person-search li {padding:9px;cursor:pointer}
 .person-search li:hover,.person-search [aria-selected=true] {background:var(--yellow)}
-.person-clues {display:flex;flex-wrap:wrap;align-items:baseline;gap:7px}
+.person-clues {position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:7px}
 .person-clues li {padding:5px 9px;border:2px solid var(--ink);background:var(--paper-light);box-shadow:2px 3px var(--ink);max-width:100%;overflow-wrap:break-word}
 
 .clue-info{display:inline-block;margin-inline-start:.5rem}
 .person-clues .clue-info button{display:inline-grid;place-items:center;width:26px;height:26px;min-height:0;padding:0;border:2px solid currentColor;border-radius:50%;background:transparent;color:inherit;font:bold 16px Georgia,serif;box-shadow:none}
 .person-clues li:has(.clue-info [role=tooltip]){z-index:4}
-.clue-info [role=tooltip]{display:block;max-width:28ch;padding:.55rem;background:#202127;color:#fff3d8;font:normal .88rem/1.4 system-ui;text-transform:none;letter-spacing:normal;text-align:start}
+.clue-info [role=tooltip]{position:absolute;inset-inline-start:0;bottom:100%;z-index:5;display:block;max-width:28ch;padding:.55rem;background:#202127;color:#fff3d8;font:normal .88rem/1.4 system-ui;text-transform:none;letter-spacing:normal;text-align:start}
