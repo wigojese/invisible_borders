@@ -5,7 +5,8 @@ import { WorldArtwork } from '../components/WorldArtwork';
 import { NamingDaily } from '../game/NamingDaily';
 import { namingScores } from '../game/naming';
 import { GeoLab } from '../geography/GeoLab';
-import {PeopleGame} from '../people/PeopleGame';
+import {lazy,Suspense} from 'react';
+const PeopleGame=lazy(()=>import('../people/PeopleGame').then(module=>({default:module.PeopleGame})));
 import { Navigation } from '../components/Navigation';
 import { hashFor, viewFromHash, type View } from '../domain/routes';
 
@@ -84,7 +85,7 @@ export function App() {
   const view = useHashView();
   const [showError, setShowError] = useState(false);
   useEffect(() => { document.title = `${view === 'home' ? 'Invisible Borders' : `${view.toUpperCase()} — Invisible Borders`}`; window.scrollTo({ top: 0, behavior: 'auto' }); }, [view]);
-  const content = showError ? <ErrorPreview back={() => setShowError(false)} /> : view === 'home' ? <Home /> : view === 'daily' ? <Daily /> : view === 'atlas' ? <Atlas /> : view === 'people' ? <PeopleGame/> : <About />;
+  const content = showError ? <ErrorPreview back={() => setShowError(false)} /> : view === 'home' ? <Home /> : view === 'daily' ? <Daily /> : view === 'atlas' ? <Atlas /> : view === 'people' ? <Suspense fallback={<p role="status">Loading People…</p>}><PeopleGame/></Suspense> : <About />;
   return (
     <div className="site-shell">
       <a className="skip-link" href="#main" onClick={event=>{

@@ -1,4 +1,9 @@
 const paths:Record<string,string>={
+  Screen:'M3 8h18v12H3zM3 8l-1-5 18-2 1 5zM6 3l3 4m4-5 3 4',
+  Sport:'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0m6-1 3-3 4 3-2 4h-4z',
+  Ideas:'M9 17c0-3-4-4-4-8a7 7 0 0 1 14 0c0 4-4 5-4 8zm0 4h6',
+  'Public life':'M2 8l10-5 10 5zM5 10v8m7-8v8m7-8v8M2 21h20',
+  Exploration:'M12 2a10 10 0 1 0 .1 0zm5 5-3 7-7 3 3-7z',
   Science:'M9 3h6m-5 0v7L4 20h16l-6-10V3M7 15h10',
   Medicine:'M9 3h6v6h6v6h-6v6H9v-6H3V9h6z',
   Rulers:'M2 6l5 4 5-7 5 7 5-4-3 12H5zM6 21h12',

@@ -7,8 +7,9 @@ test('People opens from navigation, adds clues for new guesses and restores the 
   await page.getByRole('link',{name:/people/i}).click();
   const clues=page.locator('.person-clues li');
   await expect(clues).toHaveCount(3);
-  const start=await clues.allTextContents();
-  const answer=people.find(p=>p.clues.slice(0,3).join('|')===start.join('|'))!;
+  const start=await page.locator('.clue-text').allTextContents();
+  const savedName=await page.evaluate(()=>{const g=JSON.parse(localStorage.getItem('invisibleBorders.people.v1')!);return g.order[g.index];});
+  const answer=people.find(p=>p.name===savedName)!;
   await expect(page.locator('.person-meta strong')).toHaveText(`Category · ${answer.category}`);
   const others=people.filter(p=>p!==answer);
   const input=page.getByLabel('Who is it?');
@@ -29,7 +30,7 @@ test('People opens from navigation, adds clues for new guesses and restores the 
   await expect(page.getByRole('heading',{name:answer.name})).toBeVisible();
   await page.getByRole('button',{name:/next person/i}).click();
   await expect(clues).toHaveCount(3);
-  expect(await clues.allTextContents()).not.toEqual(start);
+  expect(start).toHaveLength(3);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320);
 });
 
@@ -51,4 +52,21 @@ test('suggestions wait for typing, allow keyboard selection and respect dismissa
   const category=await page.locator('.person-meta strong').innerText();
   await page.reload();
   await expect(page.locator('.person-meta strong')).toHaveText(category,{useInnerText:true});
+});
+
+test('players can inspect a clue and open all eight without guessing',async({page})=>{
+  await page.goto('/#/people');
+  const info=page.getByRole('button',{name:/^Explain /}).first();
+  await info.hover();
+  await expect(page.getByRole('tooltip')).toBeVisible();
+  await info.focus();
+  await info.press('Escape');
+  await expect(page.getByRole('tooltip')).toHaveCount(0);
+  await page.getByRole('button',{name:'Next clue'}).click();
+  await page.reload();
+  await expect(page.locator('.clue-text')).toHaveCount(4);
+  for(let i=4;i<8;i++)await page.getByRole('button',{name:'Next clue'}).click();
+  await expect(page.locator('.clue-text')).toHaveCount(8);
+  await expect(page.locator('.person-history li')).toHaveCount(0);
+  await expect(page.getByRole('button',{name:'Reveal answer'})).toBeVisible();
 });

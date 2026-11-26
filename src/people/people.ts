@@ -1,3 +1,4 @@
+import {culturalRoster} from './culturalRoster';
 import laureates from '../../data/people/laureates.json' with {type:'json'};
 import figures from '../../data/people/figures.json' with {type:'json'};
 import {rulers} from './rulers';
@@ -7,7 +8,7 @@ export type Person = {
 };
 
 // Regions follow continents of birth. Clues progress from broad associations to signature works.
-export const people: Person[] = [
+const original: Person[] = [
   ...figures,
   ...rulers,
   ...laureates,
@@ -46,6 +47,9 @@ export const people: Person[] = [
 ];
 
 const normalize=(s:string)=>s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+const knownNames=new Set(original.flatMap(p=>[p.name,...(p.aliases??[])]).map(normalize));
+export const people:Person[]=[...original,...culturalRoster.filter(p=>!knownNames.has(normalize(p.name)) &&
+  !original.some(o=>o.born===p.born && (normalize(p.name).startsWith(normalize(o.name)) || normalize(o.name).startsWith(normalize(p.name)))))];
 export function suggestPeople(query:string) {
   const term=normalize(query);
   if(!term)return [];

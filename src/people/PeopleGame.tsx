@@ -1,11 +1,12 @@
 import {useEffect,useRef,useState,type FormEvent} from 'react';
 import {comparePeople,findPerson,people,suggestPeople} from './people';
+import {ClueInfo} from './ClueInfo';
 import {Stamp} from './Stamp';
 import './people.css';
 
 const birthYear=(year:number)=>year<0?Math.abs(year)+' BCE':String(year);
 const categories=[...new Set(people.map(p=>p.category))].sort();
-type Game={category?:string;order:string[];index:number;guesses:string[];revealed:boolean};
+type Game={extraClues?:number;category?:string;order:string[];index:number;guesses:string[];revealed:boolean};
 const key='invisibleBorders.people.v1';
 function newDeck():Game {
   const pools=categories.map(category=>people.filter(p=>p.category===category));
@@ -42,7 +43,7 @@ export function PeopleGame(){
   const answer=findPerson(game.order[game.index])!;
   const solved=game.guesses.includes(answer.name);
   const done=solved||game.revealed;
-  const count=Math.min(8,3+game.guesses.filter(n=>n!==answer.name).length);
+  const count=Math.min(8,3+(game.extraClues??0)+game.guesses.filter(n=>n!==answer.name).length);
   useEffect(()=>{
     try{localStorage.setItem(key,JSON.stringify(game));}catch{ /* Play can continue in memory. */ }
   },[game]);
@@ -62,10 +63,11 @@ export function PeopleGame(){
     <header className="daily-mast"><h1 className="display">Guess the person</h1></header>
     <article className="person-card">
       <div className="person-meta mono"><strong><Stamp kind={answer.category}/>Category · {answer.category}</strong><span>{count} / 8 clues</span></div>
-      <ol className="person-clues">{answer.clues.slice(0,count).map(clue=><li key={clue}>{clue}</li>)}</ol>
+      <ol className="person-clues">{answer.clues.slice(0,count).map(clue=><li key={clue}><span className="clue-text">{clue}</span><ClueInfo clue={clue} category={answer.category}/></li>)}</ol>
+      {!done&&count<8&&<button onClick={()=>{setGame({...game,extraClues:(game.extraClues??0)+1});setNotice("Another clue is open.");}}>Next clue</button>}
       {done?<div className="person-reveal"><h2>{answer.name}</h2><p>Born in {birthYear(answer.born)} · {answer.birthplace} · {answer.region}</p>
         <a href={answer.source.startsWith('https://')?answer.source:'https://www.britannica.com/biography/'+answer.source} target="_blank" rel="noreferrer">Read the biography ↗</a>
-        <button onClick={()=>{setGame(game.index+1<game.order.length?{...game,index:game.index+1,guesses:[],revealed:false}:newDeck());setNotice('');setInput('');}}>Next person →</button></div>:
+        <button onClick={()=>{setGame(game.index+1<game.order.length?{...game,index:game.index+1,extraClues:0,guesses:[],revealed:false}:newDeck());setNotice('');setInput('');}}>Next person →</button></div>:
       <form onSubmit={submit}><label htmlFor="person-guess">Who is it?</label><div><section className="person-search"><input id="person-guess" ref={entry} role="combobox" aria-autocomplete="list" aria-expanded={suggestions.length>0} aria-controls={suggestions.length?'people-options':undefined} aria-activedescendant={active>=0&&suggestions[active]?'person-option-'+active:undefined} autoComplete="off" placeholder="Type a name" value={input}
         onBlur={()=>{setOpen(false);setActive(-1);}}
         onChange={e=>{setInput(e.target.value);setOpen(true);setActive(-1);}}
@@ -87,6 +89,6 @@ export function PeopleGame(){
       {!done&&count===8&&<button onClick={()=>{setGame({...game,revealed:true});setNotice('Answer revealed.');}}>Reveal answer</button>}
     </article>
     <div className="person-key">{[['Hot','Same region, within 100 years'],['Warm','Same region, over 100 years apart'],['Cold','Different region'],['Era','When the answer was born relative to your guess']].map(([label,text])=><div key={label}><Stamp kind={label}/><strong>{label}</strong><span>{text}</span></div>)}</div>
-    <details className="person-rules"><summary>How to play</summary><p>Start with three clues. Each new incorrect guess opens another, up to eight. Your guess can come from any category. Compare continents of birth and birth years. A gap of exactly 100 years counts as the same era.</p></details>
+    <details className="person-rules"><summary>How to play</summary><p>Start with three clues. Choose Next clue or make a new incorrect guess to open another, up to eight. Your guess can come from any category. Compare continents of birth and birth years. A gap of exactly 100 years counts as the same era.</p></details>
   </section>;
 }

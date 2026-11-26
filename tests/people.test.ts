@@ -17,9 +17,9 @@ it('has eight distinct clues for each person and recognizes alternative spelling
   expect(findPerson('MOZART')?.born).toBe(1756);
 });
 
-it('has at least 200 distinct playable people and consistent categories and comparisons',()=>{
+it('has at least 1000 distinct playable people and consistent categories and comparisons',()=>{
   expect(new Set(people.map(p=>p.name)).size).toBe(people.length);
-  expect(people.length).toBeGreaterThanOrEqual(200);
+  expect(people.length).toBeGreaterThanOrEqual(1000);
   expect(people.filter(p=>p.category==='Rulers').length).toBeGreaterThanOrEqual(10);
   for(const person of people){
     expect(person.clues).toHaveLength(8);

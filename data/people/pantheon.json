@@ -1,0 +1,11597 @@
+[
+ [
+  "Gautama Buddha",
+  "Ideas",
+  "philosopher",
+  -566,
+  "Lumbini",
+  "Nepal",
+  "Asia",
+  [],
+  "Gautama_Buddha"
+ ],
+ [
+  "Donald Trump",
+  "Public life",
+  "politician",
+  1946,
+  "Queens",
+  "United States",
+  "North America",
+  [
+   "American hoteliers"
+  ],
+  "Donald_Trump"
+ ],
+ [
+  "Mahatma Gandhi",
+  "Public life",
+  "social activist",
+  1869,
+  "Porbandar",
+  "India",
+  "Asia",
+  [
+   "Ascetics",
+   "Neo-Vedanta"
+  ],
+  "Mahatma_Gandhi"
+ ],
+ [
+  "Aristotle",
+  "Ideas",
+  "philosopher",
+  -384,
+  "Stagira (ancient city)",
+  "Greece",
+  "Europe",
+  [
+   "Aphorists",
+   "Logicians",
+   "Zoologists"
+  ],
+  "Aristotle"
+ ],
+ [
+  "Marco Polo",
+  "Exploration",
+  "explorer",
+  1254,
+  "Venice",
+  "Italy",
+  "Europe",
+  [
+   "Explorers of Asia",
+   "Writers from Venice"
+  ],
+  "Marco_Polo"
+ ],
+ [
+  "Elizabeth I of England",
+  "Public life",
+  "politician",
+  1533,
+  "Palace of Placentia",
+  "United Kingdom",
+  "Europe",
+  [],
+  "Elizabeth_I_of_England"
+ ],
+ [
+  "Plato",
+  "Ideas",
+  "philosopher",
+  -427,
+  "Classical Athens",
+  "Greece",
+  "Europe",
+  [
+   "Idealists",
+   "Rationalists",
+   "Ancient Syracuse"
+  ],
+  "Plato"
+ ],
+ [
+  "Homer",
+  "Literature",
+  "writer",
+  -800,
+  "Chios",
+  "Greece",
+  "Europe",
+  [
+   "Bards"
+  ],
+  "Homer"
+ ],
+ [
+  "Napoleon",
+  "Public life",
+  "politician",
+  1769,
+  "Ajaccio",
+  "France",
+  "Europe",
+  [
+   "French deists",
+   "French exiles",
+   "Exiled royalty"
+  ],
+  "Napoleon"
+ ],
+ [
+  "Adolf Hitler",
+  "Public life",
+  "politician",
+  1889,
+  "Braunau am Inn",
+  "Austria",
+  "Europe",
+  [
+   "Nazi eugenics"
+  ],
+  "Adolf_Hitler"
+ ],
+ [
+  "Christopher Columbus",
+  "Exploration",
+  "explorer",
+  1451,
+  "Genoa",
+  "Italy",
+  "Europe",
+  [
+   "1492 in North America",
+   "16th-century diarists"
+  ],
+  "Christopher_Columbus"
+ ],
+ [
+  "Socrates",
+  "Ideas",
+  "philosopher",
+  -470,
+  "Alopece",
+  "Greece",
+  "Europe",
+  [
+   "Irony theorists"
+  ],
+  "Socrates"
+ ],
+ [
+  "Confucius",
+  "Ideas",
+  "philosopher",
+  -551,
+  "Qufu",
+  "China",
+  "Asia",
+  [
+   "Aphorists",
+   "Confucianism",
+   "Guqin players"
+  ],
+  "Confucius"
+ ],
+ [
+  "Archimedes",
+  "Science",
+  "mathematician",
+  -287,
+  "Syracuse, Sicily",
+  "Italy",
+  "Europe",
+  [
+   "Buoyancy",
+   "Sicilian Greeks",
+   "Fluid dynamicists"
+  ],
+  "Archimedes"
+ ],
+ [
+  "Pythagoras",
+  "Ideas",
+  "philosopher",
+  -570,
+  "Samos",
+  "Greece",
+  "Europe",
+  [
+   "Pythagoreans",
+   "Numerologists",
+   "Ancient Samians"
+  ],
+  "Pythagoras"
+ ],
+ [
+  "Thomas Jefferson",
+  "Public life",
+  "politician",
+  1743,
+  "Shadwell, Virginia",
+  "United States",
+  "North America",
+  [
+   "Bibliophiles",
+   "Sally Hemings"
+  ],
+  "Thomas_Jefferson"
+ ],
+ [
+  "Che Guevara",
+  "Public life",
+  "social activist",
+  1928,
+  "Rosario",
+  "Argentina",
+  "South America",
+  [
+   "Folk saints",
+   "Anti-revisionists",
+   "Marxist humanists"
+  ],
+  "Che_Guevara"
+ ],
+ [
+  "Louis XIV of France",
+  "Public life",
+  "politician",
+  1638,
+  "Château de Saint-Germain-en-Laye",
+  "France",
+  "Europe",
+  [],
+  "Louis_XIV_of_France"
+ ],
+ [
+  "Ferdinand Magellan",
+  "Exploration",
+  "explorer",
+  1480,
+  "Kingdom of Portugal",
+  "Portugal",
+  "Europe",
+  [
+   "Explorers of Chile",
+   "Portuguese Roman Catholics"
+  ],
+  "Ferdinand_Magellan"
+ ],
+ [
+  "Immanuel Kant",
+  "Ideas",
+  "philosopher",
+  1724,
+  "Königsberg",
+  "Russia",
+  "Europe",
+  [
+   "Idealists",
+   "Logicians"
+  ],
+  "Immanuel_Kant"
+ ],
+ [
+  "Joseph Stalin",
+  "Public life",
+  "politician",
+  1879,
+  "Gori, Georgia",
+  "Georgia",
+  "Asia",
+  [
+   "Generalissimos"
+  ],
+  "Joseph_Stalin"
+ ],
+ [
+  "Avicenna",
+  "Ideas",
+  "philosopher",
+  980,
+  "Bukhara Region",
+  "Uzbekistan",
+  "Asia",
+  [
+   "Logicians",
+   "Buyid viziers"
+  ],
+  "Avicenna"
+ ],
+ [
+  "Gottfried Wilhelm Leibniz",
+  "Science",
+  "mathematician",
+  1646,
+  "Leipzig",
+  "Germany",
+  "Europe",
+  [
+   "Determinists",
+   "Rationalists"
+  ],
+  "Gottfried_Wilhelm_Leibniz"
+ ],
+ [
+  "Laozi",
+  "Ideas",
+  "philosopher",
+  -604,
+  "Luyi County",
+  "China",
+  "Asia",
+  [
+   "Taoist deities",
+   "Proto-anarchists"
+  ],
+  "Laozi"
+ ],
+ [
+  "Indira Gandhi",
+  "Public life",
+  "politician",
+  1917,
+  "Prayagraj",
+  "India",
+  "Asia",
+  [
+   "Indian Hindus",
+   "Kashmiri women",
+   "Indian socialists"
+  ],
+  "Indira_Gandhi"
+ ],
+ [
+  "Vladimir Lenin",
+  "Public life",
+  "politician",
+  1870,
+  "Ulyanovsk",
+  "Russia",
+  "Europe",
+  [
+   "Old Bolsheviks",
+   "Russian lawyers",
+   "Anti-monarchists"
+  ],
+  "Vladimir_Lenin"
+ ],
+ [
+  "Carl Friedrich Gauss",
+  "Science",
+  "mathematician",
+  1777,
+  "Braunschweig",
+  "Germany",
+  "Europe",
+  [
+   "German Lutherans",
+   "German geodesists",
+   "Linear algebraists"
+  ],
+  "Carl_Friedrich_Gauss"
+ ],
+ [
+  "Saladin",
+  "Public life",
+  "politician",
+  1138,
+  "Tikrit",
+  "Iraq",
+  "Asia",
+  [
+   "Sunni Sufis"
+  ],
+  "Saladin"
+ ],
+ [
+  "Jean-Jacques Rousseau",
+  "Ideas",
+  "philosopher",
+  1712,
+  "Geneva",
+  "Switzerland",
+  "Europe",
+  [
+   "Protestants",
+   "Republicans"
+  ],
+  "Jean-Jacques_Rousseau"
+ ],
+ [
+  "Mustafa Kemal Atatürk",
+  "Public life",
+  "politician",
+  1881,
+  "Thessaloniki",
+  "Greece",
+  "Europe",
+  [],
+  "Mustafa_Kemal_Atatürk"
+ ],
+ [
+  "Sigmund Freud",
+  "Ideas",
+  "psychologist",
+  1856,
+  "Příbor",
+  "Czechia",
+  "Europe",
+  [
+   "Moravian Jews",
+   "Jewish atheists"
+  ],
+  "Sigmund_Freud"
+ ],
+ [
+  "Vasco da Gama",
+  "Exploration",
+  "explorer",
+  1460,
+  "Sines",
+  "Portugal",
+  "Europe",
+  [
+   "Explorers of South Asia"
+  ],
+  "Vasco_da_Gama"
+ ],
+ [
+  "J. Robert Oppenheimer",
+  "Science",
+  "physicist",
+  1904,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "Jewish agnostics",
+   "American agnostics"
+  ],
+  "J._Robert_Oppenheimer"
+ ],
+ [
+  "Muhammad Ali",
+  "Sport",
+  "boxer",
+  1942,
+  "Louisville, Kentucky",
+  "United States",
+  "North America",
+  [
+   "American Sufis",
+   "COINTELPRO targets",
+   "Poets from Arizona"
+  ],
+  "Muhammad_Ali"
+ ],
+ [
+  "George VI",
+  "Public life",
+  "politician",
+  1895,
+  "York Cottage",
+  "United Kingdom",
+  "Europe",
+  [
+   "Dukes of York",
+   "Sons of kings"
+  ],
+  "George_VI"
+ ],
+ [
+  "Franz Joseph I of Austria",
+  "Public life",
+  "politician",
+  1830,
+  "Schönbrunn Palace",
+  "Austria",
+  "Europe",
+  [
+   "Hunters",
+   "Kings of Croatia",
+   "Kings of Hungary"
+  ],
+  "Franz_Joseph_I_of_Austria"
+ ],
+ [
+  "Baruch Spinoza",
+  "Ideas",
+  "philosopher",
+  1632,
+  "Amsterdam",
+  "Netherlands",
+  "Europe",
+  [
+   "Pantheists"
+  ],
+  "Baruch_Spinoza"
+ ],
+ [
+  "Muhammad ibn Musa al-Khwarizmi",
+  "Science",
+  "mathematician",
+  780,
+  "Khwarazm",
+  "Turkmenistan",
+  "Asia",
+  [],
+  "Muhammad_ibn_Musa_al-Khwarizmi"
+ ],
+ [
+  "Johannes Gutenberg",
+  "Science",
+  "inventor",
+  1394,
+  "Mainz",
+  "Germany",
+  "Europe",
+  [
+   "German printers",
+   "German goldsmiths",
+   "History of printing"
+  ],
+  "Johannes_Gutenberg"
+ ],
+ [
+  "Louis XVI of France",
+  "Public life",
+  "politician",
+  1754,
+  "Palace of Versailles",
+  "France",
+  "Europe",
+  [],
+  "Louis_XVI_of_France"
+ ],
+ [
+  "Niccolò Machiavelli",
+  "Ideas",
+  "philosopher",
+  1469,
+  "Florence",
+  "Italy",
+  "Europe",
+  [],
+  "Niccolò_Machiavelli"
+ ],
+ [
+  "Andrew Jackson",
+  "Public life",
+  "politician",
+  1767,
+  "Waxhaws",
+  "United States",
+  "North America",
+  [
+   "Negro Fort",
+   "Burr conspiracy",
+   "American duellists"
+  ],
+  "Andrew_Jackson"
+ ],
+ [
+  "Francis Bacon",
+  "Ideas",
+  "philosopher",
+  1561,
+  "Strand, London",
+  "United Kingdom",
+  "Europe",
+  [
+   "Logicians",
+   "Empiricists"
+  ],
+  "Francis_Bacon"
+ ],
+ [
+  "Friedrich Nietzsche",
+  "Ideas",
+  "philosopher",
+  1844,
+  "Röcken",
+  "Germany",
+  "Europe",
+  [
+   "Aphorists",
+   "Determinists"
+  ],
+  "Friedrich_Nietzsche"
+ ],
+ [
+  "Carl Linnaeus",
+  "Science",
+  "biologist",
+  1707,
+  "Råshult",
+  "Sweden",
+  "Europe",
+  [
+   "Swedish Lutherans",
+   "Swedish biologists"
+  ],
+  "Carl_Linnaeus"
+ ],
+ [
+  "Vladimir Putin",
+  "Public life",
+  "politician",
+  1952,
+  "Saint Petersburg",
+  "Russia",
+  "Europe",
+  [
+   "KGB officers",
+   "Former Marxists",
+   "Authoritarianism"
+  ],
+  "Vladimir_Putin"
+ ],
+ [
+  "Euclid",
+  "Science",
+  "mathematician",
+  -350,
+  "Alexandria",
+  "Egypt",
+  "Africa",
+  [
+   "Number theorists",
+   "Ancient Alexandrians",
+   "Ancient Greek geometers"
+  ],
+  "Euclid"
+ ],
+ [
+  "Charles I of England",
+  "Public life",
+  "politician",
+  1600,
+  "Dunfermline Palace",
+  "United Kingdom",
+  "Europe",
+  [
+   "Dukes of York",
+   "Earls of Ross",
+   "Sons of kings"
+  ],
+  "Charles_I_of_England"
+ ],
+ [
+  "Charlie Chaplin",
+  "Screen",
+  "actor",
+  1889,
+  "Walworth",
+  "United Kingdom",
+  "Europe",
+  [
+   "BAFTA fellows",
+   "British mimes",
+   "Child marriage"
+  ],
+  "Charlie_Chaplin"
+ ],
+ [
+  "Charlemagne",
+  "Public life",
+  "politician",
+  748,
+  "Aachen",
+  "Germany",
+  "Europe",
+  [
+   "Matter of France",
+   "Frankish warriors",
+   "French Christians"
+  ],
+  "Charlemagne"
+ ],
+ [
+  "George V",
+  "Public life",
+  "politician",
+  1865,
+  "Marlborough House",
+  "United Kingdom",
+  "Europe",
+  [
+   "Dukes of York",
+   "Sons of kings",
+   "English hunters"
+  ],
+  "George_V"
+ ],
+ [
+  "James VI and I",
+  "Public life",
+  "politician",
+  1566,
+  "Edinburgh Castle",
+  "United Kingdom",
+  "Europe",
+  [
+   "Dukes of Albany",
+   "House of Stuart"
+  ],
+  "James_VI_and_I"
+ ],
+ [
+  "Commodus",
+  "Public life",
+  "politician",
+  161,
+  "Lanuvium",
+  "Italy",
+  "Europe",
+  [],
+  "Commodus"
+ ],
+ [
+  "Fibonacci",
+  "Science",
+  "mathematician",
+  1170,
+  "Pisa",
+  "Italy",
+  "Europe",
+  [
+   "Number theorists",
+   "Medieval geometers"
+  ],
+  "Fibonacci"
+ ],
+ [
+  "Edward VI of England",
+  "Public life",
+  "politician",
+  1537,
+  "Hampton Court Palace",
+  "United Kingdom",
+  "Europe",
+  [],
+  "Edward_VI_of_England"
+ ],
+ [
+  "Albrecht Dürer",
+  "Visual arts",
+  "painter",
+  1471,
+  "Nuremberg",
+  "Germany",
+  "Europe",
+  [],
+  "Albrecht_Dürer"
+ ],
+ [
+  "Mehmed the Conqueror",
+  "Public life",
+  "politician",
+  1432,
+  "Edirne",
+  "Türkiye",
+  "Asia",
+  [],
+  "Mehmed_the_Conqueror"
+ ],
+ [
+  "Huang Xianfan",
+  "Public life",
+  "politician",
+  1899,
+  "Fusui County",
+  "China",
+  "Asia",
+  [
+   "Chinese folklorists",
+   "Chinese sinologists"
+  ],
+  "Huang_Xianfan"
+ ],
+ [
+  "Sophocles",
+  "Literature",
+  "writer",
+  -497,
+  "Colonus (Attica)",
+  "Greece",
+  "Europe",
+  [
+   "Gay poets",
+   "Greek gay writers",
+   "5th-century BC Athenians"
+  ],
+  "Sophocles"
+ ],
+ [
+  "William McKinley",
+  "Public life",
+  "politician",
+  1843,
+  "Niles, Ohio",
+  "United States",
+  "North America",
+  [
+   "Ohio lawyers",
+   "Union army officers",
+   "Methodists from Ohio"
+  ],
+  "William_McKinley"
+ ],
+ [
+  "Umar",
+  "Public life",
+  "politician",
+  585,
+  "Mecca",
+  "Saudi Arabia",
+  "Asia",
+  [
+   "Arab Muslims",
+   "Rashidun caliphs",
+   "7th-century caliphs"
+  ],
+  "Umar"
+ ],
+ [
+  "Al Pacino",
+  "Screen",
+  "actor",
+  1940,
+  "Manhattan",
+  "United States",
+  "North America",
+  [
+   "Method actors",
+   "Tony Award winners",
+   "Obie Award recipients"
+  ],
+  "Al_Pacino"
+ ],
+ [
+  "Edward VIII",
+  "Public life",
+  "politician",
+  1894,
+  "White Lodge, Richmond Park",
+  "United Kingdom",
+  "Europe",
+  [
+   "Sons of kings",
+   "House of Windsor",
+   "Sons of emperors"
+  ],
+  "Edward_VIII"
+ ],
+ [
+  "Sylvester Stallone",
+  "Screen",
+  "actor",
+  1946,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "Writers from Manhattan",
+   "American Ashkenazi Jews",
+   "Catholics from Maryland"
+  ],
+  "Sylvester_Stallone"
+ ],
+ [
+  "Clint Eastwood",
+  "Screen",
+  "actor",
+  1930,
+  "San Francisco",
+  "United States",
+  "North America",
+  [
+   "American atheists",
+   "American aviators",
+   "Helicopter pilots"
+  ],
+  "Clint_Eastwood"
+ ],
+ [
+  "Ulysses S. Grant",
+  "Public life",
+  "politician",
+  1822,
+  "Point Pleasant, Ohio",
+  "United States",
+  "North America",
+  [
+   "American Methodists",
+   "Union army generals",
+   "Illinois Republicans"
+  ],
+  "Ulysses_S._Grant"
+ ],
+ [
+  "George III of the United Kingdom",
+  "Public life",
+  "politician",
+  1738,
+  "Norfolk House",
+  "United Kingdom",
+  "Europe",
+  [],
+  "George_III_of_the_United_Kingdom"
+ ],
+ [
+  "Kim Il-sung",
+  "Public life",
+  "politician",
+  1912,
+  "Korea under Japanese rule",
+  "South Korea",
+  "Asia",
+  [],
+  "Kim_Il-sung"
+ ],
+ [
+  "Thales of Miletus",
+  "Ideas",
+  "philosopher",
+  -623,
+  "Miletus",
+  "Türkiye",
+  "Asia",
+  [
+   "Epistemologists"
+  ],
+  "Thales_of_Miletus"
+ ],
+ [
+  "Heraclitus",
+  "Ideas",
+  "philosopher",
+  -535,
+  "Ephesus",
+  "Türkiye",
+  "Asia",
+  [
+   "Ancient Ephesians",
+   "Natural philosophers"
+  ],
+  "Heraclitus"
+ ],
+ [
+  "Constantine the Great",
+  "Public life",
+  "politician",
+  272,
+  "Niš",
+  "Serbia",
+  "Europe",
+  [
+   "Filicides"
+  ],
+  "Constantine_the_Great"
+ ],
+ [
+  "George Frideric Handel",
+  "Music",
+  "composer",
+  1685,
+  "Halle (Saale)",
+  "Germany",
+  "Europe",
+  [
+   "German duellists",
+   "Organ improvisers",
+   "Oratorio composers"
+  ],
+  "George_Frideric_Handel"
+ ],
+ [
+  "Martin Van Buren",
+  "Public life",
+  "politician",
+  1782,
+  "Kinderhook (village), New York",
+  "United States",
+  "North America",
+  [
+   "American abolitionists",
+   "Leaders of Tammany Hall",
+   "American autobiographers"
+  ],
+  "Martin_Van_Buren"
+ ],
+ [
+  "Alfred Nobel",
+  "Science",
+  "chemist",
+  1833,
+  "Stockholm",
+  "Sweden",
+  "Europe",
+  [
+   "Bofors people",
+   "Explosives engineers",
+   "Engineers from Stockholm"
+  ],
+  "Alfred_Nobel"
+ ],
+ [
+  "Joseph Goebbels",
+  "Public life",
+  "politician",
+  1897,
+  "Rheydt",
+  "Germany",
+  "Europe",
+  [
+   "Adolf Hitler"
+  ],
+  "Joseph_Goebbels"
+ ],
+ [
+  "Narendra Modi",
+  "Public life",
+  "politician",
+  1950,
+  "Vadnagar",
+  "India",
+  "Asia",
+  [
+   "Indian Hindus",
+   "Gujarati people"
+  ],
+  "Narendra_Modi"
+ ],
+ [
+  "Hillary Clinton",
+  "Public life",
+  "politician",
+  1947,
+  "Chicago",
+  "United States",
+  "North America",
+  [
+   "Rodham family",
+   "Arkansas lawyers"
+  ],
+  "Hillary_Clinton"
+ ],
+ [
+  "Winston Churchill",
+  "Public life",
+  "politician",
+  1874,
+  "Blenheim Palace",
+  "United Kingdom",
+  "Europe",
+  [
+   "English knights",
+   "British Zionists"
+  ],
+  "Winston_Churchill"
+ ],
+ [
+  "Thomas Aquinas",
+  "Ideas",
+  "philosopher",
+  1225,
+  "Roccasecca",
+  "Italy",
+  "Europe",
+  [
+   "Anglican saints"
+  ],
+  "Thomas_Aquinas"
+ ],
+ [
+  "Mao Zedong",
+  "Public life",
+  "politician",
+  1893,
+  "Shaoshan",
+  "China",
+  "Asia",
+  [
+   "Communist poets",
+   "Chinese Marxists",
+   "Chinese atheists"
+  ],
+  "Mao_Zedong"
+ ],
+ [
+  "Otto von Bismarck",
+  "Public life",
+  "politician",
+  1815,
+  "Schönhausen",
+  "Germany",
+  "Europe",
+  [
+   "War scare",
+   "German Lutherans"
+  ],
+  "Otto_von_Bismarck"
+ ],
+ [
+  "Charles II of England",
+  "Public life",
+  "politician",
+  1630,
+  "St James's Palace",
+  "United Kingdom",
+  "Europe",
+  [
+   "Sons of kings",
+   "House of Stuart",
+   "Dukes of Rothesay"
+  ],
+  "Charles_II_of_England"
+ ],
+ [
+  "Giordano Bruno",
+  "Science",
+  "astronomer",
+  1548,
+  "Nola",
+  "Italy",
+  "Europe",
+  [
+   "Mystics",
+   "Pantheists"
+  ],
+  "Giordano_Bruno"
+ ],
+ [
+  "Marilyn Monroe",
+  "Screen",
+  "actor",
+  1926,
+  "Los Angeles",
+  "United States",
+  "North America",
+  [
+   "Muses",
+   "Joe DiMaggio"
+  ],
+  "Marilyn_Monroe"
+ ],
+ [
+  "James Watt",
+  "Science",
+  "inventor",
+  1736,
+  "Greenock",
+  "United Kingdom",
+  "Europe",
+  [
+   "Scottish deists",
+   "Scottish chemists",
+   "Scottish inventors"
+  ],
+  "James_Watt"
+ ],
+ [
+  "Wilhelm II, German Emperor",
+  "Public life",
+  "politician",
+  1859,
+  "Kronprinzenpalais",
+  "Germany",
+  "Europe",
+  [],
+  "Wilhelm_II,_German_Emperor"
+ ],
+ [
+  "Diogenes",
+  "Ideas",
+  "philosopher",
+  -404,
+  "Paphlagonia",
+  "Türkiye",
+  "Asia",
+  [
+   "Ascetics",
+   "Cynic philosophers"
+  ],
+  "Diogenes"
+ ],
+ [
+  "Anne, Queen of Great Britain",
+  "Public life",
+  "politician",
+  1665,
+  "St James's Palace",
+  "United Kingdom",
+  "Europe",
+  [
+   "House of Stuart",
+   "Scottish princesses"
+  ],
+  "Anne,_Queen_of_Great_Britain"
+ ],
+ [
+  "Benito Mussolini",
+  "Public life",
+  "politician",
+  1883,
+  "Predappio",
+  "Italy",
+  "Europe",
+  [
+   "Bigamists",
+   "Colonialism"
+  ],
+  "Benito_Mussolini"
+ ],
+ [
+  "Erasmus",
+  "Ideas",
+  "philosopher",
+  1466,
+  "Rotterdam",
+  "Netherlands",
+  "Europe",
+  [
+   "Dutch educators",
+   "Dutch essayists"
+  ],
+  "Erasmus"
+ ],
+ [
+  "Joseph Haydn",
+  "Music",
+  "composer",
+  1732,
+  "Rohrau, Austria",
+  "Austria",
+  "Europe",
+  [
+   "Harrach family",
+   "Esterházy family",
+   "Oratorio composers"
+  ],
+  "Joseph_Haydn"
+ ],
+ [
+  "John, King of England",
+  "Public life",
+  "politician",
+  1166,
+  "Beaumont Palace",
+  "United Kingdom",
+  "Europe",
+  [
+   "House of Anjou",
+   "Earls of Cornwall",
+   "Proto-Protestants"
+  ],
+  "John,_King_of_England"
+ ],
+ [
+  "Peter Paul Rubens",
+  "Visual arts",
+  "painter",
+  1577,
+  "Siegen",
+  "Germany",
+  "Europe",
+  [
+   "English knights",
+   "Spanish knights",
+   "Catholic painters"
+  ],
+  "Peter_Paul_Rubens"
+ ],
+ [
+  "Georg Wilhelm Friedrich Hegel",
+  "Ideas",
+  "philosopher",
+  1770,
+  "Stuttgart",
+  "Germany",
+  "Europe",
+  [
+   "Pantheists",
+   "German Lutherans",
+   "German idealists"
+  ],
+  "Georg_Wilhelm_Friedrich_Hegel"
+ ],
+ [
+  "Leif Erikson",
+  "Exploration",
+  "explorer",
+  970,
+  "Icelandic Commonwealth",
+  "Iceland",
+  "Europe",
+  [
+   "Viking explorers",
+   "Icelandic sailors",
+   "Explorers of Canada"
+  ],
+  "Leif_Erikson"
+ ],
+ [
+  "Richard Wagner",
+  "Music",
+  "composer",
+  1813,
+  "Leipzig",
+  "Germany",
+  "Europe",
+  [
+   "Choral composers",
+   "Lieder composers",
+   "German nationalism"
+  ],
+  "Richard_Wagner"
+ ],
+ [
+  "Karl Benz",
+  "Science",
+  "inventor",
+  1844,
+  "Mühlburg",
+  "Germany",
+  "Europe",
+  [],
+  "Karl_Benz"
+ ],
+ [
+  "Richard III of England",
+  "Public life",
+  "politician",
+  1452,
+  "Fotheringhay Castle",
+  "United Kingdom",
+  "Europe",
+  [
+   "House of York",
+   "Lords of Glamorgan"
+  ],
+  "Richard_III_of_England"
+ ],
+ [
+  "Virgil",
+  "Literature",
+  "writer",
+  -70,
+  "Virgilio, Lombardy",
+  "Italy",
+  "Europe",
+  [
+   "Epic poets",
+   "Bucolic poets"
+  ],
+  "Virgil"
+ ],
+ [
+  "Nicholas II of Russia",
+  "Public life",
+  "politician",
+  1868,
+  "Alexander Palace",
+  "Russia",
+  "Europe",
+  [],
+  "Nicholas_II_of_Russia"
+ ],
+ [
+  "John Locke",
+  "Ideas",
+  "philosopher",
+  1632,
+  "Wrington",
+  "United Kingdom",
+  "Europe",
+  [
+   "Empiricists",
+   "Epistemologists"
+  ],
+  "John_Locke"
+ ],
+ [
+  "Pelé",
+  "Sport",
+  "soccer player",
+  1940,
+  "Três Corações",
+  "Brazil",
+  "South America",
+  [],
+  "Pelé"
+ ],
+ [
+  "Henry Kissinger",
+  "Public life",
+  "politician",
+  1923,
+  "Fürth",
+  "Germany",
+  "Europe",
+  [
+   "Theranos people",
+   "Atlantic Council"
+  ],
+  "Henry_Kissinger"
+ ],
+ [
+  "Abraham Lincoln",
+  "Public life",
+  "politician",
+  1809,
+  "Abraham Lincoln Birthplace National Historical Park",
+  "United States",
+  "North America",
+  [
+   "Illinois lawyers",
+   "American surveyors",
+   "Illinois Republicans"
+  ],
+  "Abraham_Lincoln"
+ ],
+ [
+  "Molière",
+  "Literature",
+  "writer",
+  1622,
+  "Paris",
+  "France",
+  "Europe",
+  [],
+  "Molière"
+ ],
+ [
+  "James K. Polk",
+  "Public life",
+  "politician",
+  1795,
+  "Pineville, North Carolina",
+  "United States",
+  "North America",
+  [
+   "Tennessee lawyers",
+   "Second Party System",
+   "American nationalists"
+  ],
+  "James_K._Polk"
+ ],
+ [
+  "William III of England",
+  "Public life",
+  "politician",
+  1650,
+  "Binnenhof",
+  "Netherlands",
+  "Europe",
+  [
+   "Lords of Breda",
+   "Dutch Anglicans",
+   "Counts of Nassau"
+  ],
+  "William_III_of_England"
+ ],
+ [
+  "James II of England",
+  "Public life",
+  "politician",
+  1633,
+  "St James's Palace",
+  "United Kingdom",
+  "Europe",
+  [
+   "Dukes of York",
+   "Sons of kings",
+   "Exiled royalty"
+  ],
+  "James_II_of_England"
+ ],
+ [
+  "Pompey",
+  "Public life",
+  "politician",
+  -106,
+  "Roman Italy",
+  "Italy",
+  "Europe",
+  [
+   "Julius Caesar",
+   "Pompeii (Romans)",
+   "First Triumvirate"
+  ],
+  "Pompey"
+ ],
+ [
+  "Darius the Great",
+  "Public life",
+  "politician",
+  -550,
+  "Caucasus",
+  "Georgia",
+  "Asia",
+  [
+   "City founders",
+   "Ezra–Nehemiah"
+  ],
+  "Darius_the_Great"
+ ],
+ [
+  "Steven Spielberg",
+  "Screen",
+  "film director",
+  1946,
+  "Cincinnati",
+  "United States",
+  "North America",
+  [
+   "BAFTA fellows",
+   "Film theorists",
+   "Jews from Ohio"
+  ],
+  "Steven_Spielberg"
+ ],
+ [
+  "Leonhard Euler",
+  "Science",
+  "mathematician",
+  1707,
+  "Basel",
+  "Switzerland",
+  "Europe",
+  [
+   "Latin squares",
+   "Number theorists",
+   "Fluid dynamicists"
+  ],
+  "Leonhard_Euler"
+ ],
+ [
+  "Kim Jong-il",
+  "Public life",
+  "politician",
+  1941,
+  "Vyatskoye, Khabarovsk Krai",
+  "Russia",
+  "Europe",
+  [],
+  "Kim_Jong-il"
+ ],
+ [
+  "Arthur Schopenhauer",
+  "Ideas",
+  "philosopher",
+  1788,
+  "Gdańsk",
+  "Poland",
+  "Europe",
+  [
+   "Anti-natalists",
+   "German atheists",
+   "German ethicists"
+  ],
+  "Arthur_Schopenhauer"
+ ],
+ [
+  "Charles V, Holy Roman Emperor",
+  "Public life",
+  "politician",
+  1500,
+  "Prinsenhof (Ghent)",
+  "Belgium",
+  "Europe",
+  [
+   "Sons of kings",
+   "Counts of Malta"
+  ],
+  "Charles_V,_Holy_Roman_Emperor"
+ ],
+ [
+  "Montesquieu",
+  "Ideas",
+  "philosopher",
+  1689,
+  "Château de la Brède",
+  "France",
+  "Europe",
+  [
+   "French barons",
+   "French Freemasons",
+   "French monarchists"
+  ],
+  "Montesquieu"
+ ],
+ [
+  "Attila",
+  "Public life",
+  "politician",
+  406,
+  "Caucasus",
+  "Georgia",
+  "Asia",
+  [
+   "Attilid dynasty",
+   "5th-century Hunnic kings",
+   "5th-century monarchs in Europe"
+  ],
+  "Attila"
+ ],
+ [
+  "Osman I",
+  "Public life",
+  "politician",
+  1254,
+  "Söğüt",
+  "Türkiye",
+  "Asia",
+  [
+   "Age controversies",
+   "Founding monarchs in Asia"
+  ],
+  "Osman_I"
+ ],
+ [
+  "Maximilien Robespierre",
+  "Public life",
+  "politician",
+  1758,
+  "Arras",
+  "France",
+  "Europe",
+  [
+   "Jacobins",
+   "French deists"
+  ],
+  "Maximilien_Robespierre"
+ ],
+ [
+  "Igor Stravinsky",
+  "Music",
+  "composer",
+  1882,
+  "Lomonosov, Russia",
+  "Russia",
+  "Europe",
+  [
+   "Ragtime composers",
+   "Composers for piano",
+   "Modernist composers"
+  ],
+  "Igor_Stravinsky"
+ ],
+ [
+  "Gustav Mahler",
+  "Music",
+  "composer",
+  1860,
+  "Kaliště (Pelhřimov District)",
+  "Czechia",
+  "Europe",
+  [
+   "Czech agnostics",
+   "Jewish agnostics",
+   "Lieder composers"
+  ],
+  "Gustav_Mahler"
+ ],
+ [
+  "Jean-Paul Sartre",
+  "Literature",
+  "writer",
+  1905,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Existentialists",
+   "French Marxists"
+  ],
+  "Jean-Paul_Sartre"
+ ],
+ [
+  "Yuri Gagarin",
+  "Exploration",
+  "astronaut",
+  1934,
+  "Klushino",
+  "Russia",
+  "Europe",
+  [
+   "Russian aviators",
+   "Soviet cosmonauts"
+  ],
+  "Yuri_Gagarin"
+ ],
+ [
+  "Hafez al-Assad",
+  "Public life",
+  "politician",
+  1930,
+  "Latakia",
+  "Syria",
+  "Asia",
+  [
+   "Torturers",
+   "Syrian Alawites",
+   "Totalitarianism"
+  ],
+  "Hafez_al-Assad"
+ ],
+ [
+  "Wilhelm Röntgen",
+  "Science",
+  "physicist",
+  1845,
+  "Remscheid",
+  "Germany",
+  "Europe",
+  [],
+  "Wilhelm_Röntgen"
+ ],
+ [
+  "Giuseppe Garibaldi",
+  "Public life",
+  "politician",
+  1807,
+  "Nice",
+  "France",
+  "Europe",
+  [
+   "Italian deists",
+   "Italian sailors"
+  ],
+  "Giuseppe_Garibaldi"
+ ],
+ [
+  "Ptolemy",
+  "Science",
+  "astronomer",
+  100,
+  "Ptolemais Hermiou",
+  "Egypt",
+  "Africa",
+  [
+   "1st-century Romans",
+   "2nd-century Romans"
+  ],
+  "Ptolemy"
+ ],
+ [
+  "Francis II, Holy Roman Emperor",
+  "Public life",
+  "politician",
+  1768,
+  "Florence",
+  "Italy",
+  "Europe",
+  [
+   "Kings of Italy",
+   "Tuscan nobility",
+   "Kings of Croatia"
+  ],
+  "Francis_II,_Holy_Roman_Emperor"
+ ],
+ [
+  "Henry VI of England",
+  "Public life",
+  "politician",
+  1421,
+  "Windsor Castle",
+  "United Kingdom",
+  "Europe",
+  [
+   "Sons of kings",
+   "House of Valois",
+   "House of Lancaster"
+  ],
+  "Henry_VI_of_England"
+ ],
+ [
+  "Diego Velázquez",
+  "Visual arts",
+  "painter",
+  1599,
+  "Seville",
+  "Spain",
+  "Europe",
+  [],
+  "Diego_Velázquez"
+ ],
+ [
+  "Louis XV of France",
+  "Public life",
+  "politician",
+  1710,
+  "Palace of Versailles",
+  "France",
+  "Europe",
+  [],
+  "Louis_XV_of_France"
+ ],
+ [
+  "Antoni Gaudí",
+  "Visual arts",
+  "architect",
+  1852,
+  "Reus",
+  "Spain",
+  "Europe",
+  [],
+  "Antoni_Gaudí"
+ ],
+ [
+  "William IV of the United Kingdom",
+  "Public life",
+  "politician",
+  1765,
+  "Buckingham Palace",
+  "United Kingdom",
+  "Europe",
+  [],
+  "William_IV_of_the_United_Kingdom"
+ ],
+ [
+  "Edward IV of England",
+  "Public life",
+  "politician",
+  1442,
+  "Rouen",
+  "France",
+  "Europe",
+  [],
+  "Edward_IV_of_England"
+ ],
+ [
+  "Cyrus the Great",
+  "Public life",
+  "politician",
+  -600,
+  "Anshan (Persia)",
+  "Iran",
+  "Asia",
+  [
+   "City founders",
+   "Babylonian captivity"
+  ],
+  "Cyrus_the_Great"
+ ],
+ [
+  "Muhammad Ali Jinnah",
+  "Public life",
+  "politician",
+  1876,
+  "Karachi",
+  "Pakistan",
+  "Asia",
+  [
+   "Khoja Ismailis",
+   "Muhajir people",
+   "Partition of India"
+  ],
+  "Muhammad_Ali_Jinnah"
+ ],
+ [
+  "Ovid",
+  "Literature",
+  "writer",
+  -43,
+  "Sulmona",
+  "Italy",
+  "Europe",
+  [
+   "Epic poets",
+   "Elegiac poets"
+  ],
+  "Ovid"
+ ],
+ [
+  "Democritus",
+  "Ideas",
+  "philosopher",
+  -460,
+  "Abdera, Thrace",
+  "Greece",
+  "Europe",
+  [
+   "Presocratic philosophers",
+   "Ancient Greek metaphysicians"
+  ],
+  "Democritus"
+ ],
+ [
+  "Le Corbusier",
+  "Visual arts",
+  "architect",
+  1887,
+  "La Chaux-de-Fonds",
+  "Switzerland",
+  "Europe",
+  [
+   "Purism",
+   "Swiss atheists",
+   "Olivetti people"
+  ],
+  "Le_Corbusier"
+ ],
+ [
+  "Elon Musk",
+  "Science",
+  "inventor",
+  1971,
+  "Pretoria",
+  "South Africa",
+  "Africa",
+  [],
+  "Elon_Musk"
+ ],
+ [
+  "Seneca the Younger",
+  "Ideas",
+  "philosopher",
+  -4,
+  "Córdoba, Spain",
+  "Spain",
+  "Europe",
+  [
+   "Ethicists"
+  ],
+  "Seneca_the_Younger"
+ ],
+ [
+  "Hesiod",
+  "Literature",
+  "writer",
+  -800,
+  "Cyme (Aeolis)",
+  "Türkiye",
+  "Asia",
+  [
+   "Ancient Boeotian poets",
+   "8th-century BC Greek poets",
+   "8th-century BC philosophers"
+  ],
+  "Hesiod"
+ ],
+ [
+  "Omar Khayyam",
+  "Science",
+  "mathematician",
+  1048,
+  "Nishapur",
+  "Iran",
+  "Asia",
+  [
+   "Algebraists",
+   "Iranian atheists",
+   "Persian physicists"
+  ],
+  "Omar_Khayyam"
+ ],
+ [
+  "Epicurus",
+  "Ideas",
+  "philosopher",
+  -341,
+  "Samos",
+  "Greece",
+  "Europe",
+  [
+   "Empiricists",
+   "Materialists",
+   "Ancient Samians"
+  ],
+  "Epicurus"
+ ],
+ [
+  "Ho Chi Minh",
+  "Public life",
+  "politician",
+  1890,
+  "Kim Liên, Nghệ An",
+  "Vietnam",
+  "Asia",
+  [
+   "Pastry chefs",
+   "North Vietnam",
+   "Age controversies"
+  ],
+  "Ho_Chi_Minh"
+ ],
+ [
+  "Rumi",
+  "Literature",
+  "writer",
+  1207,
+  "Balkh",
+  "Afghanistan",
+  "Asia",
+  [],
+  "Rumi"
+ ],
+ [
+  "Hannibal",
+  "Public life",
+  "politician",
+  -247,
+  "Carthage",
+  "Tunisia",
+  "Africa",
+  [
+   "Military marching"
+  ],
+  "Hannibal"
+ ],
+ [
+  "Petrarch",
+  "Literature",
+  "writer",
+  1304,
+  "Arezzo",
+  "Italy",
+  "Europe",
+  [
+   "Sonneteers",
+   "Rhetoricians",
+   "Proto-Protestants"
+  ],
+  "Petrarch"
+ ],
+ [
+  "Grace Kelly",
+  "Screen",
+  "actor",
+  1929,
+  "Philadelphia",
+  "United States",
+  "North America",
+  [
+   "Princesses of Monaco",
+   "20th-century nobility",
+   "Irish-American history"
+  ],
+  "Grace_Kelly"
+ ],
+ [
+  "Solon",
+  "Public life",
+  "politician",
+  -638,
+  "Athens",
+  "Greece",
+  "Europe",
+  [
+   "Greek exiles",
+   "Archaic Athens",
+   "Family of Plato"
+  ],
+  "Solon"
+ ],
+ [
+  "Khufu",
+  "Visual arts",
+  "architect",
+  -2700,
+  "Cairo",
+  "Egypt",
+  "Africa",
+  [
+   "26th-century BC pharaohs"
+  ],
+  "Khufu"
+ ],
+ [
+  "George IV of the United Kingdom",
+  "Public life",
+  "politician",
+  1762,
+  "St James's Palace",
+  "United Kingdom",
+  "Europe",
+  [],
+  "George_IV_of_the_United_Kingdom"
+ ],
+ [
+  "Amerigo Vespucci",
+  "Exploration",
+  "explorer",
+  1454,
+  "Republic of Florence",
+  "Italy",
+  "Europe",
+  [
+   "Italian slave owners",
+   "Italian Roman Catholics",
+   "Italian maritime navigators"
+  ],
+  "Amerigo_Vespucci"
+ ],
+ [
+  "Richard I of England",
+  "Public life",
+  "politician",
+  1157,
+  "Beaumont Palace",
+  "United Kingdom",
+  "Europe",
+  [
+   "Saladin",
+   "Rebel princes"
+  ],
+  "Richard_I_of_England"
+ ],
+ [
+  "Josip Broz Tito",
+  "Public life",
+  "politician",
+  1892,
+  "Kumrovec",
+  "Croatia",
+  "Europe",
+  [
+   "Marshals",
+   "Old Bolsheviks",
+   "Croatian Marxists"
+  ],
+  "Josip_Broz_Tito"
+ ],
+ [
+  "Malcolm X",
+  "Public life",
+  "social activist",
+  1925,
+  "Omaha, Nebraska",
+  "United States",
+  "North America",
+  [
+   "Muslim writers",
+   "American founders",
+   "Muslim socialists"
+  ],
+  "Malcolm_X"
+ ],
+ [
+  "Honoré de Balzac",
+  "Literature",
+  "writer",
+  1799,
+  "Tours",
+  "France",
+  "Europe",
+  [],
+  "Honoré_de_Balzac"
+ ],
+ [
+  "Pericles",
+  "Public life",
+  "politician",
+  -494,
+  "Athens",
+  "Greece",
+  "Europe",
+  [
+   "Culture of Greece",
+   "Athenian democracy"
+  ],
+  "Pericles"
+ ],
+ [
+  "Ronald Reagan",
+  "Public life",
+  "politician",
+  1911,
+  "Tampico, Illinois",
+  "United States",
+  "North America",
+  [
+   "People of the Cold War",
+   "Chicago Cubs announcers",
+   "General Electric people"
+  ],
+  "Ronald_Reagan"
+ ],
+ [
+  "Aesop",
+  "Literature",
+  "writer",
+  -620,
+  "Mesembria",
+  "Bulgaria",
+  "Europe",
+  [
+   "Fabulists",
+   "Storytellers",
+   "Ancient Samians"
+  ],
+  "Aesop"
+ ],
+ [
+  "Queen Victoria",
+  "Public life",
+  "politician",
+  1819,
+  "Kensington Palace",
+  "United Kingdom",
+  "Europe",
+  [
+   "House of Hanover",
+   "Indian empresses",
+   "Hanoverian princesses"
+  ],
+  "Queen_Victoria"
+ ],
+ [
+  "Mary II of England",
+  "Public life",
+  "politician",
+  1662,
+  "St James's Palace",
+  "United Kingdom",
+  "Europe",
+  [],
+  "Mary_II_of_England"
+ ],
+ [
+  "Geta",
+  "Public life",
+  "politician",
+  189,
+  "Rome",
+  "Italy",
+  "Europe",
+  [
+   "Roman pharaohs",
+   "Emesene dynasty"
+  ],
+  "Geta_(emperor)"
+ ],
+ [
+  "Bruce Lee",
+  "Screen",
+  "actor",
+  1940,
+  "San Francisco",
+  "United States",
+  "North America",
+  [
+   "Ho family",
+   "Green Hornet",
+   "Cantonese people"
+  ],
+  "Bruce_Lee"
+ ],
+ [
+  "Caracalla",
+  "Public life",
+  "politician",
+  188,
+  "Lugdunum",
+  "France",
+  "Europe",
+  [
+   "Fratricides"
+  ],
+  "Caracalla"
+ ],
+ [
+  "Eleanor Roosevelt",
+  "Public life",
+  "social activist",
+  1884,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "Delano family",
+   "Bulloch family",
+   "Schuyler family"
+  ],
+  "Eleanor_Roosevelt"
+ ],
+ [
+  "Averroes",
+  "Ideas",
+  "philosopher",
+  1126,
+  "Córdoba, Spain",
+  "Spain",
+  "Europe",
+  [
+   "Logicians",
+   "Epistemologists"
+  ],
+  "Averroes"
+ ],
+ [
+  "Antoine Lavoisier",
+  "Science",
+  "chemist",
+  1743,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "French biologists",
+   "Executed scientists"
+  ],
+  "Antoine_Lavoisier"
+ ],
+ [
+  "George Washington",
+  "Public life",
+  "politician",
+  1732,
+  "George Washington Birthplace National Monument",
+  "United States",
+  "North America",
+  [
+   "Spymasters",
+   "Commanders in chief",
+   "Farmers from Virginia"
+  ],
+  "George_Washington"
+ ],
+ [
+  "Pierre-Auguste Renoir",
+  "Visual arts",
+  "painter",
+  1841,
+  "Limoges",
+  "France",
+  "Europe",
+  [
+   "People of Montmartre"
+  ],
+  "Pierre-Auguste_Renoir"
+ ],
+ [
+  "John F. Kennedy",
+  "Public life",
+  "politician",
+  1917,
+  "Brookline, Massachusetts",
+  "United States",
+  "North America",
+  [
+   "Bouvier family",
+   "Space advocates",
+   "American founders"
+  ],
+  "John_F._Kennedy"
+ ],
+ [
+  "Joe Biden",
+  "Public life",
+  "politician",
+  1942,
+  "Scranton, Pennsylvania",
+  "United States",
+  "North America",
+  [
+   "Delaware lawyers",
+   "Public defenders",
+   "Delaware Democrats"
+  ],
+  "Joe_Biden"
+ ],
+ [
+  "Al-Ghazali",
+  "Ideas",
+  "philosopher",
+  1058,
+  "Tus, Iran",
+  "Iran",
+  "Asia",
+  [],
+  "Al-Ghazali"
+ ],
+ [
+  "Giovanni Boccaccio",
+  "Literature",
+  "writer",
+  1313,
+  "Certaldo",
+  "Italy",
+  "Europe",
+  [
+   "14th-century Italian poets"
+  ],
+  "Giovanni_Boccaccio"
+ ],
+ [
+  "Neil Armstrong",
+  "Exploration",
+  "astronaut",
+  1930,
+  "Wapakoneta, Ohio",
+  "United States",
+  "North America",
+  [
+   "Apollo 11",
+   "X-15 program"
+  ],
+  "Neil_Armstrong"
+ ],
+ [
+  "Julian",
+  "Public life",
+  "politician",
+  331,
+  "Constantinople",
+  "Türkiye",
+  "Asia",
+  [
+   "Neoplatonists"
+  ],
+  "Julian_(emperor)"
+ ],
+ [
+  "Saddam Hussein",
+  "Public life",
+  "politician",
+  1937,
+  "Al-Awja",
+  "Iraq",
+  "Asia",
+  [
+   "Tulfah family",
+   "Ba'athist Iraq",
+   "Muslim socialists"
+  ],
+  "Saddam_Hussein"
+ ],
+ [
+  "Akhenaten",
+  "Public life",
+  "politician",
+  -1400,
+  "Thebes, Egypt",
+  "Egypt",
+  "Africa",
+  [
+   "City founders"
+  ],
+  "Akhenaten"
+ ],
+ [
+  "Franklin D. Roosevelt",
+  "Public life",
+  "politician",
+  1882,
+  "Hyde Park, New York",
+  "United States",
+  "North America",
+  [
+   "New Deal",
+   "Delano family",
+   "Groton School alumni"
+  ],
+  "Franklin_D._Roosevelt"
+ ],
+ [
+  "Edward V of England",
+  "Public life",
+  "politician",
+  1470,
+  "Westminster",
+  "United Kingdom",
+  "Europe",
+  [],
+  "Edward_V_of_England"
+ ],
+ [
+  "Fidel Castro",
+  "Public life",
+  "politician",
+  1926,
+  "Birán",
+  "Cuba",
+  "North America",
+  [
+   "Cuban soldiers",
+   "Cuban guerrillas",
+   "Marxism–Leninism"
+  ],
+  "Fidel_Castro"
+ ],
+ [
+  "Trajan",
+  "Public life",
+  "politician",
+  53,
+  "Italica",
+  "Spain",
+  "Europe",
+  [
+   "Roman legates",
+   "Adult adoptees"
+  ],
+  "Trajan"
+ ],
+ [
+  "Frederick I, Holy Roman Emperor",
+  "Public life",
+  "politician",
+  1122,
+  "Haguenau",
+  "France",
+  "Europe",
+  [],
+  "Frederick_I,_Holy_Roman_Emperor"
+ ],
+ [
+  "Selim II",
+  "Public life",
+  "politician",
+  1524,
+  "Istanbul",
+  "Türkiye",
+  "Asia",
+  [
+   "Ottoman caliphs",
+   "Sons of sultans",
+   "Royalty from Istanbul"
+  ],
+  "Selim_II"
+ ],
+ [
+  "Johannes Brahms",
+  "Music",
+  "composer",
+  1833,
+  "Hamburg",
+  "Germany",
+  "Europe",
+  [
+   "Choral composers",
+   "German agnostics",
+   "German humanists"
+  ],
+  "Johannes_Brahms"
+ ],
+ [
+  "Alain Delon",
+  "Screen",
+  "actor",
+  1935,
+  "Sceaux, Hauts-de-Seine",
+  "France",
+  "Europe",
+  [],
+  "Alain_Delon"
+ ],
+ [
+  "John Forbes Nash Jr.",
+  "Science",
+  "mathematician",
+  1928,
+  "Bluefield, West Virginia",
+  "United States",
+  "North America",
+  [
+   "PDE theorists",
+   "American atheists",
+   "Abel Prize laureates"
+  ],
+  "John_Forbes_Nash_Jr."
+ ],
+ [
+  "Cher",
+  "Music",
+  "singer",
+  1946,
+  "El Centro, California",
+  "United States",
+  "North America",
+  [
+   "Las Vegas shows",
+   "American adoptees",
+   "Music and fashion"
+  ],
+  "Cher"
+ ],
+ [
+  "H. G. Wells",
+  "Literature",
+  "writer",
+  1866,
+  "Bromley",
+  "United Kingdom",
+  "Europe",
+  [
+   "English historians",
+   "English socialists",
+   "English republicans"
+  ],
+  "H._G._Wells"
+ ],
+ [
+  "Thomas Hobbes",
+  "Ideas",
+  "philosopher",
+  1588,
+  "Malmesbury",
+  "United Kingdom",
+  "Europe",
+  [
+   "Empiricists"
+  ],
+  "Thomas_Hobbes"
+ ],
+ [
+  "Madonna",
+  "Music",
+  "musician",
+  1958,
+  "Bay City, Michigan",
+  "United States",
+  "North America",
+  [],
+  "Madonna_(entertainer)"
+ ],
+ [
+  "Giacomo Puccini",
+  "Music",
+  "composer",
+  1858,
+  "Lucca",
+  "Italy",
+  "Europe",
+  [
+   "Musicians from Lucca",
+   "Italian opera composers",
+   "Milan Conservatory alumni"
+  ],
+  "Giacomo_Puccini"
+ ],
+ [
+  "Friedrich Engels",
+  "Ideas",
+  "philosopher",
+  1820,
+  "Barmen",
+  "Germany",
+  "Europe",
+  [
+   "Materialists",
+   "Urban theorists",
+   "Marxist feminists"
+  ],
+  "Friedrich_Engels"
+ ],
+ [
+  "Francisco Franco",
+  "Public life",
+  "politician",
+  1892,
+  "Ferrol, Spain",
+  "Spain",
+  "Europe",
+  [
+   "Generalissimos",
+   "Regents of Spain"
+  ],
+  "Francisco_Franco"
+ ],
+ [
+  "Antonín Dvořák",
+  "Music",
+  "composer",
+  1841,
+  "Nelahozeves",
+  "Czechia",
+  "Europe",
+  [],
+  "Antonín_Dvořák"
+ ],
+ [
+  "Angela Merkel",
+  "Public life",
+  "politician",
+  1954,
+  "Eimsbüttel (quarter)",
+  "Germany",
+  "Europe",
+  [
+   "German Lutherans",
+   "German feminists"
+  ],
+  "Angela_Merkel"
+ ],
+ [
+  "Carl Jung",
+  "Ideas",
+  "psychologist",
+  1875,
+  "Kesswil",
+  "Switzerland",
+  "Europe",
+  [
+   "Pantheists",
+   "Psychodynamics"
+  ],
+  "Carl_Jung"
+ ],
+ [
+  "Nikita Khrushchev",
+  "Public life",
+  "politician",
+  1894,
+  "Kalinovka, Khomutovsky District, Kursk Oblast",
+  "Russia",
+  "Europe",
+  [
+   "Bolsheviks",
+   "De-Stalinization",
+   "Russian atheists"
+  ],
+  "Nikita_Khrushchev"
+ ],
+ [
+  "Hernán Cortés",
+  "Exploration",
+  "explorer",
+  1485,
+  "Medellín, Spain",
+  "Spain",
+  "Europe",
+  [],
+  "Hernán_Cortés"
+ ],
+ [
+  "Khalil Gibran",
+  "Literature",
+  "writer",
+  1883,
+  "Bsharri",
+  "Lebanon",
+  "Asia",
+  [],
+  "Khalil_Gibran"
+ ],
+ [
+  "Edmond Halley",
+  "Science",
+  "astronomer",
+  1656,
+  "Haggerston",
+  "United Kingdom",
+  "Europe",
+  [
+   "Astronomers Royal",
+   "English inventors",
+   "English physicists"
+  ],
+  "Edmond_Halley"
+ ],
+ [
+  "Muammar Gaddafi",
+  "Public life",
+  "politician",
+  1942,
+  "Qasr Abu Hadi",
+  "Libya",
+  "Africa",
+  [
+   "Libyan colonels",
+   "Libyan Islamists"
+  ],
+  "Muammar_Gaddafi"
+ ],
+ [
+  "Harald V of Norway",
+  "Public life",
+  "politician",
+  1937,
+  "Skaugum",
+  "Norway",
+  "Europe",
+  [],
+  "Harald_V_of_Norway"
+ ],
+ [
+  "Auguste Comte",
+  "Ideas",
+  "philosopher",
+  1798,
+  "Montpellier",
+  "France",
+  "Europe",
+  [
+   "Positivists",
+   "Materialists",
+   "Utilitarians"
+  ],
+  "Auguste_Comte"
+ ],
+ [
+  "Martin Scorsese",
+  "Screen",
+  "film director",
+  1942,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "BAFTA fellows",
+   "Film theorists",
+   "Rossellini family"
+  ],
+  "Martin_Scorsese"
+ ],
+ [
+  "Jean-Auguste-Dominique Ingres",
+  "Visual arts",
+  "painter",
+  1780,
+  "Montauban",
+  "France",
+  "Europe",
+  [
+   "Academic art"
+  ],
+  "Jean-Auguste-Dominique_Ingres"
+ ],
+ [
+  "Hans Christian Ørsted",
+  "Science",
+  "physicist",
+  1777,
+  "Rudkøbing",
+  "Denmark",
+  "Europe",
+  [],
+  "Hans_Christian_Ørsted"
+ ],
+ [
+  "Leonid Brezhnev",
+  "Public life",
+  "politician",
+  1906,
+  "Yekaterinoslav Governorate",
+  "Ukraine",
+  "Europe",
+  [
+   "Mayors of Dnipro",
+   "Soviet engineers"
+  ],
+  "Leonid_Brezhnev"
+ ],
+ [
+  "Nebuchadnezzar II",
+  "Public life",
+  "politician",
+  -630,
+  "Uruk",
+  "Iraq",
+  "Asia",
+  [
+   "Babylonian captivity",
+   "Neo-Babylonian kings",
+   "Book of Daniel people"
+  ],
+  "Nebuchadnezzar_II"
+ ],
+ [
+  "Alessandro Volta",
+  "Science",
+  "physicist",
+  1745,
+  "Como",
+  "Italy",
+  "Europe",
+  [
+   "Battery inventors",
+   "Independent scientists"
+  ],
+  "Alessandro_Volta"
+ ],
+ [
+  "Rosa Luxemburg",
+  "Public life",
+  "social activist",
+  1871,
+  "Zamość",
+  "Poland",
+  "Europe",
+  [
+   "Women Marxists",
+   "Left communists"
+  ],
+  "Rosa_Luxemburg"
+ ],
+ [
+  "Basil II",
+  "Public life",
+  "politician",
+  958,
+  "Constantinople",
+  "Türkiye",
+  "Asia",
+  [
+   "Macedonian dynasty",
+   "Medieval child monarchs"
+  ],
+  "Basil_II"
+ ],
+ [
+  "Brutus the Younger",
+  "Public life",
+  "politician",
+  -85,
+  "Rome",
+  "Italy",
+  "Europe",
+  [],
+  "Brutus_the_Younger"
+ ],
+ [
+  "Nicolae Ceaușescu",
+  "Public life",
+  "politician",
+  1918,
+  "Scornicești",
+  "Romania",
+  "Europe",
+  [],
+  "Nicolae_Ceaușescu"
+ ],
+ [
+  "Bernhard Riemann",
+  "Science",
+  "mathematician",
+  1826,
+  "Jameln",
+  "Germany",
+  "Europe",
+  [
+   "German Lutherans",
+   "Differential geometers",
+   "University of Göttingen alumni"
+  ],
+  "Bernhard_Riemann"
+ ],
+ [
+  "Anne Frank",
+  "Literature",
+  "writer",
+  1929,
+  "Frankfurt",
+  "Germany",
+  "Europe",
+  [
+   "Dutch Jews",
+   "Child writers",
+   "Dutch children"
+  ],
+  "Anne_Frank"
+ ],
+ [
+  "Sigismund, Holy Roman Emperor",
+  "Public life",
+  "politician",
+  1368,
+  "Free Imperial City of Nuremberg",
+  "Germany",
+  "Europe",
+  [
+   "Kings of Croatia",
+   "Kings of Hungary",
+   "Jure uxoris kings"
+  ],
+  "Sigismund,_Holy_Roman_Emperor"
+ ],
+ [
+  "Coco Chanel",
+  "Visual arts",
+  "fashion designer",
+  1883,
+  "Saumur",
+  "France",
+  "Europe",
+  [
+   "Flappers",
+   "Anti-Marxism",
+   "Shoe designers"
+  ],
+  "Coco_Chanel"
+ ],
+ [
+  "Hirohito",
+  "Public life",
+  "politician",
+  1901,
+  "Tōgū Palace",
+  "Japan",
+  "Asia",
+  [
+   "Shōwa period",
+   "Regents of Japan"
+  ],
+  "Hirohito"
+ ],
+ [
+  "Mary I of England",
+  "Public life",
+  "politician",
+  1516,
+  "Palace of Placentia",
+  "United Kingdom",
+  "Europe",
+  [
+   "House of Tudor",
+   "Spanish princesses"
+  ],
+  "Mary_I_of_England"
+ ],
+ [
+  "Louis XIII of France",
+  "Public life",
+  "politician",
+  1601,
+  "Palace of Fontainebleau",
+  "France",
+  "Europe",
+  [],
+  "Louis_XIII_of_France"
+ ],
+ [
+  "Paul Gauguin",
+  "Visual arts",
+  "painter",
+  1848,
+  "French Second Republic",
+  "France",
+  "Europe",
+  [
+   "Fauvism",
+   "French sailors",
+   "Artists from Paris"
+  ],
+  "Paul_Gauguin"
+ ],
+ [
+  "Matsuo Bashō",
+  "Literature",
+  "writer",
+  1644,
+  "Kyoto",
+  "Japan",
+  "Asia",
+  [],
+  "Matsuo_Bashō"
+ ],
+ [
+  "Selim I",
+  "Public life",
+  "politician",
+  1470,
+  "Amasya",
+  "Türkiye",
+  "Asia",
+  [
+   "Fratricides",
+   "Turkish poets",
+   "Ottoman caliphs"
+  ],
+  "Selim_I"
+ ],
+ [
+  "Ferdinand Marcos",
+  "Public life",
+  "politician",
+  1917,
+  "Sarrat",
+  "Philippines",
+  "Asia",
+  [
+   "Thieves",
+   "Ilocano people",
+   "Filipino exiles"
+  ],
+  "Ferdinand_Marcos"
+ ],
+ [
+  "Ashoka",
+  "Public life",
+  "politician",
+  -304,
+  "Pataliputra",
+  "India",
+  "Asia",
+  [
+   "Ancient India",
+   "Indian monarchs",
+   "Indian warriors"
+  ],
+  "Ashoka"
+ ],
+ [
+  "Ibn Battuta",
+  "Exploration",
+  "explorer",
+  1304,
+  "Tangier",
+  "Morocco",
+  "Africa",
+  [
+   "Qadis",
+   "Delhi Sultanate"
+  ],
+  "Ibn_Battuta"
+ ],
+ [
+  "Napoleon III",
+  "Public life",
+  "politician",
+  1808,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Sons of kings",
+   "Exiled royalty"
+  ],
+  "Napoleon_III"
+ ],
+ [
+  "Giotto",
+  "Visual arts",
+  "painter",
+  1267,
+  "Florence",
+  "Italy",
+  "Europe",
+  [
+   "Fresco painters",
+   "Gothic painters",
+   "Catholic painters"
+  ],
+  "Giotto"
+ ],
+ [
+  "Roald Amundsen",
+  "Exploration",
+  "explorer",
+  1872,
+  "Borge, Østfold",
+  "Norway",
+  "Europe",
+  [
+   "Missing aviators",
+   "Explorers of Canada"
+  ],
+  "Roald_Amundsen"
+ ],
+ [
+  "Franz Liszt",
+  "Music",
+  "musician",
+  1811,
+  "Raiding, Austria",
+  "Austria",
+  "Europe",
+  [
+   "Piano educators",
+   "Lieder composers",
+   "Organ improvisers"
+  ],
+  "Franz_Liszt"
+ ],
+ [
+  "Al Gore",
+  "Public life",
+  "politician",
+  1948,
+  "Washington, D.C.",
+  "United States",
+  "North America",
+  [
+   "Google people",
+   "American bloggers",
+   "Anti-consumerists"
+  ],
+  "Al_Gore"
+ ],
+ [
+  "Otto I, Holy Roman Emperor",
+  "Public life",
+  "politician",
+  912,
+  "Wallhausen, Saxony-Anhalt",
+  "Germany",
+  "Europe",
+  [],
+  "Otto_I,_Holy_Roman_Emperor"
+ ],
+ [
+  "Martin Heidegger",
+  "Ideas",
+  "philosopher",
+  1889,
+  "Meßkirch",
+  "Germany",
+  "Europe",
+  [
+   "Hegel scholars"
+  ],
+  "Martin_Heidegger"
+ ],
+ [
+  "Boris Yeltsin",
+  "Public life",
+  "politician",
+  1931,
+  "Butka, Russia",
+  "Russia",
+  "Europe",
+  [
+   "Perestroika",
+   "Soviet colonels",
+   "Russian amputees"
+  ],
+  "Boris_Yeltsin"
+ ],
+ [
+  "Heinrich Himmler",
+  "Public life",
+  "politician",
+  1900,
+  "Munich",
+  "Germany",
+  "Europe",
+  [],
+  "Heinrich_Himmler"
+ ],
+ [
+  "Hypatia",
+  "Science",
+  "mathematician",
+  350,
+  "Alexandria",
+  "Egypt",
+  "Africa",
+  [
+   "Pagan martyrs",
+   "Women inventors",
+   "Women mathematicians"
+  ],
+  "Hypatia"
+ ],
+ [
+  "Donatello",
+  "Visual arts",
+  "painter",
+  1386,
+  "Republic of Florence",
+  "Italy",
+  "Europe",
+  [
+   "Catholic sculptors",
+   "Pseudonymous sculptors"
+  ],
+  "Donatello"
+ ],
+ [
+  "Tiberius",
+  "Public life",
+  "politician",
+  -42,
+  "Rome",
+  "Italy",
+  "Europe",
+  [
+   "Adult adoptees",
+   "Roman pharaohs"
+  ],
+  "Tiberius"
+ ],
+ [
+  "Harald Hardrada",
+  "Public life",
+  "politician",
+  1015,
+  "Ringerike (traditional district)",
+  "Norway",
+  "Europe",
+  [
+   "City founders"
+  ],
+  "Harald_Hardrada"
+ ],
+ [
+  "George W. Bush",
+  "Public life",
+  "politician",
+  1946,
+  "New Haven, Connecticut",
+  "United States",
+  "North America",
+  [
+   "Schuyler family",
+   "Livingston family",
+   "Texas Republicans"
+  ],
+  "George_W._Bush"
+ ],
+ [
+  "Horace",
+  "Literature",
+  "writer",
+  -65,
+  "Venosa",
+  "Italy",
+  "Europe",
+  [
+   "Iambic poets"
+  ],
+  "Horace"
+ ],
+ [
+  "Philip II of Spain",
+  "Public life",
+  "politician",
+  1527,
+  "Valladolid",
+  "Spain",
+  "Europe",
+  [
+   "Sons of emperors",
+   "Spanish infantes",
+   "Jure uxoris kings"
+  ],
+  "Philip_II_of_Spain"
+ ],
+ [
+  "Hurrem Sultan",
+  "Public life",
+  "politician",
+  1502,
+  "Rohatyn",
+  "Ukraine",
+  "Europe",
+  [],
+  "Hurrem_Sultan"
+ ],
+ [
+  "Hassanal Bolkiah",
+  "Public life",
+  "politician",
+  1946,
+  "Bandar Seri Begawan",
+  "Brunei",
+  "Asia",
+  [
+   "Car collectors",
+   "Bruneian Muslims",
+   "Sultans of Brunei"
+  ],
+  "Hassanal_Bolkiah"
+ ],
+ [
+  "Murad II",
+  "Public life",
+  "politician",
+  1404,
+  "Amasya",
+  "Türkiye",
+  "Asia",
+  [
+   "Sons of sultans",
+   "Muslims of the Crusade of Varna"
+  ],
+  "Murad_II"
+ ],
+ [
+  "Bartolomeu Dias",
+  "Exploration",
+  "explorer",
+  1450,
+  "Kingdom of Portugal",
+  "Portugal",
+  "Europe",
+  [
+   "South African explorers",
+   "Portuguese Roman Catholics",
+   "Maritime history of Portugal"
+  ],
+  "Bartolomeu_Dias"
+ ],
+ [
+  "Louis XVIII of France",
+  "Public life",
+  "politician",
+  1755,
+  "Palace of Versailles",
+  "France",
+  "Europe",
+  [],
+  "Louis_XVIII_of_France"
+ ],
+ [
+  "Sulla",
+  "Public life",
+  "politician",
+  -138,
+  "Rome",
+  "Italy",
+  "Europe",
+  [
+   "2nd-century BC Romans"
+  ],
+  "Sulla"
+ ],
+ [
+  "Claudius",
+  "Public life",
+  "politician",
+  -10,
+  "Lugdunum",
+  "France",
+  "Europe",
+  [
+   "Incest",
+   "Roman pharaohs"
+  ],
+  "Claudius"
+ ],
+ [
+  "Simone de Beauvoir",
+  "Literature",
+  "writer",
+  1908,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Women critics",
+   "Existentialists",
+   "French Marxists"
+  ],
+  "Simone_de_Beauvoir"
+ ],
+ [
+  "Titian",
+  "Visual arts",
+  "painter",
+  1488,
+  "Pieve di Cadore",
+  "Italy",
+  "Europe",
+  [
+   "Catholic painters",
+   "Pseudonymous painters"
+  ],
+  "Titian"
+ ],
+ [
+  "Hokusai",
+  "Visual arts",
+  "artist",
+  1760,
+  "Edo",
+  "Japan",
+  "Asia",
+  [
+   "Color engravers",
+   "Buddhist artists",
+   "Katsukawa school"
+  ],
+  "Hokusai"
+ ],
+ [
+  "Maria Montessori",
+  "Ideas",
+  "philosopher",
+  1870,
+  "Chiaravalle, Marche",
+  "Italy",
+  "Europe",
+  [
+   "Women founders",
+   "Catholic philosophers",
+   "Philosophers of education"
+  ],
+  "Maria_Montessori"
+ ],
+ [
+  "Hadrian",
+  "Public life",
+  "politician",
+  76,
+  "Italica",
+  "Spain",
+  "Europe",
+  [
+   "Ghostwriters",
+   "Roman legates"
+  ],
+  "Hadrian"
+ ],
+ [
+  "Friedrich Schiller",
+  "Literature",
+  "writer",
+  1759,
+  "Marbach am Neckar",
+  "Germany",
+  "Europe",
+  [
+   "Sturm und Drang",
+   "German satirists"
+  ],
+  "Friedrich_Schiller"
+ ],
+ [
+  "Pontius Pilate",
+  "Public life",
+  "politician",
+  -12,
+  "Abruzzo",
+  "Italy",
+  "Europe",
+  [
+   "Ethiopian saints",
+   "Jesus and history"
+  ],
+  "Pontius_Pilate"
+ ],
+ [
+  "Gustav Klimt",
+  "Visual arts",
+  "painter",
+  1862,
+  "Baumgarten, Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Wiener Werkstätte",
+   "Austrian muralists",
+   "Symbolist painters"
+  ],
+  "Gustav_Klimt"
+ ],
+ [
+  "Robert Schumann",
+  "Music",
+  "composer",
+  1810,
+  "Zwickau",
+  "Germany",
+  "Europe",
+  [
+   "Choral composers",
+   "Lieder composers",
+   "Oratorio composers"
+  ],
+  "Robert_Schumann"
+ ],
+ [
+  "Albert A. Michelson",
+  "Science",
+  "physicist",
+  1852,
+  "Strzelno",
+  "Poland",
+  "Europe",
+  [
+   "Jewish agnostics",
+   "American agnostics"
+  ],
+  "Albert_A._Michelson"
+ ],
+ [
+  "Carl XVI Gustaf of Sweden",
+  "Public life",
+  "politician",
+  1946,
+  "Haga Palace",
+  "Sweden",
+  "Europe",
+  [],
+  "Carl_XVI_Gustaf_of_Sweden"
+ ],
+ [
+  "Parmenides",
+  "Ideas",
+  "philosopher",
+  -501,
+  "Velia",
+  "Italy",
+  "Europe",
+  [
+   "Lucanian Greeks",
+   "Eleatic philosophers"
+  ],
+  "Parmenides"
+ ],
+ [
+  "Aristophanes",
+  "Literature",
+  "writer",
+  -448,
+  "Classical Athens",
+  "Greece",
+  "Europe",
+  [
+   "Old Comic poets",
+   "Writers of lost works",
+   "Ancient Greek satirists"
+  ],
+  "Aristophanes"
+ ],
+ [
+  "Søren Kierkegaard",
+  "Ideas",
+  "philosopher",
+  1813,
+  "Copenhagen",
+  "Denmark",
+  "Europe",
+  [],
+  "Søren_Kierkegaard"
+ ],
+ [
+  "Origen",
+  "Ideas",
+  "philosopher",
+  185,
+  "Alexandria",
+  "Egypt",
+  "Africa",
+  [
+   "Church Fathers"
+  ],
+  "Origen"
+ ],
+ [
+  "Thomas Hardy",
+  "Literature",
+  "writer",
+  1840,
+  "Stinsford",
+  "United Kingdom",
+  "Europe",
+  [
+   "Pantheists",
+   "Victorian poets"
+  ],
+  "Thomas_Hardy"
+ ],
+ [
+  "Charles Baudelaire",
+  "Literature",
+  "writer",
+  1821,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Sonneteers",
+   "Symbolist poets"
+  ],
+  "Charles_Baudelaire"
+ ],
+ [
+  "Rodrigo Duterte",
+  "Public life",
+  "politician",
+  1945,
+  "Maasin",
+  "Philippines",
+  "Asia",
+  [
+   "Visayan people",
+   "Mayors of Davao City"
+  ],
+  "Rodrigo_Duterte"
+ ],
+ [
+  "Severus Alexander",
+  "Public life",
+  "politician",
+  208,
+  "Arqa",
+  "Lebanon",
+  "Asia",
+  [
+   "Roman pharaohs",
+   "Emesene dynasty"
+  ],
+  "Severus_Alexander"
+ ],
+ [
+  "Niccolò Paganini",
+  "Music",
+  "musician",
+  1782,
+  "Genoa",
+  "Italy",
+  "Europe",
+  [],
+  "Niccolò_Paganini"
+ ],
+ [
+  "Henry IV of France",
+  "Public life",
+  "politician",
+  1553,
+  "Château de Pau",
+  "France",
+  "Europe",
+  [
+   "Nostradamus",
+   "Sons of kings"
+  ],
+  "Henry_IV_of_France"
+ ],
+ [
+  "Uthman",
+  "Public life",
+  "politician",
+  574,
+  "Hejaz",
+  "Saudi Arabia",
+  "Asia",
+  [
+   "Arab Muslims",
+   "Sahabah martyrs"
+  ],
+  "Uthman"
+ ],
+ [
+  "Prince Henry the Navigator",
+  "Exploration",
+  "explorer",
+  1394,
+  "Porto",
+  "Portugal",
+  "Europe",
+  [
+   "House of Aviz",
+   "Sons of kings",
+   "Dukes of Viseu"
+  ],
+  "Prince_Henry_the_Navigator"
+ ],
+ [
+  "Denis Diderot",
+  "Literature",
+  "writer",
+  1713,
+  "Langres",
+  "France",
+  "Europe",
+  [
+   "French atheists",
+   "French art critics"
+  ],
+  "Denis_Diderot"
+ ],
+ [
+  "André-Marie Ampère",
+  "Science",
+  "physicist",
+  1775,
+  "Lyon",
+  "France",
+  "Europe",
+  [],
+  "André-Marie_Ampère"
+ ],
+ [
+  "Murad III",
+  "Public life",
+  "politician",
+  1546,
+  "Manisa",
+  "Türkiye",
+  "Asia",
+  [
+   "Ottoman caliphs",
+   "Sons of sultans"
+  ],
+  "Murad_III"
+ ],
+ [
+  "Evangelista Torricelli",
+  "Science",
+  "physicist",
+  1608,
+  "Rome",
+  "Italy",
+  "Europe",
+  [
+   "Italian Roman Catholics",
+   "17th-century Italian inventors"
+  ],
+  "Evangelista_Torricelli"
+ ],
+ [
+  "El Greco",
+  "Visual arts",
+  "painter",
+  1541,
+  "Kingdom of Candia",
+  "Greece",
+  "Europe",
+  [
+   "Cretan painters",
+   "Catholic painters",
+   "Mannerist painters"
+  ],
+  "El_Greco"
+ ],
+ [
+  "Jan Hus",
+  "Public life",
+  "social activist",
+  1369,
+  "Husinec (Prachatice District)",
+  "Czechia",
+  "Europe",
+  [
+   "Lutheran saints",
+   "Czech theologians"
+  ],
+  "Jan_Hus"
+ ],
+ [
+  "Émile Zola",
+  "Literature",
+  "writer",
+  1840,
+  "Paris",
+  "France",
+  "Europe",
+  [],
+  "Émile_Zola"
+ ],
+ [
+  "Ahmed I",
+  "Public life",
+  "politician",
+  1590,
+  "Manisa",
+  "Türkiye",
+  "Asia",
+  [
+   "Child monarchs",
+   "Sons of sultans",
+   "Turks from the Ottoman Empire"
+  ],
+  "Ahmed_I"
+ ],
+ [
+  "Al-Farabi",
+  "Ideas",
+  "philosopher",
+  872,
+  "Faryab Province",
+  "Afghanistan",
+  "Asia",
+  [
+   "Idealists",
+   "Logicians"
+  ],
+  "Al-Farabi"
+ ],
+ [
+  "Herod the Great",
+  "Public life",
+  "politician",
+  -73,
+  "Ashkelon",
+  "Israel",
+  "Asia",
+  [
+   "Filicides",
+   "Uxoricides"
+  ],
+  "Herod_the_Great"
+ ],
+ [
+  "Zheng He",
+  "Exploration",
+  "explorer",
+  1387,
+  "Kunming",
+  "China",
+  "Asia",
+  [
+   "Hui people",
+   "Yongle Emperor"
+  ],
+  "Zheng_He"
+ ],
+ [
+  "Silvio Berlusconi",
+  "Public life",
+  "politician",
+  1936,
+  "Milan",
+  "Italy",
+  "Europe",
+  [
+   "Propaganda Due",
+   "AC Milan directors"
+  ],
+  "Silvio_Berlusconi"
+ ],
+ [
+  "Joseph-Louis Lagrange",
+  "Science",
+  "mathematician",
+  1736,
+  "Turin",
+  "Italy",
+  "Europe",
+  [
+   "French agnostics",
+   "French geometers",
+   "Number theorists"
+  ],
+  "Joseph-Louis_Lagrange"
+ ],
+ [
+  "Wassily Kandinsky",
+  "Visual arts",
+  "painter",
+  1866,
+  "Moscow",
+  "Russia",
+  "Europe",
+  [
+   "Gantimurov family",
+   "Artists from Odesa",
+   "Artists from Moscow"
+  ],
+  "Wassily_Kandinsky"
+ ],
+ [
+  "Piet Mondrian",
+  "Visual arts",
+  "painter",
+  1872,
+  "Amersfoort",
+  "Netherlands",
+  "Europe",
+  [
+   "School of Paris",
+   "Dutch Theosophists"
+  ],
+  "Piet_Mondrian"
+ ],
+ [
+  "Lorenzo de' Medici",
+  "Public life",
+  "politician",
+  1449,
+  "Florence",
+  "Italy",
+  "Europe",
+  [
+   "Italian art patrons",
+   "Italian Roman Catholics",
+   "Heads of state of Florence"
+  ],
+  "Lorenzo_de'_Medici"
+ ],
+ [
+  "James Cook",
+  "Exploration",
+  "explorer",
+  1728,
+  "Marton, Middlesbrough",
+  "United Kingdom",
+  "Europe",
+  [
+   "Sea captains",
+   "Maritime writers",
+   "Explorers of Alaska"
+  ],
+  "James_Cook"
+ ],
+ [
+  "Gustave Flaubert",
+  "Literature",
+  "writer",
+  1821,
+  "Rouen",
+  "France",
+  "Europe",
+  [
+   "Anti-natalists",
+   "Bisexual novelists",
+   "Writers from Rouen"
+  ],
+  "Gustave_Flaubert"
+ ],
+ [
+  "Euripides",
+  "Literature",
+  "writer",
+  -480,
+  "Salamis Island",
+  "Greece",
+  "Europe",
+  [
+   "5th-century BC Athenians",
+   "5th-century BC Greek poets",
+   "Ancient Greek tragic poets"
+  ],
+  "Euripides"
+ ],
+ [
+  "Brigitte Bardot",
+  "Screen",
+  "actor",
+  1934,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Sex positivism",
+   "French activists",
+   "MGM Records artists"
+  ],
+  "Brigitte_Bardot"
+ ],
+ [
+  "Li Bai",
+  "Literature",
+  "writer",
+  701,
+  "Jiangyou",
+  "China",
+  "Asia",
+  [
+   "8th-century Chinese poets",
+   "Three Hundred Tang Poems poets"
+  ],
+  "Li_Bai"
+ ],
+ [
+  "Édouard Manet",
+  "Visual arts",
+  "painter",
+  1832,
+  "6th arrondissement of Paris",
+  "France",
+  "Europe",
+  [],
+  "Édouard_Manet"
+ ],
+ [
+  "Octave Mirbeau",
+  "Literature",
+  "writer",
+  1848,
+  "Trévières",
+  "France",
+  "Europe",
+  [
+   "French satirists",
+   "Anarchist writers",
+   "French anarchists"
+  ],
+  "Octave_Mirbeau"
+ ],
+ [
+  "Henri Becquerel",
+  "Science",
+  "physicist",
+  1852,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Radioactivity",
+   "Corps des ponts",
+   "Scientists from Paris"
+  ],
+  "Henri_Becquerel"
+ ],
+ [
+  "Johan Cruyff",
+  "Sport",
+  "soccer player",
+  1947,
+  "Amsterdam",
+  "Netherlands",
+  "Europe",
+  [
+   "La Liga players",
+   "AFC Ajax players"
+  ],
+  "Johan_Cruyff"
+ ],
+ [
+  "Maria Callas",
+  "Music",
+  "singer",
+  1923,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "Greek opera singers",
+   "Singers from Athens",
+   "Greek operatic sopranos"
+  ],
+  "Maria_Callas"
+ ],
+ [
+  "J. J. Thomson",
+  "Science",
+  "physicist",
+  1856,
+  "Cheetham, Manchester",
+  "United Kingdom",
+  "Europe",
+  [
+   "Knights Bachelor",
+   "Second Wranglers",
+   "English Anglicans"
+  ],
+  "J._J._Thomson"
+ ],
+ [
+  "Lucretius",
+  "Ideas",
+  "philosopher",
+  -94,
+  "Pompeii",
+  "Italy",
+  "Europe",
+  [
+   "Epic poets"
+  ],
+  "Lucretius"
+ ],
+ [
+  "Henrik Ibsen",
+  "Literature",
+  "writer",
+  1828,
+  "Skien",
+  "Norway",
+  "Europe",
+  [
+   "Paus family",
+   "The Four Greats",
+   "Modernist theatre"
+  ],
+  "Henrik_Ibsen"
+ ],
+ [
+  "Eugène Delacroix",
+  "Visual arts",
+  "painter",
+  1798,
+  "Saint-Maurice, Val-de-Marne",
+  "France",
+  "Europe",
+  [],
+  "Eugène_Delacroix"
+ ],
+ [
+  "James Prescott Joule",
+  "Science",
+  "physicist",
+  1818,
+  "Salford",
+  "United Kingdom",
+  "Europe",
+  [
+   "English brewers",
+   "Fluid dynamicists"
+  ],
+  "James_Prescott_Joule"
+ ],
+ [
+  "Janis Joplin",
+  "Music",
+  "singer",
+  1943,
+  "Port Arthur, Texas",
+  "United States",
+  "North America",
+  [
+   "Bisexual singers",
+   "LGBTQ women singers",
+   "Bisexual songwriters"
+  ],
+  "Janis_Joplin"
+ ],
+ [
+  "Gioachino Rossini",
+  "Music",
+  "composer",
+  1792,
+  "Pesaro",
+  "Italy",
+  "Europe",
+  [
+   "Composers from Paris",
+   "Composers from Bologna"
+  ],
+  "Gioachino_Rossini"
+ ],
+ [
+  "Anthony Hopkins",
+  "Screen",
+  "actor",
+  1937,
+  "Port Talbot",
+  "United Kingdom",
+  "Europe",
+  [
+   "Cool Cymru",
+   "BAFTA fellows",
+   "Autistic actors"
+  ],
+  "Anthony_Hopkins"
+ ],
+ [
+  "Stendhal",
+  "Literature",
+  "writer",
+  1783,
+  "Grenoble",
+  "France",
+  "Europe",
+  [
+   "French agnostics",
+   "Rossini scholars",
+   "French biographers"
+  ],
+  "Stendhal"
+ ],
+ [
+  "Robert De Niro",
+  "Screen",
+  "actor",
+  1943,
+  "Greenwich Village",
+  "United States",
+  "North America",
+  [
+   "Anti-fracking movement",
+   "Film festival founders"
+  ],
+  "Robert_De_Niro"
+ ],
+ [
+  "Hieronymus Bosch",
+  "Visual arts",
+  "painter",
+  1450,
+  "'s-Hertogenbosch",
+  "Netherlands",
+  "Europe",
+  [
+   "Catholic painters",
+   "Dutch draughtsmen",
+   "Dutch caricaturists"
+  ],
+  "Hieronymus_Bosch"
+ ],
+ [
+  "Rajneesh",
+  "Ideas",
+  "philosopher",
+  1931,
+  "Bhopal State",
+  "India",
+  "Asia",
+  [
+   "Neo-Vedanta",
+   "Car collectors",
+   "Indian atheists"
+  ],
+  "Rajneesh"
+ ],
+ [
+  "Ayn Rand",
+  "Literature",
+  "writer",
+  1905,
+  "Saint Petersburg",
+  "Russia",
+  "Europe",
+  [
+   "MPAPAI members"
+  ],
+  "Ayn_Rand"
+ ],
+ [
+  "Al-Biruni",
+  "Science",
+  "mathematician",
+  973,
+  "Beruniy",
+  "Uzbekistan",
+  "Asia",
+  [
+   "Critics of deism"
+  ],
+  "Al-Biruni"
+ ],
+ [
+  "Aeschylus",
+  "Literature",
+  "writer",
+  -525,
+  "Elefsina",
+  "Greece",
+  "Europe",
+  [
+   "Bird attacks",
+   "Battle of Marathon",
+   "5th-century BC Greek poets"
+  ],
+  "Aeschylus"
+ ],
+ [
+  "Michel de Montaigne",
+  "Ideas",
+  "philosopher",
+  1533,
+  "Château de Montaigne",
+  "France",
+  "Europe",
+  [
+   "French nobility",
+   "French sceptics",
+   "Mayors of Bordeaux"
+  ],
+  "Michel_de_Montaigne"
+ ],
+ [
+  "Edward Victor Appleton",
+  "Science",
+  "physicist",
+  1892,
+  "Bradford",
+  "United Kingdom",
+  "Europe",
+  [
+   "English Freemasons",
+   "English physicists",
+   "Royal Medal winners"
+  ],
+  "Edward_Victor_Appleton"
+ ],
+ [
+  "Bertolt Brecht",
+  "Literature",
+  "writer",
+  1898,
+  "Augsburg",
+  "Germany",
+  "Europe",
+  [
+   "Acting theorists",
+   "East German poets"
+  ],
+  "Bertolt_Brecht"
+ ],
+ [
+  "Sun Tzu",
+  "Ideas",
+  "philosopher",
+  -544,
+  "Qi (state)",
+  "China",
+  "Asia",
+  [
+   "Aphorists",
+   "Taoism in China",
+   "Buddhism in China"
+  ],
+  "Sun_Tzu"
+ ],
+ [
+  "Empedocles",
+  "Ideas",
+  "philosopher",
+  -490,
+  "Sicily",
+  "Italy",
+  "Europe",
+  [
+   "Mount Etna",
+   "Miracle workers",
+   "Sicilian Greeks"
+  ],
+  "Empedocles"
+ ],
+ [
+  "Pieter Bruegel the Elder",
+  "Visual arts",
+  "painter",
+  1525,
+  "Breda",
+  "Netherlands",
+  "Europe",
+  [
+   "Catholic painters",
+   "Artists from Breda",
+   "Dutch genre painters"
+  ],
+  "Pieter_Bruegel_the_Elder"
+ ],
+ [
+  "Franz Beckenbauer",
+  "Sport",
+  "soccer player",
+  1945,
+  "Munich",
+  "Germany",
+  "Europe",
+  [
+   "Honorary consuls",
+   "Bundesliga players"
+  ],
+  "Franz_Beckenbauer"
+ ],
+ [
+  "Gian Lorenzo Bernini",
+  "Visual arts",
+  "architect",
+  1598,
+  "Naples",
+  "Italy",
+  "Europe",
+  [
+   "Catholic sculptors",
+   "Italian caricaturists"
+  ],
+  "Gian_Lorenzo_Bernini"
+ ],
+ [
+  "John Dalton",
+  "Science",
+  "chemist",
+  1766,
+  "Eaglesfield, Cumbria",
+  "United Kingdom",
+  "Europe",
+  [
+   "Color vision",
+   "English Quakers",
+   "British physicists"
+  ],
+  "John_Dalton"
+ ],
+ [
+  "Felix Mendelssohn",
+  "Music",
+  "composer",
+  1809,
+  "Hamburg",
+  "Germany",
+  "Europe",
+  [
+   "Bach musicians",
+   "Choral composers",
+   "Lieder composers"
+  ],
+  "Felix_Mendelssohn"
+ ],
+ [
+  "Plutarch",
+  "Ideas",
+  "philosopher",
+  46,
+  "Chaeronea",
+  "Greece",
+  "Europe",
+  [
+   "Ancient Boeotians",
+   "Middle Platonists",
+   "1st-century Romans"
+  ],
+  "Plutarch"
+ ],
+ [
+  "Anaximander",
+  "Ideas",
+  "philosopher",
+  -610,
+  "Miletus",
+  "Türkiye",
+  "Asia",
+  [
+   "Ancient Milesians",
+   "Natural philosophers",
+   "Ancient Greek physicists"
+  ],
+  "Anaximander"
+ ],
+ [
+  "Joan Baez",
+  "Music",
+  "singer",
+  1941,
+  "Staten Island",
+  "United States",
+  "North America",
+  [
+   "American Quakers",
+   "American sopranos",
+   "American pacifists"
+  ],
+  "Joan_Baez"
+ ],
+ [
+  "Edvard Grieg",
+  "Music",
+  "composer",
+  1843,
+  "Bergen",
+  "Norway",
+  "Europe",
+  [
+   "Hagerup family",
+   "Composers for piano",
+   "Norwegian Unitarians"
+  ],
+  "Edvard_Grieg"
+ ],
+ [
+  "Selma Lagerlöf",
+  "Literature",
+  "writer",
+  1858,
+  "Mårbacka",
+  "Sweden",
+  "Europe",
+  [],
+  "Selma_Lagerlöf"
+ ],
+ [
+  "Tycho Brahe",
+  "Science",
+  "astronomer",
+  1546,
+  "Lund",
+  "Sweden",
+  "Europe",
+  [
+   "Danish printers"
+  ],
+  "Tycho_Brahe"
+ ],
+ [
+  "Pierre de Fermat",
+  "Science",
+  "mathematician",
+  1601,
+  "Beaumont-de-Lomagne",
+  "France",
+  "Europe",
+  [
+   "Occitan people",
+   "French geometers",
+   "History of calculus"
+  ],
+  "Pierre_de_Fermat"
+ ],
+ [
+  "Giovanni Pierluigi da Palestrina",
+  "Music",
+  "composer",
+  1520,
+  "Nice",
+  "France",
+  "Europe",
+  [
+   "Madrigal composers",
+   "Counter-Reformation",
+   "Roman school composers"
+  ],
+  "Giovanni_Pierluigi_da_Palestrina"
+ ],
+ [
+  "Hayao Miyazaki",
+  "Screen",
+  "film director",
+  1941,
+  "Tokyo Prefecture (1868–1943)",
+  "Japan",
+  "Asia",
+  [
+   "Manga artists"
+  ],
+  "Hayao_Miyazaki"
+ ],
+ [
+  "Arnold Schwarzenegger",
+  "Screen",
+  "actor",
+  1947,
+  "Thal, Styria",
+  "Austria",
+  "Europe",
+  [
+   "Kennedy family",
+   "Shriver family",
+   "Austrian soldiers"
+  ],
+  "Arnold_Schwarzenegger"
+ ],
+ [
+  "Marlene Dietrich",
+  "Screen",
+  "actor",
+  1901,
+  "Berlin",
+  "Germany",
+  "Europe",
+  [
+   "Torch singers",
+   "German atheists",
+   "Bisexual singers"
+  ],
+  "Marlene_Dietrich"
+ ],
+ [
+  "Guglielmo Marconi",
+  "Science",
+  "inventor",
+  1874,
+  "Bologna",
+  "Italy",
+  "Europe",
+  [
+   "Radio pioneers",
+   "History of radio",
+   "Italian fascists"
+  ],
+  "Guglielmo_Marconi"
+ ],
+ [
+  "Claudio Monteverdi",
+  "Music",
+  "composer",
+  1567,
+  "Cremona",
+  "Italy",
+  "Europe",
+  [
+   "Madrigal composers",
+   "Musicians from Cremona",
+   "Italian opera composers"
+  ],
+  "Claudio_Monteverdi"
+ ],
+ [
+  "William Thomson, 1st Baron Kelvin",
+  "Science",
+  "physicist",
+  1824,
+  "Belfast",
+  "United Kingdom",
+  "Europe",
+  [],
+  "William_Thomson,_1st_Baron_Kelvin"
+ ],
+ [
+  "Protagoras",
+  "Ideas",
+  "philosopher",
+  -486,
+  "Abdera, Thrace",
+  "Greece",
+  "Europe",
+  [
+   "Sophists",
+   "Philosophy writers"
+  ],
+  "Protagoras"
+ ],
+ [
+  "Stefan Zweig",
+  "Literature",
+  "writer",
+  1881,
+  "Austria-Hungary",
+  "Austria",
+  "Europe",
+  [
+   "Austrian exiles"
+  ],
+  "Stefan_Zweig"
+ ],
+ [
+  "Thomas Mann",
+  "Literature",
+  "writer",
+  1875,
+  "Free City of Lübeck",
+  "Germany",
+  "Europe",
+  [
+   "LGBTQ academics",
+   "German Lutherans",
+   "Modernist writers"
+  ],
+  "Thomas_Mann"
+ ],
+ [
+  "David Hume",
+  "Ideas",
+  "philosopher",
+  1711,
+  "Royal Mile",
+  "United Kingdom",
+  "Europe",
+  [
+   "Epistemologists",
+   "British sceptics",
+   "Virtue ethicists"
+  ],
+  "David_Hume"
+ ],
+ [
+  "Ludwig Wittgenstein",
+  "Ideas",
+  "philosopher",
+  1889,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Linguistic turn",
+   "Austrian logicians"
+  ],
+  "Ludwig_Wittgenstein"
+ ],
+ [
+  "Sophia Loren",
+  "Screen",
+  "actor",
+  1934,
+  "Rome",
+  "Italy",
+  "Europe",
+  [
+   "Italian nobility",
+   "RCA Victor artists",
+   "Actresses from Rome"
+  ],
+  "Sophia_Loren"
+ ],
+ [
+  "Gerd Müller",
+  "Sport",
+  "soccer player",
+  1945,
+  "Nördlingen",
+  "Germany",
+  "Europe",
+  [],
+  "Gerd_Müller"
+ ],
+ [
+  "Luciano Pavarotti",
+  "Music",
+  "singer",
+  1935,
+  "Modena",
+  "Italy",
+  "Europe",
+  [
+   "The Three Tenors",
+   "Grammy Award winners",
+   "Musicians from Modena"
+  ],
+  "Luciano_Pavarotti"
+ ],
+ [
+  "Anders Celsius",
+  "Science",
+  "astronomer",
+  1701,
+  "Uppsala",
+  "Sweden",
+  "Europe",
+  [
+   "Age of Liberty people",
+   "Scientists from Uppsala",
+   "Uppsala University alumni"
+  ],
+  "Anders_Celsius"
+ ],
+ [
+  "Robert Frost",
+  "Literature",
+  "writer",
+  1874,
+  "San Francisco",
+  "United States",
+  "North America",
+  [
+   "Sonneteers",
+   "Formalist poets",
+   "Poets from Vermont"
+  ],
+  "Robert_Frost"
+ ],
+ [
+  "Maurice Ravel",
+  "Music",
+  "composer",
+  1875,
+  "Ciboure",
+  "France",
+  "Europe",
+  [
+   "French atheists",
+   "Composers for piano"
+  ],
+  "Maurice_Ravel"
+ ],
+ [
+  "Romain Rolland",
+  "Literature",
+  "writer",
+  1866,
+  "Clamecy, Nièvre",
+  "France",
+  "Europe",
+  [
+   "Gandhians",
+   "French pacifists"
+  ],
+  "Romain_Rolland"
+ ],
+ [
+  "Audrey Hepburn",
+  "Screen",
+  "actor",
+  1929,
+  "Ixelles",
+  "Belgium",
+  "Europe",
+  [
+   "Dutch nobility",
+   "Actors from Arnhem",
+   "Tony Award winners"
+  ],
+  "Audrey_Hepburn"
+ ],
+ [
+  "Charles Perrault",
+  "Literature",
+  "writer",
+  1628,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Writers from Paris",
+   "French fantasy writers",
+   "Lycée Saint-Louis alumni"
+  ],
+  "Charles_Perrault"
+ ],
+ [
+  "John William Strutt, 3rd Baron Rayleigh",
+  "Science",
+  "physicist",
+  1842,
+  "Maldon",
+  "United Kingdom",
+  "Europe",
+  [],
+  "John_William_Strutt,_3rd_Baron_Rayleigh"
+ ],
+ [
+  "Hector Berlioz",
+  "Music",
+  "composer",
+  1803,
+  "La Côte-Saint-André",
+  "France",
+  "Europe",
+  [
+   "Opera critics",
+   "Choral composers",
+   "French agnostics"
+  ],
+  "Hector_Berlioz"
+ ],
+ [
+  "Georg Ohm",
+  "Science",
+  "physicist",
+  1789,
+  "Erlangen",
+  "Germany",
+  "Europe",
+  [
+   "German Protestants",
+   "19th-century German physicists"
+  ],
+  "Georg_Ohm"
+ ],
+ [
+  "Giacomo Casanova",
+  "Literature",
+  "writer",
+  1725,
+  "Venice",
+  "Italy",
+  "Europe",
+  [
+   "Italian escapees",
+   "Italian duellists",
+   "Italian Freemasons"
+  ],
+  "Giacomo_Casanova"
+ ],
+ [
+  "Georges Bizet",
+  "Music",
+  "composer",
+  1838,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "French atheists",
+   "Composers for piano",
+   "Composers from Paris"
+  ],
+  "Georges_Bizet"
+ ],
+ [
+  "Sappho",
+  "Literature",
+  "writer",
+  -630,
+  "Eresos",
+  "Greece",
+  "Europe",
+  [
+   "Ancient Eresians",
+   "Nine Lyric Poets",
+   "Aeolic Greek poets"
+  ],
+  "Sappho"
+ ],
+ [
+  "Claude Debussy",
+  "Music",
+  "composer",
+  1862,
+  "Saint-Germain-en-Laye",
+  "France",
+  "Europe",
+  [
+   "Composers for piano",
+   "French opera composers",
+   "French ballet composers"
+  ],
+  "Claude_Debussy"
+ ],
+ [
+  "Amedeo Modigliani",
+  "Visual arts",
+  "painter",
+  1884,
+  "Livorno",
+  "Italy",
+  "Europe",
+  [
+   "Livornese Jews",
+   "School of Paris",
+   "People of Montmartre"
+  ],
+  "Amedeo_Modigliani"
+ ],
+ [
+  "Robert Hooke",
+  "Science",
+  "physicist",
+  1635,
+  "Freshwater, Isle of Wight",
+  "United Kingdom",
+  "Europe",
+  [
+   "English Anglicans",
+   "English inventors",
+   "English physicists"
+  ],
+  "Robert_Hooke"
+ ],
+ [
+  "Marlon Brando",
+  "Screen",
+  "actor",
+  1924,
+  "Omaha, Nebraska",
+  "United States",
+  "North America",
+  [
+   "Method actors",
+   "Amateur radio people",
+   "The New School alumni"
+  ],
+  "Marlon_Brando"
+ ],
+ [
+  "Joan Miró",
+  "Visual arts",
+  "painter",
+  1893,
+  "Barcelona",
+  "Spain",
+  "Europe",
+  [],
+  "Joan_Miró"
+ ],
+ [
+  "Anaxagoras",
+  "Ideas",
+  "philosopher",
+  -500,
+  "Klazomenai",
+  "Türkiye",
+  "Asia",
+  [
+   "Greek exiles",
+   "Natural philosophers"
+  ],
+  "Anaxagoras"
+ ],
+ [
+  "Phidias",
+  "Visual arts",
+  "sculptor",
+  -490,
+  "Athens",
+  "Greece",
+  "Europe",
+  [
+   "Acropolis of Athens",
+   "5th-century BC Athenians",
+   "Ancient Greek architects"
+  ],
+  "Phidias"
+ ],
+ [
+  "John Amos Comenius",
+  "Ideas",
+  "philosopher",
+  1592,
+  "Nivnice",
+  "Czechia",
+  "Europe",
+  [
+   "Czech exiles",
+   "Czech bishops",
+   "Czech emigrants"
+  ],
+  "John_Amos_Comenius"
+ ],
+ [
+  "Lord Byron",
+  "Literature",
+  "writer",
+  1788,
+  "City of Westminster",
+  "United Kingdom",
+  "Europe",
+  [
+   "Epic poets",
+   "Anglo-Scots"
+  ],
+  "Lord_Byron"
+ ],
+ [
+  "D. H. Lawrence",
+  "Literature",
+  "writer",
+  1885,
+  "Eastwood, Nottinghamshire",
+  "United Kingdom",
+  "Europe",
+  [
+   "Proto-fascists",
+   "Modernist writers"
+  ],
+  "D._H._Lawrence"
+ ],
+ [
+  "Akira Kurosawa",
+  "Screen",
+  "film director",
+  1910,
+  "Shinagawa",
+  "Japan",
+  "Asia",
+  [
+   "Japanese pacifists",
+   "Writers from Tokyo",
+   "César Award winners"
+  ],
+  "Akira_Kurosawa"
+ ],
+ [
+  "Daniel Defoe",
+  "Literature",
+  "writer",
+  1660,
+  "Cripplegate",
+  "United Kingdom",
+  "Europe",
+  [
+   "Haberdashers",
+   "English spies",
+   "Maritime writers"
+  ],
+  "Daniel_Defoe"
+ ],
+ [
+  "Swami Vivekananda",
+  "Ideas",
+  "philosopher",
+  1863,
+  "Kolkata",
+  "India",
+  "Asia",
+  [
+   "Vedanta",
+   "Hindu monks",
+   "Neo-Vedanta"
+  ],
+  "Swami_Vivekananda"
+ ],
+ [
+  "Maria Goeppert Mayer",
+  "Science",
+  "physicist",
+  1906,
+  "Katowice",
+  "Poland",
+  "Europe",
+  [
+   "Women Nobel laureates",
+   "German Nobel laureates"
+  ],
+  "Maria_Goeppert_Mayer"
+ ],
+ [
+  "Ayrton Senna",
+  "Sport",
+  "racing driver",
+  1960,
+  "São Paulo",
+  "Brazil",
+  "South America",
+  [
+   "Team Joest drivers",
+   "Formula Ford drivers",
+   "Brazilian racing drivers"
+  ],
+  "Ayrton_Senna"
+ ],
+ [
+  "Bertrand Russell",
+  "Science",
+  "mathematician",
+  1872,
+  "Trellech",
+  "United Kingdom",
+  "Europe",
+  [
+   "Empiricists",
+   "Utilitarians",
+   "Richmond Park"
+  ],
+  "Bertrand_Russell"
+ ],
+ [
+  "Marc Chagall",
+  "Visual arts",
+  "painter",
+  1887,
+  "Lyozna",
+  "Belarus",
+  "Europe",
+  [
+   "Levites",
+   "Soviet Jews",
+   "Jewish painters"
+  ],
+  "Marc_Chagall"
+ ],
+ [
+  "Ferenc Puskás",
+  "Sport",
+  "soccer player",
+  1927,
+  "Budapest",
+  "Hungary",
+  "Europe",
+  [],
+  "Ferenc_Puskás"
+ ],
+ [
+  "Abu Nuwas",
+  "Literature",
+  "writer",
+  762,
+  "Ahvaz",
+  "Iran",
+  "Asia",
+  [
+   "Gay poets",
+   "Pederasty"
+  ],
+  "Abu_Nuwas"
+ ],
+ [
+  "Michel Foucault",
+  "Ideas",
+  "philosopher",
+  1926,
+  "Poitiers",
+  "France",
+  "Europe",
+  [
+   "Gay academics",
+   "French Zionists"
+  ],
+  "Michel_Foucault"
+ ],
+ [
+  "Bedřich Smetana",
+  "Music",
+  "composer",
+  1824,
+  "Litomyšl",
+  "Czechia",
+  "Europe",
+  [],
+  "Bedřich_Smetana"
+ ],
+ [
+  "Charles Thomson Rees Wilson",
+  "Science",
+  "physicist",
+  1869,
+  "Glencorse",
+  "United Kingdom",
+  "Europe",
+  [
+   "Scottish chemists",
+   "Aerosol scientists",
+   "Royal Medal winners"
+  ],
+  "Charles_Thomson_Rees_Wilson"
+ ],
+ [
+  "Diego Maradona",
+  "Sport",
+  "soccer player",
+  1960,
+  "Lanús",
+  "Argentina",
+  "South America",
+  [],
+  "Diego_Maradona"
+ ],
+ [
+  "David Lynch",
+  "Screen",
+  "film director",
+  1946,
+  "Missoula, Montana",
+  "United States",
+  "North America",
+  [
+   "American founders",
+   "American lyricists",
+   "César Award winners"
+  ],
+  "David_Lynch"
+ ],
+ [
+  "Jan van Eyck",
+  "Visual arts",
+  "painter",
+  1395,
+  "Maaseik",
+  "Belgium",
+  "Europe",
+  [
+   "Catholic painters",
+   "Painters from Ghent",
+   "15th-century diplomats"
+  ],
+  "Jan_van_Eyck"
+ ],
+ [
+  "Richard Harris",
+  "Screen",
+  "actor",
+  1930,
+  "Limerick",
+  "Ireland",
+  "Europe",
+  [
+   "Knights of Malta",
+   "Racquets players",
+   "Audiobook narrators"
+  ],
+  "Richard_Harris"
+ ],
+ [
+  "Owen Willans Richardson",
+  "Science",
+  "physicist",
+  1879,
+  "Dewsbury",
+  "United Kingdom",
+  "Europe",
+  [
+   "Knights Bachelor",
+   "Royal Medal winners"
+  ],
+  "Owen_Willans_Richardson"
+ ],
+ [
+  "Federico Fellini",
+  "Screen",
+  "film director",
+  1920,
+  "Rimini",
+  "Italy",
+  "Europe",
+  [
+   "BAFTA fellows",
+   "Italian satirists",
+   "Italian neorealism"
+  ],
+  "Federico_Fellini"
+ ],
+ [
+  "Antonie van Leeuwenhoek",
+  "Science",
+  "biologist",
+  1632,
+  "Delft",
+  "Netherlands",
+  "Europe",
+  [
+   "Microscopists"
+  ],
+  "Antonie_van_Leeuwenhoek"
+ ],
+ [
+  "Ingmar Bergman",
+  "Screen",
+  "film director",
+  1918,
+  "Uppsala",
+  "Sweden",
+  "Europe",
+  [
+   "BAFTA fellows",
+   "Former Lutherans"
+  ],
+  "Ingmar_Bergman"
+ ],
+ [
+  "Vitruvius",
+  "Visual arts",
+  "architect",
+  -75,
+  "Rome",
+  "Italy",
+  "Europe",
+  [
+   "History of mining",
+   "Technical writers"
+  ],
+  "Vitruvius"
+ ],
+ [
+  "Anni-Frid Lyngstad",
+  "Music",
+  "singer",
+  1945,
+  "Ballangen",
+  "Norway",
+  "Europe",
+  [
+   "ABBA members",
+   "EMI Records artists",
+   "Swedish pop singers"
+  ],
+  "Anni-Frid_Lyngstad"
+ ],
+ [
+  "Maxim Gorky",
+  "Literature",
+  "writer",
+  1868,
+  "Nizhny Novgorod",
+  "Russia",
+  "Europe",
+  [
+   "Book editors",
+   "Capri, Campania"
+  ],
+  "Maxim_Gorky"
+ ],
+ [
+  "Ibn al-Haytham",
+  "Science",
+  "physicist",
+  965,
+  "Basra",
+  "Iraq",
+  "Asia",
+  [
+   "History of optics",
+   "Iraqi astronomers"
+  ],
+  "Ibn_al-Haytham"
+ ],
+ [
+  "Du Fu",
+  "Literature",
+  "writer",
+  712,
+  "Gongyi",
+  "China",
+  "Asia",
+  [
+   "Poets from Henan",
+   "Du clan of Jingzhao",
+   "Writers from Zhengzhou"
+  ],
+  "Du_Fu"
+ ],
+ [
+  "Lev Yashin",
+  "Sport",
+  "soccer player",
+  1929,
+  "Moscow",
+  "Russia",
+  "Europe",
+  [
+   "Ballon d'Or winners",
+   "Footballers from Moscow",
+   "FC Dynamo Moscow players"
+  ],
+  "Lev_Yashin"
+ ],
+ [
+  "Jacques Offenbach",
+  "Music",
+  "composer",
+  1819,
+  "Cologne",
+  "Germany",
+  "Europe",
+  [
+   "French impresarios",
+   "German impresarios",
+   "Composers for cello"
+  ],
+  "Jacques_Offenbach"
+ ],
+ [
+  "Heinrich Hertz",
+  "Science",
+  "physicist",
+  1857,
+  "Hamburg",
+  "Germany",
+  "Europe",
+  [
+   "Tribologists",
+   "Radio pioneers",
+   "German Lutherans"
+  ],
+  "Heinrich_Hertz"
+ ],
+ [
+  "Henry Ford",
+  "Science",
+  "inventor",
+  1863,
+  "Springwells Township, Michigan",
+  "United States",
+  "North America",
+  [
+   "American Nazis",
+   "American pacifists",
+   "Michigan Democrats"
+  ],
+  "Henry_Ford"
+ ],
+ [
+  "Jabir ibn Hayyan",
+  "Science",
+  "chemist",
+  721,
+  "Tus, Iran",
+  "Iran",
+  "Asia",
+  [
+   "Medieval occultists"
+  ],
+  "Jabir_ibn_Hayyan"
+ ],
+ [
+  "Hannah Arendt",
+  "Ideas",
+  "philosopher",
+  1906,
+  "Linden-Limmer",
+  "Germany",
+  "Europe",
+  [
+   "Existentialists",
+   "German Zionists"
+  ],
+  "Hannah_Arendt"
+ ],
+ [
+  "Jean Piaget",
+  "Ideas",
+  "psychologist",
+  1896,
+  "Neuchâtel",
+  "Switzerland",
+  "Europe",
+  [
+   "Epistemologists",
+   "Swiss Protestants"
+  ],
+  "Jean_Piaget"
+ ],
+ [
+  "Danny DeVito",
+  "Screen",
+  "actor",
+  1944,
+  "Neptune Township, New Jersey",
+  "United States",
+  "North America",
+  [
+   "American social democrats"
+  ],
+  "Danny_DeVito"
+ ],
+ [
+  "James Stewart",
+  "Screen",
+  "actor",
+  1908,
+  "Indiana, Pennsylvania",
+  "United States",
+  "North America",
+  [
+   "RCA Victor artists",
+   "American Presbyterians",
+   "California Republicans"
+  ],
+  "James_Stewart"
+ ],
+ [
+  "Mikhail Bakunin",
+  "Ideas",
+  "philosopher",
+  1814,
+  "Pryamukhino",
+  "Russia",
+  "Europe",
+  [
+   "Aphorists",
+   "Materialists",
+   "Russian atheists"
+  ],
+  "Mikhail_Bakunin"
+ ],
+ [
+  "Henri Bergson",
+  "Ideas",
+  "philosopher",
+  1859,
+  "Second French Empire",
+  "France",
+  "Europe",
+  [
+   "Vitalists",
+   "French Jews"
+  ],
+  "Henri_Bergson"
+ ],
+ [
+  "Jacques Cartier",
+  "Exploration",
+  "explorer",
+  1491,
+  "Saint-Malo",
+  "France",
+  "Europe",
+  [
+   "Explorers of Canada",
+   "16th century in Canada",
+   "16th century in Quebec"
+  ],
+  "Jacques_Cartier"
+ ],
+ [
+  "George Bernard Shaw",
+  "Literature",
+  "writer",
+  1856,
+  "Portobello, Dublin",
+  "Ireland",
+  "Europe",
+  [
+   "Polemicists",
+   "Irish satirists",
+   "Irish socialists"
+  ],
+  "George_Bernard_Shaw"
+ ],
+ [
+  "Irène Joliot-Curie",
+  "Science",
+  "chemist",
+  1897,
+  "13th arrondissement of Paris",
+  "France",
+  "Europe",
+  [],
+  "Irène_Joliot-Curie"
+ ],
+ [
+  "Maurice Maeterlinck",
+  "Literature",
+  "writer",
+  1862,
+  "Ghent",
+  "Belgium",
+  "Europe",
+  [
+   "Belgian essayists",
+   "Counts of Belgium",
+   "Modernist theatre"
+  ],
+  "Maurice_Maeterlinck"
+ ],
+ [
+  "Alfred Hitchcock",
+  "Screen",
+  "film director",
+  1899,
+  "Leytonstone",
+  "United Kingdom",
+  "Europe",
+  [
+   "BAFTA fellows",
+   "Writers from Essex",
+   "Edgar Award winners"
+  ],
+  "Alfred_Hitchcock"
+ ],
+ [
+  "Masaccio",
+  "Visual arts",
+  "painter",
+  1401,
+  "Florence",
+  "Italy",
+  "Europe",
+  [
+   "Painters from Tuscany",
+   "Pseudonymous painters"
+  ],
+  "Masaccio"
+ ],
+ [
+  "Kurt Vonnegut",
+  "Literature",
+  "writer",
+  1922,
+  "Indianapolis",
+  "United States",
+  "North America",
+  [
+   "Irony theorists",
+   "Trope theorists",
+   "American atheists"
+  ],
+  "Kurt_Vonnegut"
+ ],
+ [
+  "Jacques-Louis David",
+  "Visual arts",
+  "painter",
+  1748,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Jacobins",
+   "Flag designers",
+   "French Freemasons"
+  ],
+  "Jacques-Louis_David"
+ ],
+ [
+  "Plotinus",
+  "Ideas",
+  "philosopher",
+  203,
+  "Asyut",
+  "Egypt",
+  "Africa",
+  [
+   "Neoplatonists",
+   "Classical theism",
+   "Roman-era Greeks"
+  ],
+  "Plotinus"
+ ],
+ [
+  "Tom Jones",
+  "Music",
+  "singer",
+  1940,
+  "Treforest",
+  "United Kingdom",
+  "Europe",
+  [
+   "Welsh crooners",
+   "Las Vegas shows",
+   "Welsh baritones"
+  ],
+  "Tom_Jones_(singer)"
+ ],
+ [
+  "Lawrence Bragg",
+  "Science",
+  "physicist",
+  1890,
+  "Adelaide",
+  "Australia",
+  "Oceania",
+  [
+   "Leeds Blue Plaques",
+   "Optical physicists",
+   "Royal Medal winners"
+  ],
+  "Lawrence_Bragg"
+ ],
+ [
+  "Giorgio Vasari",
+  "Literature",
+  "writer",
+  1511,
+  "Arezzo",
+  "Italy",
+  "Europe",
+  [
+   "Artist authors",
+   "Catholic painters"
+  ],
+  "Giorgio_Vasari"
+ ],
+ [
+  "Jean-Baptiste Lamarck",
+  "Science",
+  "biologist",
+  1744,
+  "Bazentin",
+  "France",
+  "Europe",
+  [
+   "French biologists",
+   "French zoologists"
+  ],
+  "Jean-Baptiste_Lamarck"
+ ],
+ [
+  "Milan Kundera",
+  "Literature",
+  "writer",
+  1929,
+  "Brno",
+  "Czechia",
+  "Europe",
+  [
+   "Czech essayists",
+   "Czech satirists"
+  ],
+  "Milan_Kundera"
+ ],
+ [
+  "Francisco Pizarro",
+  "Exploration",
+  "explorer",
+  1478,
+  "Trujillo, Cáceres",
+  "Spain",
+  "Europe",
+  [
+   "Spanish city founders",
+   "Spanish Roman Catholics"
+  ],
+  "Francisco_Pizarro"
+ ],
+ [
+  "Christiaan Huygens",
+  "Science",
+  "physicist",
+  1629,
+  "The Hague",
+  "Netherlands",
+  "Europe",
+  [
+   "Geometers",
+   "Dutch clockmakers",
+   "Optical physicists"
+  ],
+  "Christiaan_Huygens"
+ ],
+ [
+  "Dmitri Shostakovich",
+  "Music",
+  "composer",
+  1906,
+  "Saint Petersburg",
+  "Russia",
+  "Europe",
+  [
+   "Soviet atheists",
+   "Russian atheists",
+   "Russian satirists"
+  ],
+  "Dmitri_Shostakovich"
+ ],
+ [
+  "James Clerk Maxwell",
+  "Science",
+  "physicist",
+  1831,
+  "Edinburgh",
+  "United Kingdom",
+  "Europe",
+  [
+   "Color scientists",
+   "Second Wranglers"
+  ],
+  "James_Clerk_Maxwell"
+ ],
+ [
+  "Louis de Broglie",
+  "Science",
+  "physicist",
+  1892,
+  "Dieppe",
+  "France",
+  "Europe",
+  [
+   "Quantum physicists",
+   "French Nobel laureates",
+   "Kalinga Prize recipients"
+  ],
+  "Louis_de_Broglie"
+ ],
+ [
+  "Louis Braille",
+  "Science",
+  "inventor",
+  1809,
+  "Coupvray",
+  "France",
+  "Europe",
+  [
+   "Blind educators",
+   "Educators of the blind"
+  ],
+  "Louis_Braille"
+ ],
+ [
+  "Tintoretto",
+  "Visual arts",
+  "painter",
+  1518,
+  "Venice",
+  "Italy",
+  "Europe",
+  [
+   "Catholic painters",
+   "Painters from Venice"
+  ],
+  "Tintoretto"
+ ],
+ [
+  "Heinrich Heine",
+  "Literature",
+  "writer",
+  1797,
+  "Düsseldorf",
+  "Germany",
+  "Europe",
+  [
+   "Epic poets",
+   "Jewish poets",
+   "Romantic poets"
+  ],
+  "Heinrich_Heine"
+ ],
+ [
+  "Richard Burton",
+  "Screen",
+  "actor",
+  1925,
+  "Pontrhydyfen",
+  "United Kingdom",
+  "Europe",
+  [
+   "Welsh adoptees",
+   "Welsh atheists",
+   "Welsh communists"
+  ],
+  "Richard_Burton"
+ ],
+ [
+  "Erich Maria Remarque",
+  "Literature",
+  "writer",
+  1898,
+  "Osnabrück",
+  "Germany",
+  "Europe",
+  [
+   "War writers",
+   "Exilliteratur writers"
+  ],
+  "Erich_Maria_Remarque"
+ ],
+ [
+  "Jean-Paul Belmondo",
+  "Screen",
+  "actor",
+  1933,
+  "Neuilly-sur-Seine",
+  "France",
+  "Europe",
+  [
+   "French film producers"
+  ],
+  "Jean-Paul_Belmondo"
+ ],
+ [
+  "Patrick Swayze",
+  "Screen",
+  "actor",
+  1952,
+  "Houston",
+  "United States",
+  "North America",
+  [
+   "Dancers from Texas",
+   "Singers from Texas"
+  ],
+  "Patrick_Swayze"
+ ],
+ [
+  "Ursula K. Le Guin",
+  "Literature",
+  "writer",
+  1929,
+  "Berkeley, California",
+  "United States",
+  "North America",
+  [
+   "Kroeber family",
+   "American Taoists"
+  ],
+  "Ursula_K._Le_Guin"
+ ],
+ [
+  "Alfredo Di Stéfano",
+  "Sport",
+  "soccer player",
+  1926,
+  "Buenos Aires",
+  "Argentina",
+  "South America",
+  [],
+  "Alfredo_Di_Stéfano"
+ ],
+ [
+  "Louis de Funès",
+  "Screen",
+  "actor",
+  1914,
+  "Courbevoie",
+  "France",
+  "Europe",
+  [],
+  "Louis_de_Funès"
+ ],
+ [
+  "Karl Popper",
+  "Ideas",
+  "philosopher",
+  1902,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Logicians",
+   "Rationalists"
+  ],
+  "Karl_Popper"
+ ],
+ [
+  "Isaac Asimov",
+  "Literature",
+  "writer",
+  1920,
+  "Petrovichi",
+  "Russia",
+  "Europe",
+  [
+   "Jewish skeptics"
+  ],
+  "Isaac_Asimov"
+ ],
+ [
+  "Ramakrishna",
+  "Ideas",
+  "philosopher",
+  1836,
+  "Kamarpukur",
+  "India",
+  "Asia",
+  [
+   "Hindu mystics"
+  ],
+  "Ramakrishna"
+ ],
+ [
+  "Ludwig Mies van der Rohe",
+  "Visual arts",
+  "architect",
+  1886,
+  "Aachen",
+  "Germany",
+  "Europe",
+  [
+   "Architecture educators",
+   "Architects from Chicago"
+  ],
+  "Ludwig_Mies_van_der_Rohe"
+ ],
+ [
+  "Gustave Courbet",
+  "Visual arts",
+  "painter",
+  1819,
+  "Ornans",
+  "France",
+  "Europe",
+  [],
+  "Gustave_Courbet"
+ ],
+ [
+  "Jackie Chan",
+  "Screen",
+  "actor",
+  1954,
+  "British Hong Kong",
+  "Hong Kong",
+  "Asia",
+  [
+   "Cantopop singers",
+   "Pseudonymous actors",
+   "Slapstick comedians"
+  ],
+  "Jackie_Chan"
+ ],
+ [
+  "Paulo Coelho",
+  "Literature",
+  "writer",
+  1947,
+  "Rio de Janeiro",
+  "Brazil",
+  "South America",
+  [
+   "Brazilian lyricists",
+   "Esoteric Christianity"
+  ],
+  "Paulo_Coelho"
+ ],
+ [
+  "Guy de Maupassant",
+  "Literature",
+  "writer",
+  1850,
+  "Tourville-sur-Arques",
+  "France",
+  "Europe",
+  [
+   "French satirists",
+   "French horror writers"
+  ],
+  "Guy_de_Maupassant"
+ ],
+ [
+  "Hendrik Lorentz",
+  "Science",
+  "physicist",
+  1853,
+  "Arnhem",
+  "Netherlands",
+  "Europe",
+  [
+   "Relativity theorists",
+   "Dutch Nobel laureates",
+   "Scientists from Arnhem"
+  ],
+  "Hendrik_Lorentz"
+ ],
+ [
+  "B.B. King",
+  "Music",
+  "musician",
+  1925,
+  "Itta Bena, Mississippi",
+  "United States",
+  "North America",
+  [],
+  "B.B._King"
+ ],
+ [
+  "Alexandre Dumas fils",
+  "Literature",
+  "writer",
+  1824,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Writers from Paris",
+   "French historical novelists"
+  ],
+  "Alexandre_Dumas_fils"
+ ],
+ [
+  "Miyamoto Musashi",
+  "Literature",
+  "writer",
+  1584,
+  "Okayama",
+  "Japan",
+  "Asia",
+  [
+   "Samurai",
+   "Artist authors"
+  ],
+  "Miyamoto_Musashi"
+ ],
+ [
+  "Arthur Rimbaud",
+  "Literature",
+  "writer",
+  1854,
+  "Charleville-Mézières",
+  "France",
+  "Europe",
+  [
+   "Deserters",
+   "French amputees"
+  ],
+  "Arthur_Rimbaud"
+ ],
+ [
+  "Ennio Morricone",
+  "Music",
+  "composer",
+  1928,
+  "Rome",
+  "Italy",
+  "Europe",
+  [
+   "Composers from Rome",
+   "Grammy Award winners",
+   "Virgin Records artists"
+  ],
+  "Ennio_Morricone"
+ ],
+ [
+  "François Rabelais",
+  "Literature",
+  "writer",
+  1494,
+  "Chinon",
+  "France",
+  "Europe",
+  [],
+  "François_Rabelais"
+ ],
+ [
+  "Francis Drake",
+  "Exploration",
+  "explorer",
+  1540,
+  "Tavistock",
+  "United Kingdom",
+  "Europe",
+  [
+   "English pirates"
+  ],
+  "Francis_Drake"
+ ],
+ [
+  "Knut Hamsun",
+  "Literature",
+  "writer",
+  1859,
+  "Lom, Norway",
+  "Norway",
+  "Europe",
+  [
+   "Ropemakers",
+   "Trials in Norway",
+   "Modernist writers"
+  ],
+  "Knut_Hamsun"
+ ],
+ [
+  "Stanley Kubrick",
+  "Screen",
+  "film director",
+  1928,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "BAFTA fellows",
+   "American film editors",
+   "Artists from Manhattan"
+  ],
+  "Stanley_Kubrick"
+ ],
+ [
+  "Mimar Sinan",
+  "Visual arts",
+  "architect",
+  1490,
+  "Ağırnas",
+  "Türkiye",
+  "Asia",
+  [
+   "Suleiman the Magnificent",
+   "Armenians from the Ottoman Empire"
+  ],
+  "Mimar_Sinan"
+ ],
+ [
+  "Amedeo Avogadro",
+  "Science",
+  "chemist",
+  1776,
+  "Turin",
+  "Italy",
+  "Europe",
+  [
+   "Italian chemists",
+   "Fluid dynamicists",
+   "Scientists from Turin"
+  ],
+  "Amedeo_Avogadro"
+ ],
+ [
+  "Jacob Bernoulli",
+  "Science",
+  "mathematician",
+  1654,
+  "Basel",
+  "Switzerland",
+  "Europe",
+  [
+   "Number theorists",
+   "Swiss mathematicians",
+   "Probability theorists"
+  ],
+  "Jacob_Bernoulli"
+ ],
+ [
+  "Robin Williams",
+  "Screen",
+  "comedian",
+  1951,
+  "Chicago",
+  "United States",
+  "North America",
+  [
+   "Prop comics"
+  ],
+  "Robin_Williams"
+ ],
+ [
+  "Alphonse Mucha",
+  "Visual arts",
+  "painter",
+  1860,
+  "Ivančice",
+  "Czechia",
+  "Europe",
+  [
+   "Czech Freemasons",
+   "Postcard artists"
+  ],
+  "Alphonse_Mucha"
+ ],
+ [
+  "Zeno of Elea",
+  "Ideas",
+  "philosopher",
+  -490,
+  "Velia",
+  "Italy",
+  "Europe",
+  [
+   "Lucanian Greeks",
+   "Ancient Greek logicians",
+   "Ancient Greek LGBTQ people"
+  ],
+  "Zeno_of_Elea"
+ ],
+ [
+  "Zhuang Zhou",
+  "Ideas",
+  "philosopher",
+  -369,
+  "Shangqiu",
+  "China",
+  "Asia",
+  [
+   "Guqin players",
+   "Proto-anarchists"
+  ],
+  "Zhuang_Zhou"
+ ],
+ [
+  "W. Somerset Maugham",
+  "Literature",
+  "writer",
+  1874,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "MI6 personnel",
+   "English atheists",
+   "English agnostics"
+  ],
+  "W._Somerset_Maugham"
+ ],
+ [
+  "Charles Babbage",
+  "Science",
+  "inventor",
+  1791,
+  "London",
+  "United Kingdom",
+  "Europe",
+  [
+   "English Christians",
+   "British business theorists",
+   "Mathematicians from London"
+  ],
+  "Charles_Babbage"
+ ],
+ [
+  "John Glenn",
+  "Exploration",
+  "astronaut",
+  1921,
+  "Cambridge, Ohio",
+  "United States",
+  "North America",
+  [
+   "Mercury Seven",
+   "Space advocates",
+   "Science activists"
+  ],
+  "John_Glenn"
+ ],
+ [
+  "Jean le Rond d'Alembert",
+  "Science",
+  "mathematician",
+  1717,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "French atheists",
+   "French agnostics",
+   "Writers from Paris"
+  ],
+  "Jean_le_Rond_d'Alembert"
+ ],
+ [
+  "Mary Pickford",
+  "Screen",
+  "actor",
+  1892,
+  "Toronto",
+  "Canada",
+  "North America",
+  [
+   "Pseudonymous actors",
+   "Women film pioneers",
+   "United Artists people"
+  ],
+  "Mary_Pickford"
+ ],
+ [
+  "Epictetus",
+  "Ideas",
+  "philosopher",
+  50,
+  "Hierapolis",
+  "Türkiye",
+  "Asia",
+  [
+   "1st-century Romans",
+   "2nd-century Romans",
+   "Roman-era Phrygians"
+  ],
+  "Epictetus"
+ ],
+ [
+  "Thomas More",
+  "Ideas",
+  "philosopher",
+  1478,
+  "City of London",
+  "United Kingdom",
+  "Europe",
+  [
+   "English saints",
+   "Anglican saints"
+  ],
+  "Thomas_More"
+ ],
+ [
+  "Alvar Aalto",
+  "Visual arts",
+  "architect",
+  1898,
+  "Kuortane",
+  "Finland",
+  "Europe",
+  [
+   "Modernist architects",
+   "Finnish furniture designers"
+  ],
+  "Alvar_Aalto"
+ ],
+ [
+  "Henri Poincaré",
+  "Science",
+  "mathematician",
+  1854,
+  "Nancy, France",
+  "France",
+  "Europe",
+  [],
+  "Henri_Poincaré"
+ ],
+ [
+  "Aleksandr Solzhenitsyn",
+  "Literature",
+  "writer",
+  1918,
+  "Kislovodsk",
+  "Russia",
+  "Europe",
+  [
+   "Russian exiles",
+   "Former Marxists",
+   "Gulag detainees"
+  ],
+  "Aleksandr_Solzhenitsyn"
+ ],
+ [
+  "Amitabh Bachchan",
+  "Screen",
+  "actor",
+  1942,
+  "Prayagraj",
+  "India",
+  "Asia",
+  [
+   "Awadhi people",
+   "Punjabi people",
+   "India MPs 1984–1989"
+  ],
+  "Amitabh_Bachchan"
+ ],
+ [
+  "Paolo Veronese",
+  "Visual arts",
+  "painter",
+  1528,
+  "Verona",
+  "Italy",
+  "Europe",
+  [
+   "Sibling artists",
+   "Catholic painters",
+   "Painters from Venice"
+  ],
+  "Paolo_Veronese"
+ ],
+ [
+  "Eusébio",
+  "Sport",
+  "soccer player",
+  1942,
+  "Maputo",
+  "Mozambique",
+  "Africa",
+  [],
+  "Eusébio"
+ ],
+ [
+  "Johann Gottlieb Fichte",
+  "Ideas",
+  "philosopher",
+  1762,
+  "Rammenau",
+  "Germany",
+  "Europe",
+  [
+   "German Lutherans",
+   "German idealists",
+   "German Freemasons"
+  ],
+  "Johann_Gottlieb_Fichte"
+ ],
+ [
+  "Sarah Bernhardt",
+  "Screen",
+  "actor",
+  1844,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Actor-managers",
+   "Amputee actors",
+   "French amputees"
+  ],
+  "Sarah_Bernhardt"
+ ],
+ [
+  "Marquis de Sade",
+  "Literature",
+  "writer",
+  1740,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Nihilists",
+   "BDSM writers",
+   "Materialists"
+  ],
+  "Marquis_de_Sade"
+ ],
+ [
+  "Niki Lauda",
+  "Sport",
+  "racing driver",
+  1949,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Burn survivors",
+   "Ferrari people",
+   "Airline founders"
+  ],
+  "Niki_Lauda"
+ ],
+ [
+  "Pierre-Simon Laplace",
+  "Science",
+  "mathematician",
+  1749,
+  "Beaumont-en-Auge",
+  "France",
+  "Europe",
+  [
+   "Determinists",
+   "French deists",
+   "French agnostics"
+  ],
+  "Pierre-Simon_Laplace"
+ ],
+ [
+  "José Saramago",
+  "Literature",
+  "writer",
+  1922,
+  "Azinhaga",
+  "Portugal",
+  "Europe",
+  [],
+  "José_Saramago"
+ ],
+ [
+  "Václav Havel",
+  "Literature",
+  "writer",
+  1936,
+  "Prague",
+  "Czechia",
+  "Europe",
+  [],
+  "Václav_Havel"
+ ],
+ [
+  "Erich Fromm",
+  "Ideas",
+  "psychologist",
+  1900,
+  "Frankfurt",
+  "Germany",
+  "Europe",
+  [
+   "Freudo-Marxism",
+   "German atheists",
+   "Jewish atheists"
+  ],
+  "Erich_Fromm"
+ ],
+ [
+  "Zhu Xi",
+  "Ideas",
+  "philosopher",
+  1130,
+  "Youxi County",
+  "China",
+  "Asia",
+  [
+   "Poets from Fujian",
+   "Song dynasty poets",
+   "Critics of Buddhism"
+  ],
+  "Zhu_Xi"
+ ],
+ [
+  "Anatole France",
+  "Literature",
+  "writer",
+  1844,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "French satirists"
+  ],
+  "Anatole_France"
+ ],
+ [
+  "Marina Abramović",
+  "Visual arts",
+  "artist",
+  1946,
+  "Belgrade",
+  "Serbia",
+  "Europe",
+  [],
+  "Marina_Abramović"
+ ],
+ [
+  "Alfred Adler",
+  "Ideas",
+  "psychologist",
+  1870,
+  "Austria-Hungary",
+  "Austria",
+  "Europe",
+  [
+   "Jewish physicians",
+   "Jewish socialists",
+   "Austrian socialists"
+  ],
+  "Alfred_Adler"
+ ],
+ [
+  "Joseph Louis Gay-Lussac",
+  "Science",
+  "chemist",
+  1778,
+  "Saint-Léonard-de-Noblat",
+  "France",
+  "Europe",
+  [
+   "Boron",
+   "Corps des ponts",
+   "French atheists"
+  ],
+  "Joseph_Louis_Gay-Lussac"
+ ],
+ [
+  "Donato Bramante",
+  "Visual arts",
+  "architect",
+  1443,
+  "Fermignano",
+  "Italy",
+  "Europe",
+  [
+   "Italian Roman Catholics",
+   "15th-century Italian painters",
+   "16th-century Italian painters"
+  ],
+  "Donato_Bramante"
+ ],
+ [
+  "David Hilbert",
+  "Science",
+  "mathematician",
+  1862,
+  "Königsberg",
+  "Russia",
+  "Europe",
+  [
+   "German agnostics",
+   "German geometers",
+   "Former Protestants"
+  ],
+  "David_Hilbert"
+ ],
+ [
+  "Bjørnstjerne Bjørnson",
+  "Literature",
+  "writer",
+  1832,
+  "Kvikne",
+  "Norway",
+  "Europe",
+  [],
+  "Bjørnstjerne_Bjørnson"
+ ],
+ [
+  "Michael Collins",
+  "Exploration",
+  "astronaut",
+  1930,
+  "Rome",
+  "Italy",
+  "Europe",
+  [
+   "Apollo 11",
+   "Spacewalkers",
+   "American aviators"
+  ],
+  "Michael_Collins_(astronaut)"
+ ],
+ [
+  "Sean Connery",
+  "Screen",
+  "actor",
+  1930,
+  "Edinburgh",
+  "United Kingdom",
+  "Europe",
+  [
+   "BAFTA fellows",
+   "Knights Bachelor"
+  ],
+  "Sean_Connery"
+ ],
+ [
+  "Imhotep",
+  "Visual arts",
+  "architect",
+  -2800,
+  "Memphis, Egypt",
+  "Egypt",
+  "Africa",
+  [
+   "Thoth",
+   "Demigods"
+  ],
+  "Imhotep"
+ ],
+ [
+  "Yul Brynner",
+  "Screen",
+  "actor",
+  1920,
+  "Vladivostok",
+  "Russia",
+  "Europe",
+  [
+   "Tony Award winners",
+   "Pseudonymous actors",
+   "Donaldson Award winners"
+  ],
+  "Yul_Brynner"
+ ],
+ [
+  "Gene Hackman",
+  "Screen",
+  "actor",
+  1930,
+  "San Bernardino, California",
+  "United States",
+  "North America",
+  [
+   "Novelists from Illinois"
+  ],
+  "Gene_Hackman"
+ ],
+ [
+  "Morgan Freeman",
+  "Screen",
+  "actor",
+  1937,
+  "Memphis, Tennessee",
+  "United States",
+  "North America",
+  [
+   "American beekeepers",
+   "Comedians from Chicago",
+   "Comedians from Indiana"
+  ],
+  "Morgan_Freeman"
+ ],
+ [
+  "Sergei Rachmaninoff",
+  "Music",
+  "composer",
+  1873,
+  "Staraya Russa",
+  "Russia",
+  "Europe",
+  [
+   "Composers for piano",
+   "Edison Records artists",
+   "Victor Records artists"
+  ],
+  "Sergei_Rachmaninoff"
+ ],
+ [
+  "André Gide",
+  "Literature",
+  "writer",
+  1869,
+  "Paris",
+  "France",
+  "Europe",
+  [],
+  "André_Gide"
+ ],
+ [
+  "Nicolas Poussin",
+  "Visual arts",
+  "painter",
+  1594,
+  "Les Andelys",
+  "France",
+  "Europe",
+  [
+   "Mythology in art",
+   "French Roman Catholics"
+  ],
+  "Nicolas_Poussin"
+ ],
+ [
+  "Theodor Herzl",
+  "Literature",
+  "writer",
+  1860,
+  "Pest, Hungary",
+  "Hungary",
+  "Europe",
+  [
+   "Pamphleteers",
+   "Jewish atheists",
+   "Jewish socialists"
+  ],
+  "Theodor_Herzl"
+ ],
+ [
+  "Joseph Fourier",
+  "Science",
+  "mathematician",
+  1768,
+  "Auxerre",
+  "France",
+  "Europe",
+  [
+   "French physicists",
+   "Prefects of Isère"
+  ],
+  "Joseph_Fourier"
+ ],
+ [
+  "Daniel Bernoulli",
+  "Science",
+  "physicist",
+  1700,
+  "Groningen",
+  "Netherlands",
+  "Europe",
+  [
+   "Fluid dynamicists",
+   "Mathematical analysts",
+   "Probability theorists"
+  ],
+  "Daniel_Bernoulli"
+ ],
+ [
+  "Giuseppe Arcimboldo",
+  "Visual arts",
+  "painter",
+  1526,
+  "Milan",
+  "Italy",
+  "Europe",
+  [
+   "Czech painters",
+   "Austrian painters",
+   "Artists from Milan"
+  ],
+  "Giuseppe_Arcimboldo"
+ ],
+ [
+  "Hafez",
+  "Literature",
+  "writer",
+  1325,
+  "Shiraz",
+  "Iran",
+  "Asia",
+  [
+   "Sufi poets",
+   "Mystic poets",
+   "Satirical poets"
+  ],
+  "Hafez"
+ ],
+ [
+  "Valentina Tereshkova",
+  "Exploration",
+  "astronaut",
+  1937,
+  "Bolshoye Maslennikovo",
+  "Russia",
+  "Europe",
+  [
+   "Soviet atheists",
+   "Textile workers"
+  ],
+  "Valentina_Tereshkova"
+ ],
+ [
+  "Claudia Cardinale",
+  "Screen",
+  "actor",
+  1938,
+  "Tunis",
+  "Tunisia",
+  "Africa",
+  [
+   "Pieds-noirs",
+   "Italian writers",
+   "Actresses from Tunis"
+  ],
+  "Claudia_Cardinale"
+ ],
+ [
+  "Antonio Gramsci",
+  "Ideas",
+  "philosopher",
+  1891,
+  "Ales, Sardinia",
+  "Italy",
+  "Europe",
+  [
+   "Arbëreshë people",
+   "Italian Marxists"
+  ],
+  "Antonio_Gramsci"
+ ],
+ [
+  "Rainer Maria Rilke",
+  "Literature",
+  "writer",
+  1875,
+  "Prague",
+  "Czechia",
+  "Europe",
+  [
+   "Sonneteers",
+   "Modernist poets"
+  ],
+  "Rainer_Maria_Rilke"
+ ],
+ [
+  "Zeno of Citium",
+  "Ideas",
+  "philosopher",
+  -334,
+  "Kition",
+  "Cyprus",
+  "Europe",
+  [
+   "Cypriot writers",
+   "Ancient Cypriots",
+   "Cypriot educators"
+  ],
+  "Zeno_of_Citium"
+ ],
+ [
+  "Jack Nicholson",
+  "Screen",
+  "actor",
+  1937,
+  "Neptune City, New Jersey",
+  "United States",
+  "North America",
+  [
+   "Method actors",
+   "American atheists",
+   "Los Angeles Lakers"
+  ],
+  "Jack_Nicholson"
+ ],
+ [
+  "Robert Boyle",
+  "Science",
+  "chemist",
+  1627,
+  "Lismore Castle",
+  "Ireland",
+  "Europe",
+  [
+   "Irish chemists",
+   "Irish Anglicans",
+   "Irish alchemists"
+  ],
+  "Robert_Boyle"
+ ],
+ [
+  "Ismail I",
+  "Literature",
+  "writer",
+  1487,
+  "Ardabil",
+  "Iran",
+  "Asia",
+  [
+   "Sufi poets"
+  ],
+  "Ismail_I"
+ ],
+ [
+  "Abraham Maslow",
+  "Ideas",
+  "psychologist",
+  1908,
+  "Brooklyn",
+  "United States",
+  "North America",
+  [
+   "Jewish humanists",
+   "American atheists",
+   "American humanists"
+  ],
+  "Abraham_Maslow"
+ ],
+ [
+  "Mario Vargas Llosa",
+  "Literature",
+  "writer",
+  1936,
+  "Arequipa",
+  "Peru",
+  "South America",
+  [
+   "Former Marxists",
+   "Critics of Marxism"
+  ],
+  "Mario_Vargas_Llosa"
+ ],
+ [
+  "Federico García Lorca",
+  "Literature",
+  "writer",
+  1898,
+  "Fuente Vaqueros",
+  "Spain",
+  "Europe",
+  [],
+  "Federico_García_Lorca"
+ ],
+ [
+  "Lise Meitner",
+  "Science",
+  "physicist",
+  1878,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Otto Hahn",
+   "Jewish physicists",
+   "Austrian Lutherans"
+  ],
+  "Lise_Meitner"
+ ],
+ [
+  "Karl Lagerfeld",
+  "Visual arts",
+  "fashion designer",
+  1933,
+  "Hamburg",
+  "Germany",
+  "Europe",
+  [
+   "Chanel people",
+   "Gay photographers",
+   "German gay artists"
+  ],
+  "Karl_Lagerfeld"
+ ],
+ [
+  "Jean Reno",
+  "Screen",
+  "actor",
+  1948,
+  "Casablanca",
+  "Morocco",
+  "Africa",
+  [],
+  "Jean_Reno"
+ ],
+ [
+  "Xenophanes",
+  "Ideas",
+  "philosopher",
+  -570,
+  "Colophon (city)",
+  "Türkiye",
+  "Asia",
+  [
+   "Ancient Colophonians",
+   "Ancient Greek satirists",
+   "Philosophers of religion"
+  ],
+  "Xenophanes"
+ ],
+ [
+  "Richard Strauss",
+  "Music",
+  "composer",
+  1864,
+  "Munich",
+  "Germany",
+  "Europe",
+  [
+   "Opera managers",
+   "Lieder composers",
+   "Composers for horn"
+  ],
+  "Richard_Strauss"
+ ],
+ [
+  "Romy Schneider",
+  "Screen",
+  "actor",
+  1938,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Actresses from Vienna",
+   "French film actresses",
+   "German film actresses"
+  ],
+  "Romy_Schneider"
+ ],
+ [
+  "Charles-Augustin de Coulomb",
+  "Science",
+  "physicist",
+  1736,
+  "Angoulême",
+  "France",
+  "Europe",
+  [
+   "Tribologists",
+   "French physicists"
+  ],
+  "Charles-Augustin_de_Coulomb"
+ ],
+ [
+  "Sergei Prokofiev",
+  "Music",
+  "composer",
+  1891,
+  "Yekaterinoslav Governorate",
+  "Ukraine",
+  "Europe",
+  [
+   "Composers for cello",
+   "Composers for piano",
+   "Modernist composers"
+  ],
+  "Sergei_Prokofiev"
+ ],
+ [
+  "Jean Sibelius",
+  "Music",
+  "composer",
+  1865,
+  "Hämeenlinna",
+  "Finland",
+  "Europe",
+  [
+   "Finnish Freemasons",
+   "Romantic composers",
+   "Composers for piano"
+  ],
+  "Jean_Sibelius"
+ ],
+ [
+  "Ibn Arabi",
+  "Ideas",
+  "philosopher",
+  1165,
+  "Murcia",
+  "Spain",
+  "Europe",
+  [
+   "Sufi poets"
+  ],
+  "Ibn_Arabi"
+ ],
+ [
+  "Béla Bartók",
+  "Music",
+  "composer",
+  1881,
+  "Sânnicolau Mare",
+  "Romania",
+  "Europe",
+  [],
+  "Béla_Bartók"
+ ],
+ [
+  "Enzo Ferrari",
+  "Sport",
+  "racing driver",
+  1898,
+  "Modena",
+  "Italy",
+  "Europe",
+  [
+   "Alfa Romeo people",
+   "Grand Prix drivers",
+   "Italian Army personnel"
+  ],
+  "Enzo_Ferrari"
+ ],
+ [
+  "Jacobus Henricus van 't Hoff",
+  "Science",
+  "chemist",
+  1852,
+  "Rotterdam",
+  "Netherlands",
+  "Europe",
+  [
+   "Theoretical chemists",
+   "Dutch Nobel laureates"
+  ],
+  "Jacobus_Henricus_van_'t_Hoff"
+ ],
+ [
+  "Emil Fischer",
+  "Science",
+  "chemist",
+  1852,
+  "Euskirchen",
+  "Germany",
+  "Europe",
+  [
+   "German biochemists"
+  ],
+  "Emil_Fischer"
+ ],
+ [
+  "Christoph Willibald Gluck",
+  "Music",
+  "composer",
+  1714,
+  "Berching",
+  "Germany",
+  "Europe",
+  [
+   "Ballet composers",
+   "Glass harp players"
+  ],
+  "Christoph_Willibald_Gluck"
+ ],
+ [
+  "Peter Gustav Lejeune Dirichlet",
+  "Science",
+  "mathematician",
+  1805,
+  "Düren",
+  "Germany",
+  "Europe",
+  [
+   "Mendelssohn family",
+   "German Roman Catholics",
+   "German number theorists"
+  ],
+  "Peter_Gustav_Lejeune_Dirichlet"
+ ],
+ [
+  "Dustin Hoffman",
+  "Screen",
+  "actor",
+  1937,
+  "Los Angeles",
+  "United States",
+  "North America",
+  [
+   "Method actors",
+   "Annie Award winners",
+   "California Democrats"
+  ],
+  "Dustin_Hoffman"
+ ],
+ [
+  "Pliny the Elder",
+  "Ideas",
+  "philosopher",
+  23,
+  "Como",
+  "Italy",
+  "Europe",
+  [
+   "1st-century Romans"
+  ],
+  "Pliny_the_Elder"
+ ],
+ [
+  "Domenico Scarlatti",
+  "Music",
+  "composer",
+  1685,
+  "Naples",
+  "Italy",
+  "Europe",
+  [
+   "Italian pianists",
+   "Composers from Naples",
+   "Musicians from Madrid"
+  ],
+  "Domenico_Scarlatti"
+ ],
+ [
+  "Muhammad Iqbal",
+  "Literature",
+  "writer",
+  1877,
+  "Sialkot",
+  "Pakistan",
+  "Asia",
+  [
+   "Indian Muslims",
+   "Islam in India"
+  ],
+  "Muhammad_Iqbal"
+ ],
+ [
+  "Ivo Andrić",
+  "Literature",
+  "writer",
+  1892,
+  "Illyria",
+  "Bosnia and Herzegovina",
+  "Europe",
+  [],
+  "Ivo_Andrić"
+ ],
+ [
+  "Peter Abelard",
+  "Ideas",
+  "philosopher",
+  1079,
+  "Le Pallet",
+  "France",
+  "Europe",
+  [
+   "Limbo",
+   "Empiricists",
+   "Nominalists"
+  ],
+  "Peter_Abelard"
+ ],
+ [
+  "Charles H. Townes",
+  "Science",
+  "physicist",
+  1915,
+  "Greenville, South Carolina",
+  "United States",
+  "North America",
+  [
+   "Laser researchers",
+   "Duke University alumni",
+   "Scientists at Bell Labs"
+  ],
+  "Charles_H._Townes"
+ ],
+ [
+  "Ammianus Marcellinus",
+  "Literature",
+  "writer",
+  330,
+  "Roman Syria",
+  "Türkiye",
+  "Asia",
+  [
+   "Latin historians",
+   "Roman-era Greeks"
+  ],
+  "Ammianus_Marcellinus"
+ ],
+ [
+  "Garrincha",
+  "Sport",
+  "soccer player",
+  1933,
+  "Magé",
+  "Brazil",
+  "South America",
+  [
+   "Botafogo FR players",
+   "CR Flamengo footballers"
+  ],
+  "Garrincha"
+ ],
+ [
+  "Leucippus",
+  "Ideas",
+  "philosopher",
+  -500,
+  "Miletus",
+  "Türkiye",
+  "Asia",
+  [
+   "Ancient Greek physicists",
+   "Presocratic philosophers",
+   "Ancient Greek metaphysicians"
+  ],
+  "Leucippus"
+ ],
+ [
+  "Richard Stallman",
+  "Science",
+  "computer scientist",
+  1953,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "GNU people"
+  ],
+  "Richard_Stallman"
+ ],
+ [
+  "Edmund Husserl",
+  "Ideas",
+  "philosopher",
+  1859,
+  "Prostějov",
+  "Czechia",
+  "Europe",
+  [
+   "Platonists"
+  ],
+  "Edmund_Husserl"
+ ],
+ [
+  "Elizabeth Taylor",
+  "Screen",
+  "actor",
+  1932,
+  "Hampstead Garden Suburb",
+  "United Kingdom",
+  "Europe",
+  [
+   "Gay icon",
+   "BAFTA fellows",
+   "Women founders"
+  ],
+  "Elizabeth_Taylor"
+ ],
+ [
+  "Marvin Gaye",
+  "Music",
+  "singer",
+  1939,
+  "Washington, D.C.",
+  "United States",
+  "North America",
+  [
+   "Gordy family",
+   "Soul drummers",
+   "Motown artists"
+  ],
+  "Marvin_Gaye"
+ ],
+ [
+  "Jim Morrison",
+  "Music",
+  "singer",
+  1943,
+  "Melbourne, Florida",
+  "United States",
+  "North America",
+  [
+   "The Doors members",
+   "American baritones"
+  ],
+  "Jim_Morrison"
+ ],
+ [
+  "Svante Arrhenius",
+  "Science",
+  "chemist",
+  1859,
+  "Vik Castle",
+  "Sweden",
+  "Europe",
+  [
+   "Swedish Nobel laureates",
+   "Swedish physical chemists"
+  ],
+  "Svante_Arrhenius"
+ ],
+ [
+  "Wilhelm Wundt",
+  "Ideas",
+  "psychologist",
+  1832,
+  "Mannheim",
+  "Germany",
+  "Europe",
+  [
+   "Physicians from Mannheim",
+   "19th-century psychologists",
+   "Experimental psychologists"
+  ],
+  "Wilhelm_Wundt"
+ ],
+ [
+  "Bud Spencer",
+  "Screen",
+  "actor",
+  1929,
+  "Naples",
+  "Italy",
+  "Europe",
+  [
+   "Pseudonymous actors",
+   "Swimmers from Naples",
+   "Swimmers of Fiamme Oro"
+  ],
+  "Bud_Spencer"
+ ],
+ [
+  "Pieter Zeeman",
+  "Science",
+  "physicist",
+  1865,
+  "Zonnemaire",
+  "Netherlands",
+  "Europe",
+  [
+   "Quantum physicists",
+   "Dutch Nobel laureates"
+  ],
+  "Pieter_Zeeman"
+ ],
+ [
+  "Robert Falcon Scott",
+  "Exploration",
+  "explorer",
+  1868,
+  "Plymouth",
+  "United Kingdom",
+  "Europe",
+  [
+   "English explorers",
+   "Royal Navy captains",
+   "Royal Navy officers"
+  ],
+  "Robert_Falcon_Scott"
+ ],
+ [
+  "Plácido Domingo",
+  "Music",
+  "singer",
+  1941,
+  "Madrid",
+  "Spain",
+  "Europe",
+  [],
+  "Plácido_Domingo"
+ ],
+ [
+  "Sully Prudhomme",
+  "Literature",
+  "writer",
+  1839,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Symbolist poets",
+   "Poets from Paris"
+  ],
+  "Sully_Prudhomme"
+ ],
+ [
+  "Calvin Klein",
+  "Visual arts",
+  "fashion designer",
+  1942,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "Bisexual Jews",
+   "American bisexual men"
+  ],
+  "Calvin_Klein"
+ ],
+ [
+  "Henri de Toulouse-Lautrec",
+  "Visual arts",
+  "painter",
+  1864,
+  "Albi",
+  "France",
+  "Europe",
+  [
+   "Moulin Rouge",
+   "Counts of France"
+  ],
+  "Henri_de_Toulouse-Lautrec"
+ ],
+ [
+  "Jean de La Fontaine",
+  "Literature",
+  "writer",
+  1621,
+  "Château-Thierry",
+  "France",
+  "Europe",
+  [
+   "French fabulists",
+   "Occasional poets",
+   "French Christians"
+  ],
+  "Jean_de_La_Fontaine"
+ ],
+ [
+  "John Stith Pemberton",
+  "Science",
+  "chemist",
+  1831,
+  "Knoxville, Georgia",
+  "United States",
+  "North America",
+  [
+   "Coca-Cola people",
+   "American Freemasons",
+   "19th-century American inventors"
+  ],
+  "John_Stith_Pemberton"
+ ],
+ [
+  "Edwin McMillan",
+  "Science",
+  "chemist",
+  1907,
+  "Redondo Beach, California",
+  "United States",
+  "North America",
+  [
+   "Rare earth scientists",
+   "American Nobel laureates",
+   "Manhattan Project people"
+  ],
+  "Edwin_McMillan"
+ ],
+ [
+  "Samuel Morse",
+  "Science",
+  "inventor",
+  1791,
+  "Charlestown, Boston",
+  "United States",
+  "North America",
+  [
+   "Yale College alumni",
+   "Painters from Boston"
+  ],
+  "Samuel_Morse"
+ ],
+ [
+  "Bruce Willis",
+  "Screen",
+  "actor",
+  1955,
+  "Idar-Oberstein",
+  "Germany",
+  "Europe",
+  [
+   "Demi Moore",
+   "Motown artists",
+   "Former Lutherans"
+  ],
+  "Bruce_Willis"
+ ],
+ [
+  "Clara Schumann",
+  "Music",
+  "musician",
+  1819,
+  "Leipzig",
+  "Germany",
+  "Europe",
+  [
+   "Johannes Brahms",
+   "Lieder composers",
+   "Composers for piano"
+  ],
+  "Clara_Schumann"
+ ],
+ [
+  "Ezra Pound",
+  "Literature",
+  "writer",
+  1885,
+  "Hailey, Idaho",
+  "United States",
+  "North America",
+  [
+   "Epic poets"
+  ],
+  "Ezra_Pound"
+ ],
+ [
+  "François Villon",
+  "Literature",
+  "writer",
+  1431,
+  "Paris",
+  "France",
+  "Europe",
+  [],
+  "François_Villon"
+ ],
+ [
+  "Camille Saint-Saëns",
+  "Music",
+  "composer",
+  1835,
+  "11th arrondissement of Paris",
+  "France",
+  "Europe",
+  [],
+  "Camille_Saint-Saëns"
+ ],
+ [
+  "Günter Grass",
+  "Literature",
+  "writer",
+  1927,
+  "Wrzeszcz",
+  "Poland",
+  "Europe",
+  [],
+  "Günter_Grass"
+ ],
+ [
+  "Al-Kindi",
+  "Ideas",
+  "philosopher",
+  801,
+  "Kufa",
+  "Iraq",
+  "Asia",
+  [],
+  "Al-Kindi"
+ ],
+ [
+  "Nicholas of Cusa",
+  "Ideas",
+  "philosopher",
+  1401,
+  "Bernkastel-Kues",
+  "Germany",
+  "Europe",
+  [
+   "Pantheists",
+   "Bishops of Brixen",
+   "Rhineland mystics"
+  ],
+  "Nicholas_of_Cusa"
+ ],
+ [
+  "Frank Sinatra",
+  "Music",
+  "singer",
+  1915,
+  "Hoboken, New Jersey",
+  "United States",
+  "North America",
+  [
+   "Rat Pack",
+   "Swing singers",
+   "Las Vegas shows"
+  ],
+  "Frank_Sinatra"
+ ],
+ [
+  "Fridtjof Nansen",
+  "Exploration",
+  "explorer",
+  1861,
+  "Oslo",
+  "Norway",
+  "Europe",
+  [
+   "Norwegian atheists",
+   "Diplomats from Oslo"
+  ],
+  "Fridtjof_Nansen"
+ ],
+ [
+  "Rudolf Steiner",
+  "Ideas",
+  "philosopher",
+  1861,
+  "Kingdom of Hungary",
+  "Hungary",
+  "Europe",
+  [
+   "Goethe scholars",
+   "Spiritual teachers"
+  ],
+  "Rudolf_Steiner"
+ ],
+ [
+  "Gregory of Nazianzus",
+  "Ideas",
+  "philosopher",
+  329,
+  "Arianzus",
+  "Türkiye",
+  "Asia",
+  [
+   "Church Fathers",
+   "Anglican saints",
+   "Patristic mystics"
+  ],
+  "Gregory_of_Nazianzus"
+ ],
+ [
+  "Caspar David Friedrich",
+  "Visual arts",
+  "painter",
+  1774,
+  "Greifswald",
+  "Germany",
+  "Europe",
+  [
+   "German Lutherans",
+   "19th-century mystics"
+  ],
+  "Caspar_David_Friedrich"
+ ],
+ [
+  "Johann Strauss I",
+  "Music",
+  "composer",
+  1804,
+  "Leopoldstadt",
+  "Austria",
+  "Europe",
+  [
+   "Romantic composers",
+   "Composers from Vienna",
+   "Austrian Roman Catholics"
+  ],
+  "Johann_Strauss_I"
+ ],
+ [
+  "Lev Vygotsky",
+  "Ideas",
+  "psychologist",
+  1896,
+  "Orsha",
+  "Belarus",
+  "Europe",
+  [
+   "Soviet Jews",
+   "Belarusian Jews"
+  ],
+  "Lev_Vygotsky"
+ ],
+ [
+  "Jean Cocteau",
+  "Literature",
+  "writer",
+  1889,
+  "Maisons-Laffitte",
+  "France",
+  "Europe",
+  [
+   "French poets",
+   "Christian poets"
+  ],
+  "Jean_Cocteau"
+ ],
+ [
+  "Évariste Galois",
+  "Science",
+  "mathematician",
+  1811,
+  "Bourg-la-Reine",
+  "France",
+  "Europe",
+  [],
+  "Évariste_Galois"
+ ],
+ [
+  "Friedrich Wilhelm Joseph Schelling",
+  "Ideas",
+  "philosopher",
+  1775,
+  "Leonberg",
+  "Germany",
+  "Europe",
+  [
+   "German idealists",
+   "German lecturers",
+   "German esotericists"
+  ],
+  "Friedrich_Wilhelm_Joseph_Schelling"
+ ],
+ [
+  "Nikolai Rimsky-Korsakov",
+  "Music",
+  "composer",
+  1844,
+  "Tikhvin",
+  "Russia",
+  "Europe",
+  [
+   "Russian atheists",
+   "Composers for piano"
+  ],
+  "Nikolai_Rimsky-Korsakov"
+ ],
+ [
+  "William Gilbert",
+  "Science",
+  "physicist",
+  1544,
+  "Colchester",
+  "United Kingdom",
+  "Europe",
+  [],
+  "William_Gilbert_(astronomer)"
+ ],
+ [
+  "August Strindberg",
+  "Literature",
+  "writer",
+  1849,
+  "Stockholm",
+  "Sweden",
+  "Europe",
+  [
+   "Irony theorists",
+   "Anti-monarchists",
+   "Modernist theatre"
+  ],
+  "August_Strindberg"
+ ],
+ [
+  "Heinrich Wilhelm Matthias Olbers",
+  "Science",
+  "astronomer",
+  1758,
+  "Bremen-Hemelingen",
+  "Germany",
+  "Europe",
+  [
+   "4 Vesta",
+   "Discoverers of comets",
+   "Discoverers of asteroids"
+  ],
+  "Heinrich_Wilhelm_Matthias_Olbers"
+ ],
+ [
+  "Luigi Galvani",
+  "Science",
+  "physicist",
+  1737,
+  "Bologna",
+  "Italy",
+  "Europe",
+  [
+   "Battery inventors",
+   "History of neuroscience",
+   "Italian Roman Catholics"
+  ],
+  "Luigi_Galvani"
+ ],
+ [
+  "Grace Hopper",
+  "Science",
+  "computer scientist",
+  1906,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "COBOL",
+   "WAVES personnel",
+   "Vassar College alumni"
+  ],
+  "Grace_Hopper"
+ ],
+ [
+  "Karl Jaspers",
+  "Ideas",
+  "philosopher",
+  1883,
+  "Oldenburg (city)",
+  "Germany",
+  "Europe",
+  [
+   "Psychosis",
+   "Existentialists",
+   "Psychopathology"
+  ],
+  "Karl_Jaspers"
+ ],
+ [
+  "Roland Barthes",
+  "Ideas",
+  "philosopher",
+  1915,
+  "Cherbourg-Octeville",
+  "France",
+  "Europe",
+  [],
+  "Roland_Barthes"
+ ],
+ [
+  "Herbert Spencer",
+  "Ideas",
+  "philosopher",
+  1820,
+  "Derby",
+  "United Kingdom",
+  "Europe",
+  [
+   "Lamarckism",
+   "Utilitarians",
+   "Social Darwinism"
+  ],
+  "Herbert_Spencer"
+ ],
+ [
+  "Charles Bukowski",
+  "Literature",
+  "writer",
+  1920,
+  "Andernach",
+  "Germany",
+  "Europe",
+  [
+   "Outlaw poets",
+   "German Buddhists",
+   "German agnostics"
+  ],
+  "Charles_Bukowski"
+ ],
+ [
+  "Antonio Salieri",
+  "Music",
+  "composer",
+  1750,
+  "Verona",
+  "Italy",
+  "Europe",
+  [
+   "Composers from Vienna",
+   "Italian Roman Catholics"
+  ],
+  "Antonio_Salieri"
+ ],
+ [
+  "Anthony van Dyck",
+  "Visual arts",
+  "painter",
+  1599,
+  "Antwerp",
+  "Belgium",
+  "Europe",
+  [
+   "Stepney family",
+   "Flemish etchers",
+   "Knights Bachelor"
+  ],
+  "Anthony_van_Dyck"
+ ],
+ [
+  "Ludwig Feuerbach",
+  "Ideas",
+  "philosopher",
+  1804,
+  "Landshut",
+  "Germany",
+  "Europe",
+  [
+   "Materialists",
+   "German atheists"
+  ],
+  "Ludwig_Feuerbach"
+ ],
+ [
+  "Gaetano Donizetti",
+  "Music",
+  "composer",
+  1797,
+  "Bergamo",
+  "Italy",
+  "Europe",
+  [
+   "Composers for piano",
+   "Musicians from Bergamo",
+   "Italian opera composers"
+  ],
+  "Gaetano_Donizetti"
+ ],
+ [
+  "Marcello Mastroianni",
+  "Screen",
+  "actor",
+  1924,
+  "Province of Frosinone",
+  "Italy",
+  "Europe",
+  [
+   "Italian escapees",
+   "Ciak d'oro winners"
+  ],
+  "Marcello_Mastroianni"
+ ],
+ [
+  "Andrea del Verrocchio",
+  "Visual arts",
+  "painter",
+  1435,
+  "Florence",
+  "Italy",
+  "Europe",
+  [
+   "Painters from Florence"
+  ],
+  "Andrea_del_Verrocchio"
+ ],
+ [
+  "Gérard Depardieu",
+  "Screen",
+  "actor",
+  1948,
+  "Châteauroux",
+  "France",
+  "Europe",
+  [],
+  "Gérard_Depardieu"
+ ],
+ [
+  "Theophrastus",
+  "Ideas",
+  "philosopher",
+  -371,
+  "Eresos",
+  "Greece",
+  "Europe",
+  [
+   "Ancient Eresians",
+   "Natural philosophers",
+   "Ancient Greek botanists"
+  ],
+  "Theophrastus"
+ ],
+ [
+  "Julio Iglesias",
+  "Music",
+  "singer",
+  1943,
+  "Madrid",
+  "Spain",
+  "Europe",
+  [
+   "Crooners",
+   "Melodiya artists",
+   "Latin pop singers"
+  ],
+  "Julio_Iglesias"
+ ],
+ [
+  "Michael Schumacher",
+  "Sport",
+  "racing driver",
+  1969,
+  "Hürth",
+  "Germany",
+  "Europe",
+  [
+   "HWA Team drivers",
+   "Team LeMans drivers"
+  ],
+  "Michael_Schumacher"
+ ],
+ [
+  "Andrea Palladio",
+  "Visual arts",
+  "architect",
+  1508,
+  "Padua",
+  "Italy",
+  "Europe",
+  [
+   "Architects from Padua",
+   "Palladian architecture",
+   "Italian Roman Catholics"
+  ],
+  "Andrea_Palladio"
+ ],
+ [
+  "Fra Angelico",
+  "Visual arts",
+  "painter",
+  1400,
+  "Vicchio",
+  "Italy",
+  "Europe",
+  [
+   "Fresco painters",
+   "Catholic painters",
+   "Italian Dominicans"
+  ],
+  "Fra_Angelico"
+ ],
+ [
+  "Jean-Baptiste Lully",
+  "Music",
+  "composer",
+  1632,
+  "Florence",
+  "Italy",
+  "Europe",
+  [
+   "Bisexual composers",
+   "French bisexual men",
+   "Immigrants to France"
+  ],
+  "Jean-Baptiste_Lully"
+ ],
+ [
+  "Sergei Eisenstein",
+  "Screen",
+  "film director",
+  1898,
+  "Riga",
+  "Latvia",
+  "Europe",
+  [
+   "Freudians",
+   "Film theorists",
+   "Freudo-Marxism"
+  ],
+  "Sergei_Eisenstein"
+ ],
+ [
+  "Jöns Jacob Berzelius",
+  "Science",
+  "chemist",
+  1779,
+  "Östergötland",
+  "Sweden",
+  "Europe",
+  [],
+  "Jöns_Jacob_Berzelius"
+ ],
+ [
+  "Paul Verlaine",
+  "Literature",
+  "writer",
+  1844,
+  "Metz",
+  "France",
+  "Europe",
+  [
+   "Arthur Rimbaud",
+   "Bisexual poets"
+  ],
+  "Paul_Verlaine"
+ ],
+ [
+  "Raymond Davis Jr.",
+  "Science",
+  "chemist",
+  1914,
+  "Washington, D.C.",
+  "United States",
+  "North America",
+  [
+   "American Nobel laureates",
+   "American physical chemists",
+   "Nobel laureates in Physics"
+  ],
+  "Raymond_Davis_Jr."
+ ],
+ [
+  "Jacques Lacan",
+  "Ideas",
+  "psychologist",
+  1901,
+  "3rd arrondissement of Paris",
+  "France",
+  "Europe",
+  [
+   "Critical theorists",
+   "Writers from Paris"
+  ],
+  "Jacques_Lacan"
+ ],
+ [
+  "Leonard Cohen",
+  "Music",
+  "musician",
+  1934,
+  "Westmount",
+  "Canada",
+  "North America",
+  [
+   "Jewish poets",
+   "Canadian buskers",
+   "Rinzai Buddhists"
+  ],
+  "Leonard_Cohen"
+ ],
+ [
+  "William Herschel",
+  "Science",
+  "astronomer",
+  1738,
+  "Hanover",
+  "Germany",
+  "Europe",
+  [
+   "Uranus",
+   "Deserters"
+  ],
+  "William_Herschel"
+ ],
+ [
+  "Hero of Alexandria",
+  "Science",
+  "mathematician",
+  10,
+  "Alexandria",
+  "Egypt",
+  "Africa",
+  [
+   "Hellenistic engineers",
+   "Ancient Greek engineers",
+   "Ancient Greek geometers"
+  ],
+  "Hero_of_Alexandria"
+ ],
+ [
+  "Paul Klee",
+  "Visual arts",
+  "painter",
+  1879,
+  "Münchenbuchsee",
+  "Switzerland",
+  "Europe",
+  [
+   "Artists from Bern",
+   "Swiss printmakers",
+   "Swiss art educators"
+  ],
+  "Paul_Klee"
+ ],
+ [
+  "René Magritte",
+  "Visual arts",
+  "painter",
+  1898,
+  "Lessines",
+  "Belgium",
+  "Europe",
+  [],
+  "René_Magritte"
+ ],
+ [
+  "Nicolas Cage",
+  "Screen",
+  "actor",
+  1964,
+  "Long Beach, California",
+  "United States",
+  "North America",
+  [
+   "Method actors",
+   "Coppola family",
+   "Pseudonymous actors"
+  ],
+  "Nicolas_Cage"
+ ],
+ [
+  "Porphyry",
+  "Ideas",
+  "philosopher",
+  233,
+  "Tyre, Lebanon",
+  "Lebanon",
+  "Asia",
+  [
+   "Neoplatonists",
+   "3rd-century Romans",
+   "4th-century Romans"
+  ],
+  "Porphyry_(philosopher)"
+ ],
+ [
+  "Nevill Francis Mott",
+  "Science",
+  "physicist",
+  1905,
+  "Leeds",
+  "United Kingdom",
+  "Europe",
+  [
+   "Knights Bachelor",
+   "English physicists",
+   "Royal Medal winners"
+  ],
+  "Nevill_Francis_Mott"
+ ],
+ [
+  "Debbie Reynolds",
+  "Screen",
+  "actor",
+  1932,
+  "El Paso, Texas",
+  "United States",
+  "North America",
+  [
+   "Film memorabilia",
+   "Women collectors",
+   "Dancers from Texas"
+  ],
+  "Debbie_Reynolds"
+ ],
+ [
+  "Pedro Álvares Cabral",
+  "Exploration",
+  "explorer",
+  1467,
+  "Belmonte, Portugal",
+  "Portugal",
+  "Europe",
+  [],
+  "Pedro_Álvares_Cabral"
+ ],
+ [
+  "Lemmy",
+  "Music",
+  "musician",
+  1945,
+  "Burslem",
+  "United Kingdom",
+  "Europe",
+  [
+   "Hawkwind members",
+   "English agnostics",
+   "Motörhead members"
+  ],
+  "Lemmy"
+ ],
+ [
+  "Artemisia Gentileschi",
+  "Visual arts",
+  "painter",
+  1593,
+  "Rome",
+  "Italy",
+  "Europe",
+  [
+   "Rape in Italy",
+   "Catholic painters"
+  ],
+  "Artemisia_Gentileschi"
+ ],
+ [
+  "Ernst Haeckel",
+  "Science",
+  "biologist",
+  1834,
+  "Potsdam",
+  "Germany",
+  "Europe",
+  [
+   "Pantheists"
+  ],
+  "Ernst_Haeckel"
+ ],
+ [
+  "Jeff Beck",
+  "Music",
+  "musician",
+  1944,
+  "Wallington, London",
+  "United Kingdom",
+  "Europe",
+  [
+   "EMI Records artists",
+   "Atco Records artists",
+   "Epic Records artists"
+  ],
+  "Jeff_Beck"
+ ],
+ [
+  "Dr. Seuss",
+  "Literature",
+  "writer",
+  1904,
+  "Springfield, Massachusetts",
+  "United States",
+  "North America",
+  [
+   "American humorists",
+   "RCA Records artists"
+  ],
+  "Dr._Seuss"
+ ],
+ [
+  "Nikolaus Otto",
+  "Science",
+  "inventor",
+  1832,
+  "Holzhausen an der Haide",
+  "Germany",
+  "Europe",
+  [],
+  "Nikolaus_Otto"
+ ],
+ [
+  "Paul Newman",
+  "Screen",
+  "actor",
+  1925,
+  "Shaker Heights, Ohio",
+  "United States",
+  "North America",
+  [
+   "Rolex people",
+   "Method actors",
+   "Audiobook narrators"
+  ],
+  "Paul_Newman"
+ ],
+ [
+  "John von Neumann",
+  "Science",
+  "mathematician",
+  1903,
+  "Budapest",
+  "Hungary",
+  "Europe",
+  [
+   "Algebraists",
+   "Set theorists"
+  ],
+  "John_von_Neumann"
+ ],
+ [
+  "Athanasius of Alexandria",
+  "Ideas",
+  "philosopher",
+  295,
+  "Alexandria",
+  "Egypt",
+  "Africa",
+  [
+   "Church Fathers",
+   "Anglican saints"
+  ],
+  "Athanasius_of_Alexandria"
+ ],
+ [
+  "Yukio Mishima",
+  "Literature",
+  "writer",
+  1925,
+  "Tokyo",
+  "Japan",
+  "Asia",
+  [
+   "Pantheists"
+  ],
+  "Yukio_Mishima"
+ ],
+ [
+  "Orlande de Lassus",
+  "Music",
+  "composer",
+  1534,
+  "Mons, Belgium",
+  "Belgium",
+  "Europe",
+  [],
+  "Orlande_de_Lassus"
+ ],
+ [
+  "Karl Adolph Gjellerup",
+  "Literature",
+  "writer",
+  1857,
+  "Roholte",
+  "Denmark",
+  "Europe",
+  [
+   "Danish atheists"
+  ],
+  "Karl_Adolph_Gjellerup"
+ ],
+ [
+  "Georges Braque",
+  "Visual arts",
+  "painter",
+  1882,
+  "Argenteuil",
+  "France",
+  "Europe",
+  [
+   "Fauvism",
+   "People of Montmartre"
+  ],
+  "Georges_Braque"
+ ],
+ [
+  "Charles Bronson",
+  "Screen",
+  "actor",
+  1921,
+  "Ehrenfeld, Pennsylvania",
+  "United States",
+  "North America",
+  [
+   "Pseudonymous actors"
+  ],
+  "Charles_Bronson"
+ ],
+ [
+  "Abel Tasman",
+  "Exploration",
+  "explorer",
+  1603,
+  "Lutjegast",
+  "Netherlands",
+  "Europe",
+  [
+   "Explorers of Australia",
+   "Explorers of New Zealand"
+  ],
+  "Abel_Tasman"
+ ],
+ [
+  "Tomaso Albinoni",
+  "Music",
+  "composer",
+  1671,
+  "Venice",
+  "Italy",
+  "Europe",
+  [
+   "Composers from Venice",
+   "Italian opera composers",
+   "Italian Baroque composers"
+  ],
+  "Tomaso_Albinoni"
+ ],
+ [
+  "Albert Speer",
+  "Visual arts",
+  "architect",
+  1905,
+  "Mannheim",
+  "Germany",
+  "Europe",
+  [
+   "German memoirists",
+   "Holocaust perpetrators",
+   "Architects from Mannheim"
+  ],
+  "Albert_Speer"
+ ],
+ [
+  "Aristarchus of Samos",
+  "Science",
+  "astronomer",
+  -311,
+  "Samos",
+  "Greece",
+  "Europe",
+  [
+   "Ancient Samians",
+   "Ancient Greek astronomers",
+   "3rd-century BC Greek writers"
+  ],
+  "Aristarchus_of_Samos"
+ ],
+ [
+  "E. T. A. Hoffmann",
+  "Literature",
+  "writer",
+  1776,
+  "Königsberg",
+  "Russia",
+  "Europe",
+  [
+   "German satirists",
+   "Composers for harp",
+   "Fairy tale writers"
+  ],
+  "E._T._A._Hoffmann"
+ ],
+ [
+  "Marcel Duchamp",
+  "Visual arts",
+  "artist",
+  1887,
+  "Blainville-Crevon",
+  "France",
+  "Europe",
+  [
+   "Dada",
+   "Oulipo members"
+  ],
+  "Marcel_Duchamp"
+ ],
+ [
+  "Adriano Celentano",
+  "Music",
+  "singer",
+  1938,
+  "Milan",
+  "Italy",
+  "Europe",
+  [
+   "Italian buskers",
+   "Folk-pop singers",
+   "Italian baritones"
+  ],
+  "Adriano_Celentano"
+ ],
+ [
+  "Roger Taylor",
+  "Music",
+  "musician",
+  1949,
+  "King's Lynn",
+  "United Kingdom",
+  "Europe",
+  [
+   "Conga players"
+  ],
+  "Roger_Taylor_(Queen_drummer)"
+ ],
+ [
+  "Srinivasa Ramanujan",
+  "Science",
+  "mathematician",
+  1887,
+  "Erode",
+  "India",
+  "Asia",
+  [
+   "Indian Hindus",
+   "Number theorists",
+   "Pi-related people"
+  ],
+  "Srinivasa_Ramanujan"
+ ],
+ [
+  "Rudolf Christoph Eucken",
+  "Ideas",
+  "philosopher",
+  1846,
+  "Aurich",
+  "Germany",
+  "Europe",
+  [
+   "German spiritualists"
+  ],
+  "Rudolf_Christoph_Eucken"
+ ],
+ [
+  "Anton Bruckner",
+  "Music",
+  "composer",
+  1824,
+  "Ansfelden",
+  "Austria",
+  "Europe",
+  [
+   "Choral composers",
+   "Organ improvisers",
+   "Composers from Linz"
+  ],
+  "Anton_Bruckner"
+ ],
+ [
+  "Diophantus",
+  "Science",
+  "mathematician",
+  201,
+  "Alexandria",
+  "Egypt",
+  "Africa",
+  [
+   "Number theorists",
+   "3rd-century writers",
+   "Roman-era Alexandrians"
+  ],
+  "Diophantus"
+ ],
+ [
+  "Leon Battista Alberti",
+  "Visual arts",
+  "architect",
+  1404,
+  "Genoa",
+  "Italy",
+  "Europe",
+  [
+   "Artist authors",
+   "Catholic poets"
+  ],
+  "Leon_Battista_Alberti"
+ ],
+ [
+  "Cato the Elder",
+  "Literature",
+  "writer",
+  -243,
+  "Tusculum",
+  "Italy",
+  "Europe",
+  [
+   "Latin historians",
+   "Roman agriculture"
+  ],
+  "Cato_the_Elder"
+ ],
+ [
+  "Roman Polanski",
+  "Screen",
+  "film director",
+  1933,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "French atheists",
+   "Jewish atheists",
+   "Polish atheists"
+  ],
+  "Roman_Polanski"
+ ],
+ [
+  "Cyrano de Bergerac",
+  "Literature",
+  "writer",
+  1619,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "French duellists",
+   "French satirists",
+   "Writers from Paris"
+  ],
+  "Cyrano_de_Bergerac"
+ ],
+ [
+  "Gerolamo Cardano",
+  "Science",
+  "mathematician",
+  1501,
+  "Pavia",
+  "Italy",
+  "Europe",
+  [
+   "Italian astrologers",
+   "Physicians from Pavia",
+   "Scientists from Pavia"
+  ],
+  "Gerolamo_Cardano"
+ ],
+ [
+  "D. W. Griffith",
+  "Screen",
+  "film director",
+  1875,
+  "Oldham County, Kentucky",
+  "United States",
+  "North America",
+  [
+   "Neo-Confederates",
+   "American Freemasons",
+   "United Artists people"
+  ],
+  "D._W._Griffith"
+ ],
+ [
+  "Guido of Arezzo",
+  "Music",
+  "composer",
+  991,
+  "Arezzo",
+  "Italy",
+  "Europe",
+  [
+   "Musical notation",
+   "Italian Benedictines"
+  ],
+  "Guido_of_Arezzo"
+ ],
+ [
+  "Vitus Bering",
+  "Exploration",
+  "explorer",
+  1681,
+  "Horsens",
+  "Denmark",
+  "Europe",
+  [
+   "Danish explorers",
+   "Explorers of Asia",
+   "Explorers of Alaska"
+  ],
+  "Vitus_Bering"
+ ],
+ [
+  "Jean-Antoine Watteau",
+  "Visual arts",
+  "painter",
+  1684,
+  "Valenciennes",
+  "France",
+  "Europe",
+  [],
+  "Jean-Antoine_Watteau"
+ ],
+ [
+  "Vladimir Nabokov",
+  "Literature",
+  "writer",
+  1899,
+  "Saint Petersburg",
+  "Russia",
+  "Europe",
+  [
+   "Chess composers",
+   "Russian refugees",
+   "Exophonic writers"
+  ],
+  "Vladimir_Nabokov"
+ ],
+ [
+  "Henry David Thoreau",
+  "Literature",
+  "writer",
+  1817,
+  "Concord, Massachusetts",
+  "United States",
+  "North America",
+  [
+   "Hikers",
+   "Pantheists",
+   "American nomads"
+  ],
+  "Henry_David_Thoreau"
+ ],
+ [
+  "Stefania Turkewich",
+  "Music",
+  "composer",
+  1898,
+  "Lviv",
+  "Ukraine",
+  "Europe",
+  [
+   "British composers",
+   "British music educators",
+   "Russian music educators"
+  ],
+  "Stefania_Turkewich"
+ ],
+ [
+  "Hipparchus",
+  "Science",
+  "astronomer",
+  -190,
+  "Nicaea",
+  "Türkiye",
+  "Asia",
+  [
+   "Ancient Greek inventors"
+  ],
+  "Hipparchus"
+ ],
+ [
+  "Vincenzo Bellini",
+  "Music",
+  "composer",
+  1801,
+  "Catania",
+  "Italy",
+  "Europe",
+  [
+   "Composers from Sicily",
+   "Musicians from Catania",
+   "Italian opera composers"
+  ],
+  "Vincenzo_Bellini"
+ ],
+ [
+  "Gina Lollobrigida",
+  "Screen",
+  "actor",
+  1927,
+  "Subiaco, Lazio",
+  "Italy",
+  "Europe",
+  [
+   "Italian activists",
+   "Italian sculptors"
+  ],
+  "Gina_Lollobrigida"
+ ],
+ [
+  "François Viète",
+  "Science",
+  "mathematician",
+  1540,
+  "Fontenay-le-Comte",
+  "France",
+  "Europe",
+  [],
+  "François_Viète"
+ ],
+ [
+  "Carlo Collodi",
+  "Literature",
+  "writer",
+  1826,
+  "Florence",
+  "Italy",
+  "Europe",
+  [
+   "Writers from Florence"
+  ],
+  "Carlo_Collodi"
+ ],
+ [
+  "Pier Paolo Pasolini",
+  "Screen",
+  "film director",
+  1922,
+  "Bologna",
+  "Italy",
+  "Europe",
+  [
+   "Gay poets",
+   "Pederasty",
+   "Gay painters"
+  ],
+  "Pier_Paolo_Pasolini"
+ ],
+ [
+  "David J. Thouless",
+  "Science",
+  "physicist",
+  1934,
+  "Bearsden",
+  "United Kingdom",
+  "Europe",
+  [
+   "British Nobel laureates",
+   "American Nobel laureates"
+  ],
+  "David_J._Thouless"
+ ],
+ [
+  "Plautus",
+  "Literature",
+  "writer",
+  -254,
+  "Sarsina",
+  "Italy",
+  "Europe",
+  [
+   "2nd-century BC Romans",
+   "3rd-century BC Romans",
+   "Old Latin-language writers"
+  ],
+  "Plautus"
+ ],
+ [
+  "Yasunari Kawabata",
+  "Literature",
+  "writer",
+  1899,
+  "Osaka",
+  "Japan",
+  "Asia",
+  [],
+  "Yasunari_Kawabata"
+ ],
+ [
+  "Giuseppe Meazza",
+  "Sport",
+  "soccer player",
+  1910,
+  "Milan",
+  "Italy",
+  "Europe",
+  [
+   "Serie A players",
+   "AC Milan players",
+   "Serie A managers"
+  ],
+  "Giuseppe_Meazza"
+ ],
+ [
+  "Arnold Schoenberg",
+  "Music",
+  "composer",
+  1874,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Austrian Jews",
+   "Brahms scholars"
+  ],
+  "Arnold_Schoenberg"
+ ],
+ [
+  "Edward Elgar",
+  "Music",
+  "composer",
+  1857,
+  "Lower Broadheath",
+  "United Kingdom",
+  "Europe",
+  [
+   "Choral composers",
+   "Knights Bachelor",
+   "Oratorio composers"
+  ],
+  "Edward_Elgar"
+ ],
+ [
+  "Giorgione",
+  "Visual arts",
+  "painter",
+  1478,
+  "Castelfranco Veneto",
+  "Italy",
+  "Europe",
+  [
+   "Pseudonymous painters",
+   "Italian Renaissance painters"
+  ],
+  "Giorgione"
+ ],
+ [
+  "Herbert von Karajan",
+  "Music",
+  "conductor",
+  1908,
+  "Salzburg",
+  "Austria",
+  "Europe",
+  [
+   "Austrian Nazis",
+   "RCA Records artists",
+   "Grammy Award winners"
+  ],
+  "Herbert_von_Karajan"
+ ],
+ [
+  "Terence Hill",
+  "Screen",
+  "actor",
+  1939,
+  "Venice",
+  "Italy",
+  "Europe",
+  [
+   "Pseudonymous actors",
+   "Italian film directors"
+  ],
+  "Terence_Hill"
+ ],
+ [
+  "Giovanni Pico della Mirandola",
+  "Ideas",
+  "philosopher",
+  1463,
+  "Mirandola",
+  "Italy",
+  "Europe",
+  [
+   "Neoplatonists",
+   "Counts in Italy",
+   "Christian mystics"
+  ],
+  "Giovanni_Pico_della_Mirandola"
+ ],
+ [
+  "Erik the Red",
+  "Exploration",
+  "explorer",
+  950,
+  "Jæren",
+  "Norway",
+  "Europe",
+  [
+   "Settlers",
+   "Germanic pagans",
+   "Viking warriors"
+  ],
+  "Erik_the_Red"
+ ],
+ [
+  "Kurt Gödel",
+  "Science",
+  "mathematician",
+  1906,
+  "Brno",
+  "Czechia",
+  "Europe",
+  [],
+  "Kurt_Gödel"
+ ],
+ [
+  "Dalida",
+  "Music",
+  "singer",
+  1933,
+  "Cairo",
+  "Egypt",
+  "Africa",
+  [
+   "French pop singers"
+  ],
+  "Dalida"
+ ],
+ [
+  "Michael Douglas",
+  "Screen",
+  "actor",
+  1944,
+  "New Brunswick, New Jersey",
+  "United States",
+  "North America",
+  [
+   "Dill family",
+   "American Reform Jews",
+   "New Jersey Democrats"
+  ],
+  "Michael_Douglas"
+ ],
+ [
+  "Christopher Lee",
+  "Screen",
+  "actor",
+  1922,
+  "Belgravia",
+  "United Kingdom",
+  "Europe",
+  [
+   "BAFTA fellows",
+   "Carandini family",
+   "Knights Bachelor"
+  ],
+  "Christopher_Lee"
+ ],
+ [
+  "H. P. Lovecraft",
+  "Literature",
+  "writer",
+  1890,
+  "Providence, Rhode Island",
+  "United States",
+  "North America",
+  [
+   "Ghostwriters",
+   "Materialists",
+   "Literary circles"
+  ],
+  "H._P._Lovecraft"
+ ],
+ [
+  "Giovanni Bellini",
+  "Visual arts",
+  "painter",
+  1430,
+  "Venice",
+  "Italy",
+  "Europe",
+  [
+   "Sibling artists",
+   "Catholic painters",
+   "Painters from Venice"
+  ],
+  "Giovanni_Bellini"
+ ],
+ [
+  "Samuel Beckett",
+  "Literature",
+  "writer",
+  1906,
+  "Foxrock",
+  "Ireland",
+  "Europe",
+  [
+   "Irish artists",
+   "Anti-natalists"
+  ],
+  "Samuel_Beckett"
+ ],
+ [
+  "Jürgen Habermas",
+  "Ideas",
+  "philosopher",
+  1929,
+  "Düsseldorf",
+  "Germany",
+  "Europe",
+  [],
+  "Jürgen_Habermas"
+ ],
+ [
+  "Charles Édouard Guillaume",
+  "Science",
+  "physicist",
+  1861,
+  "Fleurier",
+  "Switzerland",
+  "Europe",
+  [],
+  "Charles_Édouard_Guillaume"
+ ],
+ [
+  "Egon Schiele",
+  "Visual arts",
+  "painter",
+  1890,
+  "Tulln an der Donau",
+  "Austria",
+  "Europe",
+  [
+   "Wiener Werkstätte",
+   "Art Nouveau painters"
+  ],
+  "Egon_Schiele"
+ ],
+ [
+  "Eugène Ionesco",
+  "Literature",
+  "writer",
+  1909,
+  "Slatina, Romania",
+  "Romania",
+  "Europe",
+  [],
+  "Eugène_Ionesco"
+ ],
+ [
+  "Louis Daguerre",
+  "Science",
+  "inventor",
+  1787,
+  "Cormeilles-en-Parisis",
+  "France",
+  "Europe",
+  [
+   "French scenic designers",
+   "Pioneers of photography",
+   "19th-century French painters"
+  ],
+  "Louis_Daguerre"
+ ],
+ [
+  "Shah Rukh Khan",
+  "Screen",
+  "actor",
+  1965,
+  "New Delhi",
+  "India",
+  "Asia",
+  [
+   "Indian Muslims",
+   "Hindi film producers"
+  ],
+  "Shah_Rukh_Khan"
+ ],
+ [
+  "Umm Kulthum",
+  "Music",
+  "singer",
+  1898,
+  "El Senbellawein",
+  "Egypt",
+  "Africa",
+  [
+   "Contraltos",
+   "Egyptian nationalists",
+   "Egyptian film actresses"
+  ],
+  "Umm_Kulthum"
+ ],
+ [
+  "Ivan Turgenev",
+  "Literature",
+  "writer",
+  1818,
+  "Oryol",
+  "Russia",
+  "Europe",
+  [
+   "Russian agnostics",
+   "Russian–French translators"
+  ],
+  "Ivan_Turgenev"
+ ],
+ [
+  "Konrad Lorenz",
+  "Science",
+  "biologist",
+  1903,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Ethologists",
+   "Austrian Nazis",
+   "Scientists from Vienna"
+  ],
+  "Konrad_Lorenz"
+ ],
+ [
+  "Ingrid Bergman",
+  "Screen",
+  "actor",
+  1915,
+  "Stockholm",
+  "Sweden",
+  "Europe",
+  [
+   "Rossellini family",
+   "Swedish Lutherans",
+   "Tony Award winners"
+  ],
+  "Ingrid_Bergman"
+ ],
+ [
+  "Georg Philipp Telemann",
+  "Music",
+  "composer",
+  1681,
+  "Magdeburg",
+  "Germany",
+  "Europe",
+  [
+   "Oratorio composers",
+   "Composers for viola",
+   "Composers from Hamburg"
+  ],
+  "Georg_Philipp_Telemann"
+ ],
+ [
+  "Luca Pacioli",
+  "Science",
+  "mathematician",
+  1445,
+  "Sansepolcro",
+  "Italy",
+  "Europe",
+  [
+   "Magic squares",
+   "Number theorists",
+   "Leonardo da Vinci"
+  ],
+  "Luca_Pacioli"
+ ],
+ [
+  "Mencius",
+  "Ideas",
+  "philosopher",
+  -372,
+  "Zoucheng",
+  "China",
+  "Asia",
+  [
+   "Humanists",
+   "Epistemologists"
+  ],
+  "Mencius"
+ ],
+ [
+  "August Kekulé",
+  "Science",
+  "chemist",
+  1829,
+  "Darmstadt",
+  "Germany",
+  "Europe",
+  [],
+  "August_Kekulé"
+ ],
+ [
+  "Philip Warren Anderson",
+  "Science",
+  "physicist",
+  1923,
+  "Indianapolis",
+  "United States",
+  "North America",
+  [],
+  "Philip_Warren_Anderson"
+ ],
+ [
+  "Catherine Deneuve",
+  "Screen",
+  "actor",
+  1943,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Dorléac family",
+   "French activists",
+   "Audiobook narrators"
+  ],
+  "Catherine_Deneuve"
+ ],
+ [
+  "Domenico Ghirlandaio",
+  "Visual arts",
+  "painter",
+  1448,
+  "Florence",
+  "Italy",
+  "Europe",
+  [
+   "Fresco painters",
+   "Catholic painters"
+  ],
+  "Domenico_Ghirlandaio"
+ ],
+ [
+  "Woody Allen",
+  "Screen",
+  "film director",
+  1935,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "BAFTA fellows",
+   "Farrow family",
+   "American parodists"
+  ],
+  "Woody_Allen"
+ ],
+ [
+  "Diego Rivera",
+  "Visual arts",
+  "painter",
+  1886,
+  "Guanajuato (city)",
+  "Mexico",
+  "North America",
+  [
+   "Frida Kahlo",
+   "AMORC members",
+   "Cubist artists"
+  ],
+  "Diego_Rivera"
+ ],
+ [
+  "Jimi Hendrix",
+  "Music",
+  "musician",
+  1942,
+  "Seattle",
+  "United States",
+  "North America",
+  [
+   "PPX artists",
+   "Culture of Seattle",
+   "Sue Records artists"
+  ],
+  "Jimi_Hendrix"
+ ],
+ [
+  "Johann Gottfried Herder",
+  "Ideas",
+  "philosopher",
+  1744,
+  "Morąg",
+  "Poland",
+  "Europe",
+  [
+   "Sturm und Drang",
+   "German ethicists",
+   "German idealists"
+  ],
+  "Johann_Gottfried_Herder"
+ ],
+ [
+  "Henryk Sienkiewicz",
+  "Literature",
+  "writer",
+  1846,
+  "Wola Okrzejska",
+  "Poland",
+  "Europe",
+  [
+   "Jauch family",
+   "Clan of Oszyk",
+   "Polish nobility"
+  ],
+  "Henryk_Sienkiewicz"
+ ],
+ [
+  "Viktor Frankl",
+  "Ideas",
+  "psychologist",
+  1905,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Jewish physicians",
+   "Psychology writers"
+  ],
+  "Viktor_Frankl"
+ ],
+ [
+  "Harrison Ford",
+  "Screen",
+  "actor",
+  1942,
+  "Chicago",
+  "United States",
+  "North America",
+  [
+   "American carpenters",
+   "California Democrats",
+   "Aviators from Illinois"
+  ],
+  "Harrison_Ford"
+ ],
+ [
+  "Montserrat Caballé",
+  "Music",
+  "singer",
+  1933,
+  "Barcelona",
+  "Spain",
+  "Europe",
+  [],
+  "Montserrat_Caballé"
+ ],
+ [
+  "Jean-Michel Jarre",
+  "Music",
+  "musician",
+  1948,
+  "Lyon",
+  "France",
+  "Europe",
+  [
+   "French keyboardists",
+   "Musicians from Lyon",
+   "Electronic composers"
+  ],
+  "Jean-Michel_Jarre"
+ ],
+ [
+  "Tomas Tranströmer",
+  "Literature",
+  "writer",
+  1931,
+  "Stockholm",
+  "Sweden",
+  "Europe",
+  [],
+  "Tomas_Tranströmer"
+ ],
+ [
+  "Guillaume Apollinaire",
+  "Literature",
+  "writer",
+  1880,
+  "Rome",
+  "Italy",
+  "Europe",
+  [],
+  "Guillaume_Apollinaire"
+ ],
+ [
+  "Jean Racine",
+  "Literature",
+  "writer",
+  1639,
+  "La Ferté-Milon",
+  "France",
+  "Europe",
+  [
+   "Jansenists",
+   "French Roman Catholics"
+  ],
+  "Jean_Racine"
+ ],
+ [
+  "Chuck Norris",
+  "Screen",
+  "actor",
+  1940,
+  "Ryan, Oklahoma",
+  "United States",
+  "North America",
+  [
+   "Baptist writers",
+   "Southern Baptists",
+   "Texas Republicans"
+  ],
+  "Chuck_Norris"
+ ],
+ [
+  "Kazimir Malevich",
+  "Visual arts",
+  "painter",
+  1879,
+  "Kyiv",
+  "Ukraine",
+  "Europe",
+  [
+   "Soviet painters",
+   "Futurist painters",
+   "Painters from Kyiv"
+  ],
+  "Kazimir_Malevich"
+ ],
+ [
+  "Aram Khachaturian",
+  "Music",
+  "composer",
+  1903,
+  "Tbilisi",
+  "Georgia",
+  "Asia",
+  [
+   "Soviet atheists",
+   "Ballet composers",
+   "Soviet Armenians"
+  ],
+  "Aram_Khachaturian"
+ ],
+ [
+  "Anthony Quinn",
+  "Screen",
+  "actor",
+  1915,
+  "Chihuahua City",
+  "Mexico",
+  "North America",
+  [
+   "Pseudonymous actors",
+   "Mexican evangelicals",
+   "20th-century evangelicals"
+  ],
+  "Anthony_Quinn"
+ ],
+ [
+  "Carl Maria von Weber",
+  "Music",
+  "composer",
+  1786,
+  "Eutin",
+  "Germany",
+  "Europe",
+  [
+   "Composers for piano"
+  ],
+  "Carl_Maria_von_Weber"
+ ],
+ [
+  "Nicolas Appert",
+  "Science",
+  "inventor",
+  1749,
+  "Châlons-en-Champagne",
+  "France",
+  "Europe",
+  [
+   "French chefs",
+   "Food preservation",
+   "18th-century French inventors"
+  ],
+  "Nicolas_Appert"
+ ],
+ [
+  "Gustav Kirchhoff",
+  "Science",
+  "physicist",
+  1824,
+  "Königsberg",
+  "Russia",
+  "Europe",
+  [
+   "Rare earth scientists",
+   "German spectroscopists",
+   "German fluid dynamicists"
+  ],
+  "Gustav_Kirchhoff"
+ ],
+ [
+  "John of Damascus",
+  "Ideas",
+  "philosopher",
+  676,
+  "Damascus",
+  "Syria",
+  "Asia",
+  [
+   "Christians",
+   "Neoplatonists"
+  ],
+  "John_of_Damascus"
+ ],
+ [
+  "Hedy Lamarr",
+  "Screen",
+  "actor",
+  1914,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Inventors",
+   "Radio pioneers"
+  ],
+  "Hedy_Lamarr"
+ ],
+ [
+  "Ulugh Beg",
+  "Science",
+  "astronomer",
+  1394,
+  "Soltaniyeh",
+  "Iran",
+  "Asia",
+  [
+   "Timurid monarchs",
+   "15th-century Muslims"
+  ],
+  "Ulugh_Beg"
+ ],
+ [
+  "Elias Canetti",
+  "Literature",
+  "writer",
+  1905,
+  "Ruse, Bulgaria",
+  "Bulgaria",
+  "Europe",
+  [
+   "Swiss essayists",
+   "Austrian essayists",
+   "Bulgarian refugees"
+  ],
+  "Elias_Canetti"
+ ],
+ [
+  "Jean-François Millet",
+  "Visual arts",
+  "painter",
+  1814,
+  "Gréville-Hague",
+  "France",
+  "Europe",
+  [],
+  "Jean-François_Millet"
+ ],
+ [
+  "Daniel Gabriel Fahrenheit",
+  "Science",
+  "physicist",
+  1686,
+  "Gdańsk",
+  "Poland",
+  "Europe",
+  [
+   "Scientists from Gdańsk",
+   "Fellows of the Royal Society",
+   "Creators of temperature scales"
+  ],
+  "Daniel_Gabriel_Fahrenheit"
+ ],
+ [
+  "Niels Henrik Abel",
+  "Science",
+  "mathematician",
+  1802,
+  "Nedstrand",
+  "Norway",
+  "Europe",
+  [
+   "Group theorists",
+   "Norwegian Lutherans"
+  ],
+  "Niels_Henrik_Abel"
+ ],
+ [
+  "Karl Landsteiner",
+  "Science",
+  "biologist",
+  1868,
+  "Baden bei Wien",
+  "Austria",
+  "Europe",
+  [
+   "Austrian Jews",
+   "Jewish physicians",
+   "Austrian pathologists"
+  ],
+  "Karl_Landsteiner"
+ ],
+ [
+  "Patti Smith",
+  "Music",
+  "singer",
+  1946,
+  "Chicago",
+  "United States",
+  "North America",
+  [
+   "Punk poets",
+   "Outlaw poets",
+   "American Buddhists"
+  ],
+  "Patti_Smith"
+ ],
+ [
+  "Meryl Streep",
+  "Screen",
+  "actor",
+  1949,
+  "Summit, New Jersey",
+  "United States",
+  "North America",
+  [
+   "Audiobook narrators",
+   "Former Presbyterians",
+   "Obie Award recipients"
+  ],
+  "Meryl_Streep"
+ ],
+ [
+  "Brian Josephson",
+  "Science",
+  "physicist",
+  1940,
+  "Cardiff",
+  "United Kingdom",
+  "Europe",
+  [
+   "Welsh Jews",
+   "Cold fusion",
+   "British Jews"
+  ],
+  "Brian_Josephson"
+ ],
+ [
+  "Aristippus",
+  "Ideas",
+  "philosopher",
+  -434,
+  "Cyrene, Libya",
+  "Libya",
+  "Africa",
+  [
+   "Cyrenean Greeks",
+   "Pupils of Socrates",
+   "Cyrenaic philosophers"
+  ],
+  "Aristippus"
+ ],
+ [
+  "Rudolf Diesel",
+  "Science",
+  "inventor",
+  1858,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "French emigrants",
+   "Missing German people",
+   "Engineers from Bavaria"
+  ],
+  "Rudolf_Diesel"
+ ],
+ [
+  "Cai Lun",
+  "Science",
+  "inventor",
+  48,
+  "Leiyang",
+  "China",
+  "Asia",
+  [
+   "Chinese inventors"
+  ],
+  "Cai_Lun"
+ ],
+ [
+  "George Berkeley",
+  "Ideas",
+  "philosopher",
+  1685,
+  "Dysart Castle",
+  "Ireland",
+  "Europe",
+  [
+   "Idealists",
+   "Empiricists",
+   "Deans of Derry"
+  ],
+  "George_Berkeley"
+ ],
+ [
+  "Guillaume Du Fay",
+  "Music",
+  "composer",
+  1397,
+  "Beersel",
+  "Belgium",
+  "Europe",
+  [
+   "French Renaissance composers"
+  ],
+  "Guillaume_Du_Fay"
+ ],
+ [
+  "Elizabeth Barrett Browning",
+  "Literature",
+  "writer",
+  1806,
+  "Coxhoe",
+  "United Kingdom",
+  "Europe",
+  [
+   "Epic poets",
+   "Sonneteers",
+   "Victorian poets"
+  ],
+  "Elizabeth_Barrett_Browning"
+ ],
+ [
+  "Pierre-Joseph Proudhon",
+  "Ideas",
+  "philosopher",
+  1809,
+  "Besançon",
+  "France",
+  "Europe",
+  [
+   "Mutualists",
+   "Anarchist writers",
+   "Anti-consumerists"
+  ],
+  "Pierre-Joseph_Proudhon"
+ ],
+ [
+  "William Ramsay",
+  "Science",
+  "chemist",
+  1852,
+  "Glasgow",
+  "United Kingdom",
+  "Europe",
+  [
+   "Noble gases",
+   "Industrial gases",
+   "Scottish knights"
+  ],
+  "William_Ramsay"
+ ],
+ [
+  "Piero della Francesca",
+  "Visual arts",
+  "painter",
+  1415,
+  "Sansepolcro",
+  "Italy",
+  "Europe",
+  [
+   "Artist authors",
+   "Catholic painters",
+   "Medieval geometers"
+  ],
+  "Piero_della_Francesca"
+ ],
+ [
+  "Toshiro Mifune",
+  "Screen",
+  "actor",
+  1920,
+  "Qingdao",
+  "China",
+  "Asia",
+  [
+   "Japanese Christians",
+   "Japanese Methodists"
+  ],
+  "Toshiro_Mifune"
+ ],
+ [
+  "J. M. W. Turner",
+  "Visual arts",
+  "painter",
+  1775,
+  "Covent Garden",
+  "United Kingdom",
+  "Europe",
+  [
+   "Tate galleries",
+   "Royal Academicians",
+   "English printmakers"
+  ],
+  "J._M._W._Turner"
+ ],
+ [
+  "Carl von Clausewitz",
+  "Ideas",
+  "philosopher",
+  1780,
+  "Burg bei Magdeburg",
+  "Germany",
+  "Europe",
+  [
+   "Military theorists",
+   "Political realists",
+   "Philosophers of war"
+  ],
+  "Carl_von_Clausewitz"
+ ],
+ [
+  "Ja'far al-Sadiq",
+  "Science",
+  "astronomer",
+  702,
+  "Medina",
+  "Saudi Arabia",
+  "Asia",
+  [
+   "Twelve Imams",
+   "Ismaili imams"
+  ],
+  "Ja'far_al-Sadiq"
+ ],
+ [
+  "Novalis",
+  "Literature",
+  "writer",
+  1772,
+  "Wiederstedt",
+  "Germany",
+  "Europe",
+  [
+   "Romantic poets",
+   "German Lutherans",
+   "German idealists"
+  ],
+  "Novalis"
+ ],
+ [
+  "Heinrich Böll",
+  "Literature",
+  "writer",
+  1917,
+  "Cologne",
+  "Germany",
+  "Europe",
+  [],
+  "Heinrich_Böll"
+ ],
+ [
+  "Gabriel Lippmann",
+  "Science",
+  "physicist",
+  1845,
+  "Bonnevoie",
+  "Luxembourg",
+  "Europe",
+  [
+   "Color scientists",
+   "Jewish physicists",
+   "Luxembourgian Jews"
+  ],
+  "Gabriel_Lippmann"
+ ],
+ [
+  "Robert Louis Stevenson",
+  "Literature",
+  "writer",
+  1850,
+  "Edinburgh",
+  "United Kingdom",
+  "Europe",
+  [
+   "Clan Balfour",
+   "Lallans poets",
+   "Samoan writers"
+  ],
+  "Robert_Louis_Stevenson"
+ ],
+ [
+  "Jean-Philippe Rameau",
+  "Music",
+  "composer",
+  1683,
+  "Dijon",
+  "France",
+  "Europe",
+  [
+   "Musicians from Dijon",
+   "French music theorists",
+   "French opera composers"
+  ],
+  "Jean-Philippe_Rameau"
+ ],
+ [
+  "Walter Scott",
+  "Literature",
+  "writer",
+  1771,
+  "Edinburgh",
+  "United Kingdom",
+  "Europe",
+  [
+   "Romantic poets",
+   "British medievalists",
+   "Historians of Scotland"
+  ],
+  "Walter_Scott"
+ ],
+ [
+  "Alan Rickman",
+  "Screen",
+  "actor",
+  1946,
+  "London",
+  "United Kingdom",
+  "Europe",
+  [
+   "English film directors"
+  ],
+  "Alan_Rickman"
+ ],
+ [
+  "Pindar",
+  "Literature",
+  "writer",
+  -517,
+  "Boeotia",
+  "Greece",
+  "Europe",
+  [
+   "Ancient Thebans",
+   "Nine Lyric Poets"
+  ],
+  "Pindar"
+ ],
+ [
+  "André Breton",
+  "Literature",
+  "writer",
+  1896,
+  "Tinchebray",
+  "France",
+  "Europe",
+  [],
+  "André_Breton"
+ ],
+ [
+  "Erik Erikson",
+  "Ideas",
+  "psychologist",
+  1902,
+  "Frankfurt",
+  "Germany",
+  "Europe",
+  [
+   "Ego psychology",
+   "German Christians",
+   "American Christians"
+  ],
+  "Erik_Erikson"
+ ],
+ [
+  "K. Alex Müller",
+  "Science",
+  "physicist",
+  1927,
+  "Basel",
+  "Switzerland",
+  "Europe",
+  [],
+  "K._Alex_Müller"
+ ],
+ [
+  "Jacques Derrida",
+  "Ideas",
+  "philosopher",
+  1930,
+  "El Biar",
+  "Algeria",
+  "Africa",
+  [
+   "Pieds-noirs"
+  ],
+  "Jacques_Derrida"
+ ],
+ [
+  "Demis Roussos",
+  "Music",
+  "singer",
+  1946,
+  "Alexandria",
+  "Egypt",
+  "Africa",
+  [
+   "Greek tenors",
+   "Greek rock singers",
+   "Greek laïko singers"
+  ],
+  "Demis_Roussos"
+ ],
+ [
+  "Will Smith",
+  "Screen",
+  "actor",
+  1968,
+  "Philadelphia",
+  "United States",
+  "North America",
+  [
+   "Pop rappers",
+   "Polyamorous people"
+  ],
+  "Will_Smith"
+ ],
+ [
+  "Enrico Caruso",
+  "Music",
+  "singer",
+  1873,
+  "Naples",
+  "Italy",
+  "Europe",
+  [
+   "Italian tenors",
+   "Italian singers",
+   "Singers from Naples"
+  ],
+  "Enrico_Caruso"
+ ],
+ [
+  "Xuanzang",
+  "Exploration",
+  "explorer",
+  602,
+  "Luoyang",
+  "China",
+  "Asia",
+  [
+   "Monks of Nalanda",
+   "Buddhism in China",
+   "Chinese explorers"
+  ],
+  "Xuanzang"
+ ],
+ [
+  "John Dewey",
+  "Ideas",
+  "psychologist",
+  1859,
+  "Burlington, Vermont",
+  "United States",
+  "North America",
+  [
+   "Pragmatists"
+  ],
+  "John_Dewey"
+ ],
+ [
+  "Wilhelm Wien",
+  "Science",
+  "physicist",
+  1864,
+  "Baltiysky District, Kaliningrad Oblast",
+  "Russia",
+  "Europe",
+  [
+   "German Nobel laureates",
+   "Nobel laureates in Physics",
+   "German theoretical physicists"
+  ],
+  "Wilhelm_Wien"
+ ],
+ [
+  "Adolf Windaus",
+  "Science",
+  "chemist",
+  1876,
+  "Berlin",
+  "Germany",
+  "Europe",
+  [
+   "German Nobel laureates",
+   "Scientists from Berlin",
+   "20th-century German chemists"
+  ],
+  "Adolf_Windaus"
+ ],
+ [
+  "Wisława Szymborska",
+  "Literature",
+  "writer",
+  1923,
+  "Bnin, Kórnik",
+  "Poland",
+  "Europe",
+  [],
+  "Wisława_Szymborska"
+ ],
+ [
+  "Liam Neeson",
+  "Screen",
+  "actor",
+  1952,
+  "Ballymena",
+  "United Kingdom",
+  "Europe",
+  [
+   "Redgrave family",
+   "Audiobook narrators"
+  ],
+  "Liam_Neeson"
+ ],
+ [
+  "Gaspard-Gustave de Coriolis",
+  "Science",
+  "physicist",
+  1792,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Corps des ponts",
+   "French physicists",
+   "Scientists from Paris"
+  ],
+  "Gaspard-Gustave_de_Coriolis"
+ ],
+ [
+  "Buckminster Fuller",
+  "Visual arts",
+  "architect",
+  1895,
+  "Milton, Massachusetts",
+  "United States",
+  "North America",
+  [
+   "Refusal of work",
+   "American humanists"
+  ],
+  "Buckminster_Fuller"
+ ],
+ [
+  "Vivien Leigh",
+  "Screen",
+  "actor",
+  1913,
+  "Darjeeling",
+  "India",
+  "Asia",
+  [
+   "Olivier family",
+   "Laurence Olivier",
+   "Wives of knights"
+  ],
+  "Vivien_Leigh"
+ ],
+ [
+  "Louis Sullivan",
+  "Visual arts",
+  "architect",
+  1856,
+  "Boston",
+  "United States",
+  "North America",
+  [
+   "Organic architecture",
+   "Skyscraper architects",
+   "Architects from Boston"
+  ],
+  "Louis_Sullivan"
+ ],
+ [
+  "Andrea Mantegna",
+  "Visual arts",
+  "painter",
+  1431,
+  "Isola Mantegna",
+  "Italy",
+  "Europe",
+  [
+   "Catholic painters",
+   "Italian engravers",
+   "Catholic engravers"
+  ],
+  "Andrea_Mantegna"
+ ],
+ [
+  "James Dean",
+  "Screen",
+  "actor",
+  1931,
+  "Marion, Indiana",
+  "United States",
+  "North America",
+  [
+   "Gay icon",
+   "Method actors",
+   "American Quakers"
+  ],
+  "James_Dean"
+ ],
+ [
+  "Steven Seagal",
+  "Screen",
+  "actor",
+  1952,
+  "Lansing, Michigan",
+  "United States",
+  "North America",
+  [
+   "American lamas"
+  ],
+  "Steven_Seagal"
+ ],
+ [
+  "Andrew Lloyd Webber",
+  "Music",
+  "composer",
+  1948,
+  "Kensington",
+  "United Kingdom",
+  "Europe",
+  [
+   "Knights Bachelor",
+   "English agnostics",
+   "Brit Award winners"
+  ],
+  "Andrew_Lloyd_Webber"
+ ],
+ [
+  "Kirk Douglas",
+  "Screen",
+  "actor",
+  1916,
+  "Amsterdam, New York",
+  "United States",
+  "North America",
+  [
+   "Dill family",
+   "Jewish bloggers",
+   "American bloggers"
+  ],
+  "Kirk_Douglas"
+ ],
+ [
+  "Tina Turner",
+  "Music",
+  "singer",
+  1939,
+  "Brownsville, Tennessee",
+  "United States",
+  "North America",
+  [
+   "Swiss Buddhists",
+   "Swiss memoirists",
+   "American Buddhists"
+  ],
+  "Tina_Turner"
+ ],
+ [
+  "John Milton",
+  "Literature",
+  "writer",
+  1608,
+  "Bread Street",
+  "United Kingdom",
+  "Europe",
+  [
+   "Epic poets",
+   "Sonneteers",
+   "Pamphleteers"
+  ],
+  "John_Milton"
+ ],
+ [
+  "Alain Prost",
+  "Sport",
+  "racing driver",
+  1955,
+  "Lorette, Loire",
+  "France",
+  "Europe",
+  [
+   "BMW M drivers",
+   "Oreca drivers",
+   "Alpine F1 Team"
+  ],
+  "Alain_Prost"
+ ],
+ [
+  "John Wayne",
+  "Screen",
+  "actor",
+  1907,
+  "Winterset, Iowa",
+  "United States",
+  "North America",
+  [
+   "MPAPAI members",
+   "Iowa Republicans",
+   "American Freemasons"
+  ],
+  "John_Wayne"
+ ],
+ [
+  "Ernst Chain",
+  "Science",
+  "chemist",
+  1906,
+  "Berlin",
+  "Germany",
+  "Europe",
+  [
+   "Beloff family",
+   "Jewish chemists",
+   "Knights Bachelor"
+  ],
+  "Ernst_Chain"
+ ],
+ [
+  "Lucas Cranach the Elder",
+  "Visual arts",
+  "painter",
+  1472,
+  "Kronach",
+  "Germany",
+  "Europe",
+  [
+   "German printmakers",
+   "German court painters"
+  ],
+  "Lucas_Cranach_the_Elder"
+ ],
+ [
+  "Yves Saint Laurent",
+  "Visual arts",
+  "fashion designer",
+  1936,
+  "Oran",
+  "Algeria",
+  "Africa",
+  [
+   "Dior people",
+   "Pieds-noirs",
+   "Gay businessmen"
+  ],
+  "Yves_Saint_Laurent_(designer)"
+ ],
+ [
+  "Walter Benjamin",
+  "Ideas",
+  "philosopher",
+  1892,
+  "Berlin",
+  "Germany",
+  "Europe",
+  [
+   "Jewish socialists"
+  ],
+  "Walter_Benjamin"
+ ],
+ [
+  "Théodore Géricault",
+  "Visual arts",
+  "painter",
+  1791,
+  "Rouen",
+  "France",
+  "Europe",
+  [],
+  "Théodore_Géricault"
+ ],
+ [
+  "Eduard Buchner",
+  "Science",
+  "chemist",
+  1860,
+  "Munich",
+  "Germany",
+  "Europe",
+  [
+   "German biochemists",
+   "German Nobel laureates",
+   "Scientists from Munich"
+  ],
+  "Eduard_Buchner"
+ ],
+ [
+  "Nizami Ganjavi",
+  "Literature",
+  "writer",
+  1141,
+  "Ganja, Azerbaijan",
+  "Azerbaijan",
+  "Asia",
+  [
+   "Wisdom literature",
+   "Poets of the Shirvanshahs",
+   "12th-century Iranian people"
+  ],
+  "Nizami_Ganjavi"
+ ],
+ [
+  "Jean Bodin",
+  "Ideas",
+  "philosopher",
+  1530,
+  "Angers",
+  "France",
+  "Europe",
+  [
+   "Carmelites"
+  ],
+  "Jean_Bodin"
+ ],
+ [
+  "Stéphane Mallarmé",
+  "Literature",
+  "writer",
+  1842,
+  "Paris",
+  "France",
+  "Europe",
+  [],
+  "Stéphane_Mallarmé"
+ ],
+ [
+  "John Macleod",
+  "Science",
+  "chemist",
+  1876,
+  "Clunie",
+  "United Kingdom",
+  "Europe",
+  [
+   "Scottish inventors",
+   "Scottish biochemists",
+   "Scottish physiologists"
+  ],
+  "John_Macleod_(physiologist)"
+ ],
+ [
+  "Fernando Pessoa",
+  "Literature",
+  "writer",
+  1888,
+  "Lisbon",
+  "Portugal",
+  "Europe",
+  [
+   "Rosicrucians",
+   "Modernist poets",
+   "Exophonic writers"
+  ],
+  "Fernando_Pessoa"
+ ],
+ [
+  "Pedro Almodóvar",
+  "Screen",
+  "film director",
+  1949,
+  "Calzada de Calatrava",
+  "Spain",
+  "Europe",
+  [],
+  "Pedro_Almodóvar"
+ ],
+ [
+  "Brahmagupta",
+  "Science",
+  "mathematician",
+  598,
+  "Bhinmal",
+  "India",
+  "Asia",
+  [
+   "Rajasthani people",
+   "Scholars from Rajputana",
+   "Scientists from Rajasthan"
+  ],
+  "Brahmagupta"
+ ],
+ [
+  "Leni Riefenstahl",
+  "Screen",
+  "film director",
+  1902,
+  "Berlin",
+  "Germany",
+  "Europe",
+  [
+   "Women fascists",
+   "German Protestants",
+   "Actresses from Berlin"
+  ],
+  "Leni_Riefenstahl"
+ ],
+ [
+  "Al-Masudi",
+  "Literature",
+  "writer",
+  896,
+  "Baghdad",
+  "Iraq",
+  "Asia",
+  [
+   "Khazar studies",
+   "Writers from Baghdad",
+   "Explorers of South Asia"
+  ],
+  "Al-Masudi"
+ ],
+ [
+  "Francisco de Zurbarán",
+  "Visual arts",
+  "painter",
+  1598,
+  "Extremadura",
+  "Spain",
+  "Europe",
+  [],
+  "Francisco_de_Zurbarán"
+ ],
+ [
+  "Mikhail Bulgakov",
+  "Literature",
+  "writer",
+  1891,
+  "Kyiv",
+  "Ukraine",
+  "Europe",
+  [
+   "Russian surgeons",
+   "Soviet novelists",
+   "Modernist writers"
+  ],
+  "Mikhail_Bulgakov"
+ ],
+ [
+  "Al-Tabari",
+  "Ideas",
+  "philosopher",
+  839,
+  "Amol",
+  "Iran",
+  "Asia",
+  [
+   "Sunni imams"
+  ],
+  "Al-Tabari"
+ ],
+ [
+  "Norman Foster, Baron Foster of Thames Bank",
+  "Visual arts",
+  "architect",
+  1935,
+  "Reddish",
+  "United Kingdom",
+  "Europe",
+  [
+   "Knights Bachelor",
+   "English designers",
+   "Royal Academicians"
+  ],
+  "Norman_Foster,_Baron_Foster_of_Thames_Bank"
+ ],
+ [
+  "George Washington Carver",
+  "Science",
+  "chemist",
+  1864,
+  "Diamond, Missouri",
+  "United States",
+  "North America",
+  [
+   "American adoptees",
+   "American botanists",
+   "Alabama Republicans"
+  ],
+  "George_Washington_Carver"
+ ],
+ [
+  "Catullus",
+  "Literature",
+  "writer",
+  -84,
+  "Verona",
+  "Italy",
+  "Europe",
+  [
+   "Iambic poets",
+   "Elegiac poets"
+  ],
+  "Catullus"
+ ],
+ [
+  "Ilya Repin",
+  "Visual arts",
+  "painter",
+  1844,
+  "Chuhuiv",
+  "Ukraine",
+  "Europe",
+  [
+   "Portrait artists"
+  ],
+  "Ilya_Repin"
+ ],
+ [
+  "Charles Gounod",
+  "Music",
+  "composer",
+  1818,
+  "Paris",
+  "France",
+  "Europe",
+  [
+   "Oratorio composers",
+   "Composers for piano",
+   "Composers from Paris"
+  ],
+  "Charles_Gounod"
+ ],
+ [
+  "Anton Webern",
+  "Music",
+  "composer",
+  1883,
+  "Vienna",
+  "Austria",
+  "Europe",
+  [
+   "Lieder composers",
+   "Expressionist music",
+   "Composers from Vienna"
+  ],
+  "Anton_Webern"
+ ],
+ [
+  "Taras Shevchenko",
+  "Literature",
+  "writer",
+  1814,
+  "Moryntsi",
+  "Ukraine",
+  "Europe",
+  [
+   "Serfs",
+   "19th-century farmers",
+   "Ukrainian nationalists"
+  ],
+  "Taras_Shevchenko"
+ ],
+ [
+  "Zinedine Zidane",
+  "Sport",
+  "soccer player",
+  1972,
+  "Marseille",
+  "France",
+  "Europe",
+  [
+   "Kabyle people",
+   "French Muslims"
+  ],
+  "Zinedine_Zidane"
+ ],
+ [
+  "Katharine Hepburn",
+  "Screen",
+  "actor",
+  1907,
+  "Hartford, Connecticut",
+  "United States",
+  "North America",
+  [
+   "American atheists",
+   "American feminists",
+   "California Democrats"
+  ],
+  "Katharine_Hepburn"
+ ],
+ [
+  "Frans Hals",
+  "Visual arts",
+  "painter",
+  1582,
+  "Antwerp",
+  "Belgium",
+  "Europe",
+  [
+   "Sibling artists",
+   "Painters from Antwerp"
+  ],
+  "Frans_Hals"
+ ],
+ [
+  "Murasaki Shikibu",
+  "Literature",
+  "writer",
+  973,
+  "Heian-kyō",
+  "Japan",
+  "Asia",
+  [
+   "Buddhist poets",
+   "Anonymous poets"
+  ],
+  "Murasaki_Shikibu"
+ ],
+ [
+  "William James",
+  "Ideas",
+  "psychologist",
+  1842,
+  "New York City",
+  "United States",
+  "North America",
+  [
+   "Pragmatists",
+   "Finite theists"
+  ],
+  "William_James"
+ ],
+ [
+  "Lope de Vega",
+  "Literature",
+  "writer",
+  1562,
+  "Madrid",
+  "Spain",
+  "Europe",
+  [
+   "Knights of Malta",
+   "Spanish Golden Age"
+  ],
+  "Lope_de_Vega"
+ ],
+ [
+  "Fritz Haber",
+  "Science",
+  "chemist",
+  1868,
+  "Wrocław",
+  "Poland",
+  "Europe",
+  [
+   "Silesian Jews",
+   "Jewish chemists",
+   "German Lutherans"
+  ],
+  "Fritz_Haber"
+ ],
+ [
+  "Ridley Scott",
+  "Screen",
+  "film director",
+  1937,
+  "South Shields",
+  "United Kingdom",
+  "Europe",
+  [
+   "BAFTA fellows",
+   "Knights Bachelor",
+   "Hugo Award winners"
+  ],
+  "Ridley_Scott"
+ ],
+ [
+  "Adam Mickiewicz",
+  "Literature",
+  "writer",
+  1798,
+  "Kraków",
+  "Poland",
+  "Europe",
+  [
+   "Clan of Poraj",
+   "Romantic poets"
+  ],
+  "Adam_Mickiewicz"
+ ],
+ [
+  "Richard Gere",
+  "Screen",
+  "actor",
+  1949,
+  "Philadelphia",
+  "United States",
+  "North America",
+  [
+   "Former Methodists",
+   "American health activists"
+  ],
+  "Richard_Gere"
+ ],
+ [
+  "Sigrid Undset",
+  "Literature",
+  "writer",
+  1882,
+  "Kalundborg",
+  "Denmark",
+  "Europe",
+  [
+   "Lay Dominicans",
+   "Christian novelists",
+   "Women Nobel laureates"
+  ],
+  "Sigrid_Undset"
+ ],
+ [
+  "Carl Rogers",
+  "Ideas",
+  "psychologist",
+  1902,
+  "Oak Park, Illinois",
+  "United States",
+  "North America",
+  [
+   "American atheists",
+   "American humanists",
+   "Counseling psychologists"
+  ],
+  "Carl_Rogers"
+ ],
+ [
+  "Richard Feynman",
+  "Science",
+  "physicist",
+  1918,
+  "Queens",
+  "United States",
+  "North America",
+  [
+   "Bongo players",
+   "Putnam Fellows",
+   "American atheists"
+  ],
+  "Richard_Feynman"
+ ],
+ [
+  "Roger Bacon",
+  "Ideas",
+  "philosopher",
+  1220,
+  "Ilchester",
+  "United Kingdom",
+  "Europe",
+  [
+   "Empiricists",
+   "Medieval Arabists"
+  ],
+  "Roger_Bacon"
+ ],
+ [
+  "Halldór Laxness",
+  "Literature",
+  "writer",
+  1902,
+  "Reykjavík",
+  "Iceland",
+  "Europe",
+  [],
+  "Halldór_Laxness"
+ ],
+ [
+  "Petronius",
+  "Literature",
+  "writer",
+  27,
+  "Marseille",
+  "France",
+  "Europe",
+  [
+   "1st-century Romans",
+   "Ancient Massaliotes"
+  ],
+  "Petronius"
+ ],
+ [
+  "Erik Satie",
+  "Music",
+  "composer",
+  1866,
+  "Honfleur",
+  "France",
+  "Europe",
+  [
+   "Rosicrucians",
+   "Modern gnostics",
+   "Former Anglicans"
+  ],
+  "Erik_Satie"
+ ],
+ [
+  "Sheldon Lee Glashow",
+  "Science",
+  "physicist",
+  1932,
+  "New York City",
+  "United States",
+  "North America",
+  [],
+  "Sheldon_Lee_Glashow"
+ ],
+ [
+  "Boethius",
+  "Ideas",
+  "philosopher",
+  480,
+  "Rome",
+  "Italy",
+  "Europe",
+  [],
+  "Boethius"
+ ],
+ [
+  "Tupac Shakur",
+  "Music",
+  "singer",
+  1971,
+  "East Harlem",
+  "United States",
+  "North America",
+  [
+   "G-funk artists",
+   "Gangsta rappers"
+  ],
+  "Tupac_Shakur"
+ ],
+ [
+  "Bernardo Bertolucci",
+  "Screen",
+  "film director",
+  1941,
+  "Parma",
+  "Italy",
+  "Europe",
+  [
+   "Freudians",
+   "Italian Marxists",
+   "Italian atheists"
+  ],
+  "Bernardo_Bertolucci"
+ ],
+ [
+  "Steve McQueen",
+  "Screen",
+  "actor",
+  1930,
+  "Beech Grove, Indiana",
+  "United States",
+  "North America",
+  [
+   "Enduro riders",
+   "American sailors",
+   "Actors with dyslexia"
+  ],
+  "Steve_McQueen"
+ ],
+ [
+  "Pope Sylvester II",
+  "Science",
+  "mathematician",
+  938,
+  "Saint-Simon, Cantal",
+  "France",
+  "Europe",
+  [
+   "10th-century poets",
+   "Archbishops of Reims"
+  ],
+  "Pope_Sylvester_II"
+ ],
+ [
+  "Arcangelo Corelli",
+  "Music",
+  "musician",
+  1653,
+  "Fusignano",
+  "Italy",
+  "Europe",
+  [
+   "Composers for violin",
+   "Musicians from Bologna",
+   "People of Lazian descent"
+  ],
+  "Arcangelo_Corelli"
+ ],
+ [
+  "Georges Simenon",
+  "Literature",
+  "writer",
+  1903,
+  "Liège",
+  "Belgium",
+  "Europe",
+  [
+   "Writers from Liège",
+   "Edgar Award winners"
+  ],
+  "Georges_Simenon"
+ ],
+ [
+  "Dwayne Johnson",
+  "Screen",
+  "actor",
+  1972,
+  "Hayward, California",
+  "United States",
+  "North America",
+  [
+   "Anoaʻi family",
+   "WWE Champions"
+  ],
+  "Dwayne_Johnson"
+ ],
+ [
+  "Tove Jansson",
+  "Literature",
+  "writer",
+  1914,
+  "Helsinki",
+  "Finland",
+  "Europe",
+  [
+   "Modern painters",
+   "Tolkien artists"
+  ],
+  "Tove_Jansson"
+ ],
+ [
+  "Willem Barentsz",
+  "Exploration",
+  "explorer",
+  1550,
+  "Formerum",
+  "Netherlands",
+  "Europe",
+  [
+   "Dutch polar explorers",
+   "Explorers of Svalbard",
+   "Explorers of the Arctic"
+  ],
+  "Willem_Barentsz"
+ ],
+ [
+  "Bartolomé Esteban Murillo",
+  "Visual arts",
+  "painter",
+  1617,
+  "Seville",
+  "Spain",
+  "Europe",
+  [],
+  "Bartolomé_Esteban_Murillo"
+ ],
+ [
+  "Patrick Blackett",
+  "Science",
+  "physicist",
+  1897,
+  "London",
+  "United Kingdom",
+  "Europe",
+  [
+   "English atheists",
+   "British agnostics"
+  ],
+  "Patrick_Blackett"
+ ],
+ [
+  "Muhammad ibn Abd al-Wahhab",
+  "Ideas",
+  "philosopher",
+  1703,
+  "Uyayna",
+  "Saudi Arabia",
+  "Asia",
+  [],
+  "Muhammad_ibn_Abd_al-Wahhab"
+ ],
+ [
+  "John Fenn",
+  "Science",
+  "chemist",
+  1917,
+  "New York City",
+  "United States",
+  "North America",
+  [],
+  "John_Fenn_(chemist)"
+ ],
+ [
+  "Fuzûlî",
+  "Literature",
+  "writer",
+  1494,
+  "Baghdad",
+  "Iraq",
+  "Asia",
+  [],
+  "Fuzûlî"
+ ],
+ [
+  "Zaha Hadid",
+  "Visual arts",
+  "architect",
+  1950,
+  "Baghdad",
+  "Iraq",
+  "Asia",
+  [
+   "Iraqi Muslims",
+   "British Muslims",
+   "Iraqi designers"
+  ],
+  "Zaha_Hadid"
+ ],
+ [
+  "Jacques Cousteau",
+  "Exploration",
+  "explorer",
+  1910,
+  "Saint-André-de-Cubzac",
+  "France",
+  "Europe",
+  [
+   "BAFTA fellows",
+   "École Navale alumni",
+   "French Navy officers"
+  ],
+  "Jacques_Cousteau"
+ ],
+ [
+  "Edwin Hubble",
+  "Science",
+  "astronomer",
+  1889,
+  "Marshfield, Missouri",
+  "United States",
+  "North America",
+  [
+   "American agnostics",
+   "American cosmologists",
+   "Discoverers of comets"
+  ],
+  "Edwin_Hubble"
+ ],
+ [
+  "George Gurdjieff",
+  "Ideas",
+  "philosopher",
+  1866,
+  "Gyumri",
+  "Armenia",
+  "Asia",
+  [
+   "Fourth Way",
+   "Russian hypnotists"
+  ],
+  "George_Gurdjieff"
+ ]
+]
