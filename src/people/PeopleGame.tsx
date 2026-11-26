@@ -3,24 +3,29 @@ import {comparePeople,findPerson,people,suggestPeople} from './people';
 import {Stamp} from './Stamp';
 import './people.css';
 
+const birthYear=(year:number)=>year<0?Math.abs(year)+' BCE':String(year);
 const categories=[...new Set(people.map(p=>p.category))].sort();
 type Game={category?:string;order:string[];index:number;guesses:string[];revealed:boolean};
 const key='invisibleBorders.people.v1';
-function newDeck(category=''):Game {
-  const order=people.filter(p=>!category||p.category===category).map(p=>p.name);
-  for(let i=order.length-1;i>0;i--){
-    const j=Math.floor(Math.random()*(i+1));
-    [order[i],order[j]]=[order[j],order[i]];
+function newDeck():Game {
+  const pools=categories.map(category=>people.filter(p=>p.category===category));
+  const order:string[]=[];
+  while(pools.length){
+    const categoryIndex=Math.floor(Math.random()*pools.length);
+    const pool=pools[categoryIndex];
+    const [person]=pool.splice(Math.floor(Math.random()*pool.length),1);
+    order.push(person.name);
+    if(!pool.length)pools.splice(categoryIndex,1);
   }
-  return {category,order,index:0,guesses:[],revealed:false};
+  return {order,index:0,guesses:[],revealed:false};
 }
 function load():Game {
   try {
     const g=JSON.parse(localStorage.getItem(key)??'null') as Game|null;
-    if(g && Array.isArray(g.order) && g.order.length>0 && new Set(g.order).size===g.order.length &&
+    if(g && !g.category && Array.isArray(g.order) && g.order.length>0 && new Set(g.order).size===g.order.length &&
       g.order.every(name=>people.some(p=>p.name===name)) && Number.isInteger(g.index) && g.index>=0 && g.index<g.order.length &&
       Array.isArray(g.guesses) && g.guesses.every(name=>people.some(p=>p.name===name)) && typeof g.revealed==='boolean'){
-      const extra=newDeck(g.category).order.filter(name=>!g.order.includes(name));
+      const extra=newDeck().order.filter(name=>!g.order.includes(name));
       return {...g,order:[...g.order,...extra]};
     }
   }catch{ /* Storage is optional. */ }
@@ -55,13 +60,12 @@ export function PeopleGame(){
   }
   return <section className="geolab people-game">
     <header className="daily-mast"><h1 className="display">Guess the person</h1></header>
-    <label className="deck-label">Play category <select value={game.category??''} onChange={e=>{setGame(newDeck(e.target.value));setInput('');setNotice('');setOpen(false);}}><option value="">All categories</option>{categories.map(c=><option key={c}>{c}</option>)}</select></label>
     <article className="person-card">
-      <div className="person-meta mono"><strong><Stamp kind={answer.category}/>{answer.category}</strong><span>{count} / 8 clues</span></div>
+      <div className="person-meta mono"><strong><Stamp kind={answer.category}/>Category · {answer.category}</strong><span>{count} / 8 clues</span></div>
       <ol className="person-clues">{answer.clues.slice(0,count).map(clue=><li key={clue}>{clue}</li>)}</ol>
-      {done?<div className="person-reveal"><h2>{answer.name}</h2><p>Born in {answer.born} · {answer.birthplace} · {answer.region}</p>
+      {done?<div className="person-reveal"><h2>{answer.name}</h2><p>Born in {birthYear(answer.born)} · {answer.birthplace} · {answer.region}</p>
         <a href={answer.source.startsWith('https://')?answer.source:'https://www.britannica.com/biography/'+answer.source} target="_blank" rel="noreferrer">Read the biography ↗</a>
-        <button onClick={()=>{setGame(game.index+1<game.order.length?{...game,index:game.index+1,guesses:[],revealed:false}:newDeck(game.category));setNotice('');setInput('');}}>Next person →</button></div>:
+        <button onClick={()=>{setGame(game.index+1<game.order.length?{...game,index:game.index+1,guesses:[],revealed:false}:newDeck());setNotice('');setInput('');}}>Next person →</button></div>:
       <form onSubmit={submit}><label htmlFor="person-guess">Who is it?</label><div><section className="person-search"><input id="person-guess" ref={entry} role="combobox" aria-autocomplete="list" aria-expanded={suggestions.length>0} aria-controls={suggestions.length?'people-options':undefined} aria-activedescendant={active>=0&&suggestions[active]?'person-option-'+active:undefined} autoComplete="off" placeholder="Type a name" value={input}
         onBlur={()=>{setOpen(false);setActive(-1);}}
         onChange={e=>{setInput(e.target.value);setOpen(true);setActive(-1);}}
@@ -78,7 +82,7 @@ export function PeopleGame(){
         const p=findPerson(name)!;
         const result=comparePeople(answer,p);
         const heat=result.region==='Different region'?'Cold':Math.abs(answer.born-p.born)<=100?'Hot':'Warm';
-        return <li key={name}><strong>{name}</strong><span>{p.region} · {p.born}</span><b>{p===answer?'Correct':<><Stamp kind={heat}/>{heat} · {result.region} <Stamp kind="Era"/>{result.time}</>}</b></li>;
+        return <li key={name}><strong>{name}</strong><span>{p.region} · {birthYear(p.born)}</span><b>{p===answer?'Correct':<><Stamp kind={heat}/>{heat} · {result.region} <Stamp kind="Era"/>{result.time}</>}</b></li>;
       })}</ul>}
       {!done&&count===8&&<button onClick={()=>{setGame({...game,revealed:true});setNotice('Answer revealed.');}}>Reveal answer</button>}
     </article>

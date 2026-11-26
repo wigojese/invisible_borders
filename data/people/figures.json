@@ -1,0 +1,2342 @@
+[
+  {
+    "name": "William Shakespeare",
+    "category": "Literature",
+    "born": 1564,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Actors",
+      "Court intrigue",
+      "Blank verse",
+      "A shareholder in a playhouse",
+      "Worked on both banks of the Thames",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1564"
+    ],
+    "source": "https://en.wikipedia.org/wiki/William_Shakespeare"
+  },
+  {
+    "name": "Charles Dickens",
+    "category": "Literature",
+    "born": 1812,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Installments",
+      "Class divisions",
+      "Child labour",
+      "Reported parliamentary debates",
+      "Read his fiction to paying audiences",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1812"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Charles_Dickens"
+  },
+  {
+    "name": "Agatha Christie",
+    "category": "Literature",
+    "born": 1890,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Poisons",
+      "Alibis",
+      "Country houses",
+      "Trained in a dispensary",
+      "Travelled on archaeological digs",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1890"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Agatha_Christie"
+  },
+  {
+    "name": "George Orwell",
+    "category": "Literature",
+    "born": 1903,
+    "birthplace": "India",
+    "region": "Asia",
+    "clues": [
+      "Journalism",
+      "Surveillance",
+      "Empire",
+      "Served in Burma",
+      "Fought in Spain",
+      "Born in Asia",
+      "Birthplace in present-day India",
+      "Born in 1903"
+    ],
+    "source": "https://en.wikipedia.org/wiki/George_Orwell"
+  },
+  {
+    "name": "Virginia Woolf",
+    "category": "Literature",
+    "born": 1882,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Diaries",
+      "Interior voices",
+      "A printing press",
+      "Published essays",
+      "Ran a press with her husband",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1882"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Virginia_Woolf"
+  },
+  {
+    "name": "Mary Shelley",
+    "category": "Literature",
+    "born": 1797,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Letters",
+      "Scientific ambition",
+      "A lakeside summer",
+      "Kept journals",
+      "Grew up in a family of political writers",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1797"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mary_Shelley"
+  },
+  {
+    "name": "J. R. R. Tolkien",
+    "category": "Literature",
+    "born": 1892,
+    "birthplace": "South Africa",
+    "region": "Africa",
+    "clues": [
+      "Philology",
+      "Journeys",
+      "Invented languages",
+      "Studied medieval poetry",
+      "Taught at Oxford",
+      "Born in Africa",
+      "Birthplace in present-day South Africa",
+      "Born in 1892"
+    ],
+    "source": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+  },
+  {
+    "name": "C. S. Lewis",
+    "category": "Literature",
+    "born": 1898,
+    "birthplace": "Ireland",
+    "region": "Europe",
+    "clues": [
+      "Lectures",
+      "Faith",
+      "Other worlds",
+      "Debated with fellow writers",
+      "Gave wartime radio talks",
+      "Born in Europe",
+      "Birthplace in present-day Ireland",
+      "Born in 1898"
+    ],
+    "source": "https://en.wikipedia.org/wiki/C._S._Lewis"
+  },
+  {
+    "name": "Arthur Conan Doyle",
+    "category": "Literature",
+    "born": 1859,
+    "birthplace": "Scotland",
+    "region": "Europe",
+    "clues": [
+      "Medicine",
+      "Deduction",
+      "Magazine serials",
+      "Ran a medical practice",
+      "Campaigned against miscarriages of justice",
+      "Born in Europe",
+      "Birthplace in present-day Scotland",
+      "Born in 1859"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle"
+  },
+  {
+    "name": "Oscar Wilde",
+    "category": "Literature",
+    "born": 1854,
+    "birthplace": "Ireland",
+    "region": "Europe",
+    "clues": [
+      "Wit",
+      "Society comedies",
+      "A public trial",
+      "Studied classics",
+      "Lectured in North America",
+      "Born in Europe",
+      "Birthplace in present-day Ireland",
+      "Born in 1854"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Oscar_Wilde"
+  },
+  {
+    "name": "James Joyce",
+    "category": "Literature",
+    "born": 1882,
+    "birthplace": "Ireland",
+    "region": "Europe",
+    "clues": [
+      "Exile",
+      "City streets",
+      "Interior monologue",
+      "Taught languages",
+      "Lived in Trieste",
+      "Born in Europe",
+      "Birthplace in present-day Ireland",
+      "Born in 1882"
+    ],
+    "source": "https://en.wikipedia.org/wiki/James_Joyce"
+  },
+  {
+    "name": "Jonathan Swift",
+    "category": "Literature",
+    "born": 1667,
+    "birthplace": "Ireland",
+    "region": "Europe",
+    "clues": [
+      "Clergy",
+      "Satire",
+      "Imaginary voyages",
+      "Wrote political pamphlets",
+      "Became a cathedral dean",
+      "Born in Europe",
+      "Birthplace in present-day Ireland",
+      "Born in 1667"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jonathan_Swift"
+  },
+  {
+    "name": "Bram Stoker",
+    "category": "Literature",
+    "born": 1847,
+    "birthplace": "Ireland",
+    "region": "Europe",
+    "clues": [
+      "Theatre management",
+      "Letters",
+      "Folklore",
+      "Managed a London theatre",
+      "Worked with an actor for decades",
+      "Born in Europe",
+      "Birthplace in present-day Ireland",
+      "Born in 1847"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bram_Stoker"
+  },
+  {
+    "name": "Lewis Carroll",
+    "category": "Literature",
+    "born": 1832,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Photography",
+      "Logic",
+      "Wordplay",
+      "Collected puzzles",
+      "Taught mathematics",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1832"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lewis_Carroll"
+  },
+  {
+    "name": "Roald Dahl",
+    "category": "Literature",
+    "born": 1916,
+    "birthplace": "Wales",
+    "region": "Europe",
+    "clues": [
+      "Aviation",
+      "Childhood",
+      "Dark humour",
+      "Flew for the RAF",
+      "Wrote for adults and children",
+      "Born in Europe",
+      "Birthplace in present-day Wales",
+      "Born in 1916"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Roald_Dahl"
+  },
+  {
+    "name": "Emily Brontë",
+    "category": "Literature",
+    "born": 1818,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Moors",
+      "Isolation",
+      "Poetry",
+      "Shared a parsonage with siblings",
+      "Published under a masculine pseudonym",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1818"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Emily_Bront%C3%AB"
+  },
+  {
+    "name": "Charlotte Brontë",
+    "category": "Literature",
+    "born": 1816,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Boarding schools",
+      "Governesses",
+      "A pen name",
+      "Studied in Brussels",
+      "Worked as a teacher",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1816"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB"
+  },
+  {
+    "name": "Victor Hugo",
+    "category": "Literature",
+    "born": 1802,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Exile",
+      "City crowds",
+      "Social injustice",
+      "Drew in ink",
+      "Lived in the Channel Islands",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1802"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Victor_Hugo"
+  },
+  {
+    "name": "Jules Verne",
+    "category": "Literature",
+    "born": 1828,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Journeys",
+      "Technology",
+      "Expeditions",
+      "Trained in law",
+      "Owned a succession of boats",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1828"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jules_Verne"
+  },
+  {
+    "name": "Alexandre Dumas",
+    "category": "Literature",
+    "born": 1802,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Duels",
+      "Serial fiction",
+      "Historical adventures",
+      "Worked with collaborators",
+      "A general’s son",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1802"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alexandre_Dumas"
+  },
+  {
+    "name": "Antoine de Saint-Exupéry",
+    "category": "Literature",
+    "born": 1900,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Airmail",
+      "Deserts",
+      "Illustration",
+      "Flew over North Africa",
+      "Disappeared on a reconnaissance flight",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1900"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry"
+  },
+  {
+    "name": "Marcel Proust",
+    "category": "Literature",
+    "born": 1871,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Memory",
+      "Paris salons",
+      "Childhood",
+      "Translated an English art critic",
+      "Revised passages on long paper strips",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1871"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marcel_Proust"
+  },
+  {
+    "name": "Voltaire",
+    "category": "Literature",
+    "born": 1694,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Satire",
+      "Tolerance",
+      "Philosophy",
+      "Spent time in England",
+      "Corresponded with European monarchs",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1694"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Voltaire"
+  },
+  {
+    "name": "Franz Kafka",
+    "category": "Literature",
+    "born": 1883,
+    "birthplace": "Czechia",
+    "region": "Europe",
+    "clues": [
+      "Insurance",
+      "Bureaucracy",
+      "Alienation",
+      "Wrote in German",
+      "Asked a friend to destroy manuscripts",
+      "Born in Europe",
+      "Birthplace in present-day Czechia",
+      "Born in 1883"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Franz_Kafka"
+  },
+  {
+    "name": "Johann Wolfgang von Goethe",
+    "category": "Literature",
+    "born": 1749,
+    "birthplace": "Germany",
+    "region": "Europe",
+    "clues": [
+      "Colour theory",
+      "Drama",
+      "Weimar",
+      "Studied law",
+      "Collected minerals",
+      "Born in Europe",
+      "Birthplace in present-day Germany",
+      "Born in 1749"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+  },
+  {
+    "name": "Leo Tolstoy",
+    "category": "Literature",
+    "born": 1828,
+    "birthplace": "Russia",
+    "region": "Europe",
+    "clues": [
+      "Estates",
+      "War",
+      "Moral philosophy",
+      "Served in the Crimea",
+      "Opened a school on his estate",
+      "Born in Europe",
+      "Birthplace in present-day Russia",
+      "Born in 1828"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Leo_Tolstoy"
+  },
+  {
+    "name": "Fyodor Dostoevsky",
+    "category": "Literature",
+    "born": 1821,
+    "birthplace": "Russia",
+    "region": "Europe",
+    "clues": [
+      "Debt",
+      "Exile",
+      "Moral dilemmas",
+      "Trained as an engineer",
+      "Survived a mock execution",
+      "Born in Europe",
+      "Birthplace in present-day Russia",
+      "Born in 1821"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+  },
+  {
+    "name": "Anton Chekhov",
+    "category": "Literature",
+    "born": 1860,
+    "birthplace": "Russia",
+    "region": "Europe",
+    "clues": [
+      "Medicine",
+      "Short fiction",
+      "Provincial life",
+      "Supported his family through writing",
+      "Visited a penal island",
+      "Born in Europe",
+      "Birthplace in present-day Russia",
+      "Born in 1860"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anton_Chekhov"
+  },
+  {
+    "name": "Alexander Pushkin",
+    "category": "Literature",
+    "born": 1799,
+    "birthplace": "Russia",
+    "region": "Europe",
+    "clues": [
+      "Verse",
+      "Exile",
+      "A duel",
+      "Worked in government service",
+      "Wrote a novel in verse",
+      "Born in Europe",
+      "Birthplace in present-day Russia",
+      "Born in 1799"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alexander_Pushkin"
+  },
+  {
+    "name": "Nikolai Gogol",
+    "category": "Literature",
+    "born": 1809,
+    "birthplace": "Ukraine",
+    "region": "Europe",
+    "clues": [
+      "Satire",
+      "Civil servants",
+      "Folklore",
+      "Wrote in Russian",
+      "Spent years in Rome",
+      "Born in Europe",
+      "Birthplace in present-day Ukraine",
+      "Born in 1809"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nikolai_Gogol"
+  },
+  {
+    "name": "Miguel de Cervantes",
+    "category": "Literature",
+    "born": 1547,
+    "birthplace": "Spain",
+    "region": "Europe",
+    "clues": [
+      "Captivity",
+      "Satire",
+      "Chivalry",
+      "Fought at sea",
+      "Was held prisoner in Algiers",
+      "Born in Europe",
+      "Birthplace in present-day Spain",
+      "Born in 1547"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+  },
+  {
+    "name": "Dante Alighieri",
+    "category": "Literature",
+    "born": 1265,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Exile",
+      "Verse",
+      "An imagined journey",
+      "Took part in Florentine politics",
+      "Wrote in the vernacular",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 1265"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dante_Alighieri"
+  },
+  {
+    "name": "Umberto Eco",
+    "category": "Literature",
+    "born": 1932,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Signs",
+      "Libraries",
+      "Medieval history",
+      "Taught semiotics",
+      "Combined fiction with scholarship",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 1932"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Umberto_Eco"
+  },
+  {
+    "name": "Hans Christian Andersen",
+    "category": "Literature",
+    "born": 1805,
+    "birthplace": "Denmark",
+    "region": "Europe",
+    "clues": [
+      "Paper cuttings",
+      "Travel",
+      "Fairy tales",
+      "Made elaborate silhouettes",
+      "Wrote accounts of European travels",
+      "Born in Europe",
+      "Birthplace in present-day Denmark",
+      "Born in 1805"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+  },
+  {
+    "name": "Astrid Lindgren",
+    "category": "Literature",
+    "born": 1907,
+    "birthplace": "Sweden",
+    "region": "Europe",
+    "clues": [
+      "Childhood",
+      "Independence",
+      "Farm life",
+      "Worked for a publisher",
+      "Campaigned for animal welfare",
+      "Born in Europe",
+      "Birthplace in present-day Sweden",
+      "Born in 1907"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Astrid_Lindgren"
+  },
+  {
+    "name": "Mark Twain",
+    "category": "Literature",
+    "born": 1835,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Riverboats",
+      "Humour",
+      "Typesetting",
+      "Worked as a river pilot",
+      "Performed on the lecture circuit",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1835"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mark_Twain"
+  },
+  {
+    "name": "Edgar Allan Poe",
+    "category": "Literature",
+    "born": 1809,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Riddles",
+      "Grief",
+      "Magazine editing",
+      "Reviewed other writers",
+      "Experimented with detective fiction",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1809"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe"
+  },
+  {
+    "name": "Emily Dickinson",
+    "category": "Literature",
+    "born": 1830,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Gardening",
+      "Letters",
+      "Dashes",
+      "Pressed flowers",
+      "Circulated handwritten poems",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1830"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Emily_Dickinson"
+  },
+  {
+    "name": "Walt Whitman",
+    "category": "Literature",
+    "born": 1819,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Printing",
+      "Free verse",
+      "Wartime hospitals",
+      "Worked on newspapers",
+      "Visited wounded soldiers",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1819"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Walt_Whitman"
+  },
+  {
+    "name": "F. Scott Fitzgerald",
+    "category": "Literature",
+    "born": 1896,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Parties",
+      "Class",
+      "Postwar prosperity",
+      "Spent time on the Riviera",
+      "Worked in Hollywood",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1896"
+    ],
+    "source": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald"
+  },
+  {
+    "name": "Harper Lee",
+    "category": "Literature",
+    "born": 1926,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Childhood",
+      "Courtrooms",
+      "Small towns",
+      "Grew up in Alabama",
+      "Helped a friend research a crime",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1926"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Harper_Lee"
+  },
+  {
+    "name": "Louisa May Alcott",
+    "category": "Literature",
+    "born": 1832,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Family",
+      "Nursing",
+      "Sisters",
+      "Served in a wartime hospital",
+      "Grew up among transcendentalists",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1832"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Louisa_May_Alcott"
+  },
+  {
+    "name": "Jack London",
+    "category": "Literature",
+    "born": 1876,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Prospecting",
+      "Survival",
+      "Seafaring",
+      "Worked aboard a sealing vessel",
+      "Travelled to the Yukon",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1876"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jack_London"
+  },
+  {
+    "name": "Stephen King",
+    "category": "Literature",
+    "born": 1947,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Small towns",
+      "Fear",
+      "School teaching",
+      "Worked in a laundry",
+      "Set many stories in Maine",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1947"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Stephen_King"
+  },
+  {
+    "name": "George R. R. Martin",
+    "category": "Literature",
+    "born": 1948,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Dynasties",
+      "Television",
+      "Competing loyalties",
+      "Edited anthologies",
+      "Worked as a screenwriter",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1948"
+    ],
+    "source": "https://en.wikipedia.org/wiki/George_R._R._Martin"
+  },
+  {
+    "name": "Haruki Murakami",
+    "category": "Literature",
+    "born": 1949,
+    "birthplace": "Japan",
+    "region": "Asia",
+    "clues": [
+      "Jazz",
+      "Running",
+      "Dream worlds",
+      "Ran a jazz bar",
+      "Translated American fiction",
+      "Born in Asia",
+      "Birthplace in present-day Japan",
+      "Born in 1949"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Haruki_Murakami"
+  },
+  {
+    "name": "Isabel Allende",
+    "category": "Literature",
+    "born": 1942,
+    "birthplace": "Peru",
+    "region": "South America",
+    "clues": [
+      "Exile",
+      "Family history",
+      "Journalism",
+      "Worked as a journalist",
+      "Began a novel as a letter to her grandfather",
+      "Born in South America",
+      "Birthplace in present-day Peru",
+      "Born in 1942"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Isabel_Allende"
+  },
+  {
+    "name": "Jorge Luis Borges",
+    "category": "Literature",
+    "born": 1899,
+    "birthplace": "Argentina",
+    "region": "South America",
+    "clues": [
+      "Libraries",
+      "Mirrors",
+      "Labyrinths",
+      "Directed a national library",
+      "Dictated work after losing his sight",
+      "Born in South America",
+      "Birthplace in present-day Argentina",
+      "Born in 1899"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
+  },
+  {
+    "name": "Cleopatra",
+    "category": "Rulers",
+    "born": -69,
+    "birthplace": "Egypt",
+    "region": "Africa",
+    "clues": [
+      "Languages",
+      "Dynastic rivalry",
+      "Mediterranean diplomacy",
+      "Negotiated with Rome",
+      "Ruled from Alexandria",
+      "Born in Africa",
+      "Birthplace in present-day Egypt",
+      "Born around 69 BCE"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cleopatra"
+  },
+  {
+    "name": "Julius Caesar",
+    "category": "Rulers",
+    "born": -100,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Oratory",
+      "Campaigns",
+      "Calendar reform",
+      "Wrote military dispatches",
+      "Crossed a river with his troops",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born around 100 BCE"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Julius_Caesar"
+  },
+  {
+    "name": "Augustus",
+    "category": "Rulers",
+    "born": -63,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Adoption",
+      "Patronage",
+      "A transformed republic",
+      "Used public monuments",
+      "Sponsored poets",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born around 63 BCE"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Augustus"
+  },
+  {
+    "name": "Marcus Aurelius",
+    "category": "Rulers",
+    "born": 121,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Frontiers",
+      "Journaling",
+      "Stoicism",
+      "Shared power with a co-emperor",
+      "Wrote reflections in Greek",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 121"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+  },
+  {
+    "name": "Henry VIII",
+    "category": "Rulers",
+    "born": 1491,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Music",
+      "Succession",
+      "Religious upheaval",
+      "Composed music",
+      "Dissolved monasteries",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1491"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Henry_VIII"
+  },
+  {
+    "name": "Elizabeth II",
+    "category": "Rulers",
+    "born": 1926,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Broadcasts",
+      "State visits",
+      "Wartime training",
+      "Trained as a mechanic",
+      "Kept racing horses",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1926"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Elizabeth_II"
+  },
+  {
+    "name": "Peter the Great",
+    "category": "Rulers",
+    "born": 1672,
+    "birthplace": "Russia",
+    "region": "Europe",
+    "clues": [
+      "Shipbuilding",
+      "European travel",
+      "A new capital",
+      "Studied shipyards abroad",
+      "Built a Baltic capital",
+      "Born in Europe",
+      "Birthplace in present-day Russia",
+      "Born in 1672"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Peter_the_Great"
+  },
+  {
+    "name": "Ivan the Terrible",
+    "category": "Rulers",
+    "born": 1530,
+    "birthplace": "Russia",
+    "region": "Europe",
+    "clues": [
+      "Expansion",
+      "Central authority",
+      "A coronation",
+      "Expanded eastward",
+      "Conquered Kazan",
+      "Born in Europe",
+      "Birthplace in present-day Russia",
+      "Born in 1530"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ivan_the_Terrible"
+  },
+  {
+    "name": "Nicholas II",
+    "category": "Rulers",
+    "born": 1868,
+    "birthplace": "Russia",
+    "region": "Europe",
+    "clues": [
+      "Railways",
+      "War",
+      "Abdication",
+      "Kept a diary",
+      "Ruled during a revolution",
+      "Born in Europe",
+      "Birthplace in present-day Russia",
+      "Born in 1868"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nicholas_II"
+  },
+  {
+    "name": "Frederick the Great",
+    "category": "Rulers",
+    "born": 1712,
+    "birthplace": "Germany",
+    "region": "Europe",
+    "clues": [
+      "Flute",
+      "Philosophy",
+      "Military reform",
+      "Corresponded with Voltaire",
+      "Fought over Silesia",
+      "Born in Europe",
+      "Birthplace in present-day Germany",
+      "Born in 1712"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frederick_the_Great"
+  },
+  {
+    "name": "Maria Theresa",
+    "category": "Rulers",
+    "born": 1717,
+    "birthplace": "Austria",
+    "region": "Europe",
+    "clues": [
+      "Inheritance",
+      "Education reform",
+      "Dynastic marriages",
+      "Inherited Habsburg lands",
+      "Had sixteen children",
+      "Born in Europe",
+      "Birthplace in present-day Austria",
+      "Born in 1717"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Maria_Theresa"
+  },
+  {
+    "name": "Justinian I",
+    "category": "Rulers",
+    "born": 482,
+    "birthplace": "North Macedonia",
+    "region": "Europe",
+    "clues": [
+      "Law",
+      "Architecture",
+      "Imperial reconquest",
+      "Commissioned a legal compilation",
+      "Rebuilt a great church in Constantinople",
+      "Born in Europe",
+      "Birthplace in present-day North Macedonia",
+      "Born in 482"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Justinian_I"
+  },
+  {
+    "name": "Hatshepsut",
+    "category": "Rulers",
+    "born": -1507,
+    "birthplace": "Egypt",
+    "region": "Africa",
+    "clues": [
+      "Trade",
+      "Temples",
+      "Royal succession",
+      "Commissioned obelisks",
+      "Sent an expedition to Punt",
+      "Born in Africa",
+      "Birthplace in present-day Egypt",
+      "Born around 1507 BCE"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hatshepsut"
+  },
+  {
+    "name": "Tutankhamun",
+    "category": "Rulers",
+    "born": -1341,
+    "birthplace": "Egypt",
+    "region": "Africa",
+    "clues": [
+      "Restoration",
+      "A short reign",
+      "Royal burial",
+      "Took the throne young",
+      "Buried in the Valley of the Kings",
+      "Born in Africa",
+      "Birthplace in present-day Egypt",
+      "Born around 1341 BCE"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tutankhamun"
+  },
+  {
+    "name": "Genghis Khan",
+    "category": "Rulers",
+    "born": 1162,
+    "birthplace": "Mongolia",
+    "region": "Asia",
+    "clues": [
+      "Alliances",
+      "Steppe politics",
+      "Mounted armies",
+      "United rival groups",
+      "Established a dynasty of conquerors",
+      "Born in Asia",
+      "Birthplace in present-day Mongolia",
+      "Born in 1162"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Genghis_Khan"
+  },
+  {
+    "name": "Qin Shi Huang",
+    "category": "Rulers",
+    "born": -259,
+    "birthplace": "China",
+    "region": "Asia",
+    "clues": [
+      "Unification",
+      "Standard measures",
+      "Imperial roads",
+      "Reformed writing",
+      "Commissioned a vast burial complex",
+      "Born in Asia",
+      "Birthplace in present-day China",
+      "Born around 259 BCE"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+  },
+  {
+    "name": "Kublai Khan",
+    "category": "Rulers",
+    "born": 1215,
+    "birthplace": "Mongolia",
+    "region": "Asia",
+    "clues": [
+      "Trade routes",
+      "Court visitors",
+      "A new dynasty",
+      "Founded the Yuan dynasty",
+      "Ruled from a capital near modern Beijing",
+      "Born in Asia",
+      "Birthplace in present-day Mongolia",
+      "Born in 1215"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kublai_Khan"
+  },
+  {
+    "name": "Aurangzeb",
+    "category": "Rulers",
+    "born": 1618,
+    "birthplace": "India",
+    "region": "Asia",
+    "clues": [
+      "Succession",
+      "Military campaigns",
+      "Deccan politics",
+      "Ruled for decades",
+      "Imprisoned his father",
+      "Born in Asia",
+      "Birthplace in present-day India",
+      "Born in 1618"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Aurangzeb"
+  },
+  {
+    "name": "Isaac Newton",
+    "category": "Science",
+    "born": 1643,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Prisms",
+      "Motion",
+      "Mathematics",
+      "Worked at a mint",
+      "Built a reflecting telescope",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1643"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton"
+  },
+  {
+    "name": "Charles Darwin",
+    "category": "Science",
+    "born": 1809,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Notebooks",
+      "Island wildlife",
+      "A long voyage",
+      "Collected specimens",
+      "Corresponded with Alfred Russel Wallace",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1809"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Charles_Darwin"
+  },
+  {
+    "name": "Stephen Hawking",
+    "category": "Science",
+    "born": 1942,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Cosmology",
+      "Radiation",
+      "Space and time",
+      "Used a speech synthesizer",
+      "Held a mathematics chair at Cambridge",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1942"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Stephen_Hawking"
+  },
+  {
+    "name": "Alan Turing",
+    "category": "Science",
+    "born": 1912,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Patterns",
+      "Computation",
+      "Wartime codes",
+      "Ran long distances",
+      "Studied machine intelligence",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1912"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alan_Turing"
+  },
+  {
+    "name": "Ada Lovelace",
+    "category": "Science",
+    "born": 1815,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Music",
+      "Mathematical notes",
+      "A mechanical engine",
+      "Corresponded with Charles Babbage",
+      "Annotated a translated article",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1815"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+  },
+  {
+    "name": "Michael Faraday",
+    "category": "Science",
+    "born": 1791,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Bookbinding",
+      "Magnets",
+      "Public lectures",
+      "Apprenticed in a bookshop",
+      "Investigated electromagnetic induction",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1791"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Michael_Faraday"
+  },
+  {
+    "name": "Rosalind Franklin",
+    "category": "Science",
+    "born": 1920,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Coal",
+      "Crystals",
+      "Diffraction",
+      "Studied viruses",
+      "Worked with X-ray images",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1920"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rosalind_Franklin"
+  },
+  {
+    "name": "Jane Goodall",
+    "category": "Science",
+    "born": 1934,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Field notes",
+      "Forests",
+      "Tool use",
+      "Observed chimpanzees",
+      "Conducted research at Gombe",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1934"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jane_Goodall"
+  },
+  {
+    "name": "Nikola Tesla",
+    "category": "Science",
+    "born": 1856,
+    "birthplace": "Croatia",
+    "region": "Europe",
+    "clues": [
+      "Motors",
+      "Coils",
+      "Alternating current",
+      "Worked in New York",
+      "Developed an induction motor",
+      "Born in Europe",
+      "Birthplace in present-day Croatia",
+      "Born in 1856"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+  },
+  {
+    "name": "Louis Pasteur",
+    "category": "Science",
+    "born": 1822,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Fermentation",
+      "Silkworms",
+      "Microbes",
+      "Studied crystals",
+      "Investigated spoilage in wine",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1822"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+  },
+  {
+    "name": "Blaise Pascal",
+    "category": "Science",
+    "born": 1623,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Pressure",
+      "Probability",
+      "Calculating machines",
+      "Designed a calculator",
+      "Corresponded about games of chance",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1623"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Blaise_Pascal"
+  },
+  {
+    "name": "René Descartes",
+    "category": "Science",
+    "born": 1596,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Geometry",
+      "Doubt",
+      "Coordinates",
+      "Served in armies",
+      "Lived in the Dutch Republic",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1596"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+  },
+  {
+    "name": "Nicolaus Copernicus",
+    "category": "Science",
+    "born": 1473,
+    "birthplace": "Poland",
+    "region": "Europe",
+    "clues": [
+      "Astronomy",
+      "Orbits",
+      "Church administration",
+      "Studied medicine",
+      "Worked as a cathedral canon",
+      "Born in Europe",
+      "Birthplace in present-day Poland",
+      "Born in 1473"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+  },
+  {
+    "name": "Johannes Kepler",
+    "category": "Science",
+    "born": 1571,
+    "birthplace": "Germany",
+    "region": "Europe",
+    "clues": [
+      "Optics",
+      "Ellipses",
+      "Planetary motion",
+      "Worked with Tycho Brahe",
+      "Studied how planets change speed",
+      "Born in Europe",
+      "Birthplace in present-day Germany",
+      "Born in 1571"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+  },
+  {
+    "name": "Alfred Wegener",
+    "category": "Science",
+    "born": 1880,
+    "birthplace": "Germany",
+    "region": "Europe",
+    "clues": [
+      "Weather",
+      "Greenland",
+      "Moving continents",
+      "Studied polar weather",
+      "Compared distant coastlines",
+      "Born in Europe",
+      "Birthplace in present-day Germany",
+      "Born in 1880"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alfred_Wegener"
+  },
+  {
+    "name": "Dmitri Mendeleev",
+    "category": "Science",
+    "born": 1834,
+    "birthplace": "Russia",
+    "region": "Europe",
+    "clues": [
+      "Patterns",
+      "Atomic weights",
+      "Predicted gaps",
+      "Wrote a chemistry textbook",
+      "Worked on weights and measures",
+      "Born in Europe",
+      "Birthplace in present-day Russia",
+      "Born in 1834"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+  },
+  {
+    "name": "Gregor Mendel",
+    "category": "Science",
+    "born": 1822,
+    "birthplace": "Czechia",
+    "region": "Europe",
+    "clues": [
+      "Gardens",
+      "Counting",
+      "Inherited traits",
+      "Lived in an abbey",
+      "Tracked traits across generations",
+      "Born in Europe",
+      "Birthplace in present-day Czechia",
+      "Born in 1822"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+  },
+  {
+    "name": "Carl Sagan",
+    "category": "Science",
+    "born": 1934,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Planets",
+      "Broadcasting",
+      "Life beyond Earth",
+      "Helped design spacecraft messages",
+      "Studied planetary atmospheres",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1934"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Carl_Sagan"
+  },
+  {
+    "name": "Thomas Edison",
+    "category": "Science",
+    "born": 1847,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Patents",
+      "Recordings",
+      "Industrial laboratories",
+      "Worked as a telegraph operator",
+      "Ran a laboratory in New Jersey",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1847"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Thomas_Edison"
+  },
+  {
+    "name": "Benjamin Franklin",
+    "category": "Science",
+    "born": 1706,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Printing",
+      "Diplomacy",
+      "Electric charge",
+      "Organized a lending library",
+      "Represented his country in France",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1706"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+  },
+  {
+    "name": "Alexander Graham Bell",
+    "category": "Science",
+    "born": 1847,
+    "birthplace": "Scotland",
+    "region": "Europe",
+    "clues": [
+      "Speech",
+      "Sound",
+      "Electrical signals",
+      "Taught deaf students",
+      "Experimented with flight",
+      "Born in Europe",
+      "Birthplace in present-day Scotland",
+      "Born in 1847"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
+  },
+  {
+    "name": "Katherine Johnson",
+    "category": "Science",
+    "born": 1918,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Geometry",
+      "Orbital paths",
+      "Spaceflight",
+      "Checked electronic calculations",
+      "Worked in Virginia",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1918"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Katherine_Johnson"
+  },
+  {
+    "name": "Rachel Carson",
+    "category": "Science",
+    "born": 1907,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Oceans",
+      "Writing",
+      "Pesticides",
+      "Worked for a fisheries agency",
+      "Linked chemicals to harm in wildlife",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1907"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rachel_Carson"
+  },
+  {
+    "name": "Leonardo da Vinci",
+    "category": "Visual arts",
+    "born": 1452,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Notebooks",
+      "Anatomy",
+      "Machines",
+      "Worked for Milanese patrons",
+      "Studied flight",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 1452"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+  },
+  {
+    "name": "Michelangelo",
+    "category": "Visual arts",
+    "born": 1475,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Marble",
+      "Fresco",
+      "Architecture",
+      "Designed a dome",
+      "Wrote poetry",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 1475"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Michelangelo"
+  },
+  {
+    "name": "Raphael",
+    "category": "Visual arts",
+    "born": 1483,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Portraits",
+      "Workshops",
+      "Papal commissions",
+      "Worked in Urbino and Rome",
+      "Directed a large studio",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 1483"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Raphael"
+  },
+  {
+    "name": "Caravaggio",
+    "category": "Visual arts",
+    "born": 1571,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Drama",
+      "Deep shadows",
+      "Live models",
+      "Worked in Naples",
+      "Used figures drawn from street life",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 1571"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Caravaggio"
+  },
+  {
+    "name": "Sandro Botticelli",
+    "category": "Visual arts",
+    "born": 1445,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Mythology",
+      "Graceful outlines",
+      "Florentine patrons",
+      "Worked for Medici patrons",
+      "Painted in a Vatican chapel",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 1445"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+  },
+  {
+    "name": "Claude Monet",
+    "category": "Visual arts",
+    "born": 1840,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Gardens",
+      "Changing light",
+      "Repeated viewpoints",
+      "Painted outdoors",
+      "Built a garden at Giverny",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1840"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Claude_Monet"
+  },
+  {
+    "name": "Edgar Degas",
+    "category": "Visual arts",
+    "born": 1834,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Movement",
+      "Pastels",
+      "Rehearsals",
+      "Modelled figures in wax",
+      "Studied racehorses",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1834"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Edgar_Degas"
+  },
+  {
+    "name": "Henri Matisse",
+    "category": "Visual arts",
+    "born": 1869,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Colour",
+      "Scissors",
+      "Interiors",
+      "Trained in law",
+      "Designed a chapel",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1869"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Henri_Matisse"
+  },
+  {
+    "name": "Paul Cézanne",
+    "category": "Visual arts",
+    "born": 1839,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Still lifes",
+      "Mountains",
+      "Geometric forms",
+      "Painted around Aix",
+      "Arranged fruit in the studio",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1839"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne"
+  },
+  {
+    "name": "Auguste Rodin",
+    "category": "Visual arts",
+    "born": 1840,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Clay",
+      "Bronze",
+      "Expressive hands",
+      "Worked with assistants",
+      "Made monumental gates",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1840"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Auguste_Rodin"
+  },
+  {
+    "name": "Pablo Picasso",
+    "category": "Visual arts",
+    "born": 1881,
+    "birthplace": "Spain",
+    "region": "Europe",
+    "clues": [
+      "Collage",
+      "Ceramics",
+      "Fragmented forms",
+      "Worked in France",
+      "Designed stage scenery",
+      "Born in Europe",
+      "Birthplace in present-day Spain",
+      "Born in 1881"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+  },
+  {
+    "name": "Salvador Dalí",
+    "category": "Visual arts",
+    "born": 1904,
+    "birthplace": "Spain",
+    "region": "Europe",
+    "clues": [
+      "Dreams",
+      "Illusions",
+      "Precise brushwork",
+      "Collaborated on film",
+      "Lived on the Catalan coast",
+      "Born in Europe",
+      "Birthplace in present-day Spain",
+      "Born in 1904"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+  },
+  {
+    "name": "Francisco Goya",
+    "category": "Visual arts",
+    "born": 1746,
+    "birthplace": "Spain",
+    "region": "Europe",
+    "clues": [
+      "Court portraits",
+      "Etchings",
+      "Wartime scenes",
+      "Became deaf",
+      "Worked for Spanish monarchs",
+      "Born in Europe",
+      "Birthplace in present-day Spain",
+      "Born in 1746"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Francisco_Goya"
+  },
+  {
+    "name": "Rembrandt van Rijn",
+    "category": "Visual arts",
+    "born": 1606,
+    "birthplace": "Netherlands",
+    "region": "Europe",
+    "clues": [
+      "Etching",
+      "Shadow",
+      "Self-portraits",
+      "Worked in Amsterdam",
+      "Collected costumes",
+      "Born in Europe",
+      "Birthplace in present-day Netherlands",
+      "Born in 1606"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rembrandt"
+  },
+  {
+    "name": "Johannes Vermeer",
+    "category": "Visual arts",
+    "born": 1632,
+    "birthplace": "Netherlands",
+    "region": "Europe",
+    "clues": [
+      "Windows",
+      "Domestic interiors",
+      "Quiet light",
+      "Worked in Delft",
+      "Had a small surviving output",
+      "Born in Europe",
+      "Birthplace in present-day Netherlands",
+      "Born in 1632"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Johannes_Vermeer"
+  },
+  {
+    "name": "Edvard Munch",
+    "category": "Visual arts",
+    "born": 1863,
+    "birthplace": "Norway",
+    "region": "Europe",
+    "clues": [
+      "Printmaking",
+      "Anxiety",
+      "Symbolism",
+      "Grew up in Kristiania",
+      "Revisited motifs in several media",
+      "Born in Europe",
+      "Birthplace in present-day Norway",
+      "Born in 1863"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Edvard_Munch"
+  },
+  {
+    "name": "Andy Warhol",
+    "category": "Visual arts",
+    "born": 1928,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Repetition",
+      "Advertising",
+      "Screen printing",
+      "Worked as an illustrator",
+      "Made experimental films",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1928"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Andy_Warhol"
+  },
+  {
+    "name": "Jackson Pollock",
+    "category": "Visual arts",
+    "born": 1912,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Floor canvases",
+      "Movement",
+      "Layered paint",
+      "Worked on Long Island",
+      "Used household paints",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1912"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jackson_Pollock"
+  },
+  {
+    "name": "Jean-Michel Basquiat",
+    "category": "Visual arts",
+    "born": 1960,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Street art",
+      "Anatomy",
+      "Handwritten text",
+      "Played in a band",
+      "Painted crowns",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1960"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat"
+  },
+  {
+    "name": "Yayoi Kusama",
+    "category": "Visual arts",
+    "born": 1929,
+    "birthplace": "Japan",
+    "region": "Asia",
+    "clues": [
+      "Repetition",
+      "Mirrors",
+      "Installations",
+      "Worked in New York",
+      "Created immersive rooms",
+      "Born in Asia",
+      "Birthplace in present-day Japan",
+      "Born in 1929"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yayoi_Kusama"
+  },
+  {
+    "name": "Johann Sebastian Bach",
+    "category": "Music",
+    "born": 1685,
+    "birthplace": "Germany",
+    "region": "Europe",
+    "clues": [
+      "Organs",
+      "Counterpoint",
+      "Church appointments",
+      "Played the harpsichord",
+      "Worked in Leipzig",
+      "Born in Europe",
+      "Birthplace in present-day Germany",
+      "Born in 1685"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+  },
+  {
+    "name": "Frédéric Chopin",
+    "category": "Music",
+    "born": 1810,
+    "birthplace": "Poland",
+    "region": "Europe",
+    "clues": [
+      "Piano",
+      "Dance rhythms",
+      "Paris salons",
+      "Left Warsaw as a young man",
+      "Composed many short piano pieces",
+      "Born in Europe",
+      "Birthplace in present-day Poland",
+      "Born in 1810"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+  },
+  {
+    "name": "Pyotr Ilyich Tchaikovsky",
+    "category": "Music",
+    "born": 1840,
+    "birthplace": "Russia",
+    "region": "Europe",
+    "clues": [
+      "Ballet",
+      "Orchestras",
+      "A former civil servant",
+      "Studied at a conservatory",
+      "Corresponded with a distant patron",
+      "Born in Europe",
+      "Birthplace in present-day Russia",
+      "Born in 1840"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky"
+  },
+  {
+    "name": "Antonio Vivaldi",
+    "category": "Music",
+    "born": 1678,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Violin",
+      "Teaching",
+      "Concertos",
+      "Was ordained a priest",
+      "Worked at a Venetian institution",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 1678"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+  },
+  {
+    "name": "Giuseppe Verdi",
+    "category": "Music",
+    "born": 1813,
+    "birthplace": "Italy",
+    "region": "Europe",
+    "clues": [
+      "Opera",
+      "Choruses",
+      "Political upheaval",
+      "Farmed in northern Italy",
+      "Served in parliament",
+      "Born in Europe",
+      "Birthplace in present-day Italy",
+      "Born in 1813"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+  },
+  {
+    "name": "Franz Schubert",
+    "category": "Music",
+    "born": 1797,
+    "birthplace": "Austria",
+    "region": "Europe",
+    "clues": [
+      "Songs",
+      "Poetry",
+      "Chamber music",
+      "Set German verse to music",
+      "Friends organized private performances",
+      "Born in Europe",
+      "Birthplace in present-day Austria",
+      "Born in 1797"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Franz_Schubert"
+  },
+  {
+    "name": "Johann Strauss II",
+    "category": "Music",
+    "born": 1825,
+    "birthplace": "Austria",
+    "region": "Europe",
+    "clues": [
+      "Ballrooms",
+      "Family rivalry",
+      "Dance orchestras",
+      "Toured with an orchestra",
+      "Wrote operettas",
+      "Born in Europe",
+      "Birthplace in present-day Austria",
+      "Born in 1825"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Johann_Strauss_II"
+  },
+  {
+    "name": "Elvis Presley",
+    "category": "Music",
+    "born": 1935,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Radio",
+      "Memphis",
+      "Stage movement",
+      "Worked as a truck driver",
+      "Recorded at Sun Studio",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1935"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Elvis_Presley"
+  },
+  {
+    "name": "Michael Jackson",
+    "category": "Music",
+    "born": 1958,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Dance",
+      "Family group",
+      "Music videos",
+      "Started on stage as a child",
+      "Recorded with his brothers",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1958"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Michael_Jackson"
+  },
+  {
+    "name": "Prince",
+    "category": "Music",
+    "born": 1958,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Studio craft",
+      "Minneapolis",
+      "Multi-instrumentalist",
+      "Produced other musicians",
+      "Built a recording complex",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1958"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Prince_(musician)"
+  },
+  {
+    "name": "Stevie Wonder",
+    "category": "Music",
+    "born": 1950,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Keyboards",
+      "Harmonica",
+      "Child performer",
+      "Recorded for Motown",
+      "Used synthesizers extensively",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1950"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Stevie_Wonder"
+  },
+  {
+    "name": "Aretha Franklin",
+    "category": "Music",
+    "born": 1942,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Church choirs",
+      "Piano",
+      "Soul",
+      "Grew up in Detroit",
+      "Recorded gospel albums",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1942"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Aretha_Franklin"
+  },
+  {
+    "name": "Louis Armstrong",
+    "category": "Music",
+    "born": 1901,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Improvisation",
+      "New Orleans",
+      "Gravelly vocals",
+      "Played cornet",
+      "Performed abroad as a cultural ambassador",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1901"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Louis_Armstrong"
+  },
+  {
+    "name": "Ella Fitzgerald",
+    "category": "Music",
+    "born": 1917,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Swing",
+      "Improvisation",
+      "Scat singing",
+      "Won an amateur contest",
+      "Fronted a big band",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1917"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ella_Fitzgerald"
+  },
+  {
+    "name": "Nina Simone",
+    "category": "Music",
+    "born": 1933,
+    "birthplace": "United States",
+    "region": "North America",
+    "clues": [
+      "Classical training",
+      "Piano",
+      "Civil rights",
+      "Studied at Juilliard one summer",
+      "Lived in France",
+      "Born in North America",
+      "Birthplace in present-day United States",
+      "Born in 1933"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nina_Simone"
+  },
+  {
+    "name": "Freddie Mercury",
+    "category": "Music",
+    "born": 1946,
+    "birthplace": "Tanzania",
+    "region": "Africa",
+    "clues": [
+      "Theatre",
+      "Harmonies",
+      "Stadium performances",
+      "Studied graphic design",
+      "Performed at Live Aid",
+      "Born in Africa",
+      "Birthplace in present-day Tanzania",
+      "Born in 1946"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Freddie_Mercury"
+  },
+  {
+    "name": "David Bowie",
+    "category": "Music",
+    "born": 1947,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Personas",
+      "Experimentation",
+      "Berlin",
+      "Acted in films",
+      "Played saxophone",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1947"
+    ],
+    "source": "https://en.wikipedia.org/wiki/David_Bowie"
+  },
+  {
+    "name": "John Lennon",
+    "category": "Music",
+    "born": 1940,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Sketching",
+      "Songwriting",
+      "Peace campaigns",
+      "Went to art school",
+      "Played in the Quarrymen",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1940"
+    ],
+    "source": "https://en.wikipedia.org/wiki/John_Lennon"
+  },
+  {
+    "name": "Paul McCartney",
+    "category": "Music",
+    "born": 1942,
+    "birthplace": "England",
+    "region": "Europe",
+    "clues": [
+      "Bass guitar",
+      "Harmonies",
+      "Liverpool",
+      "Played left-handed",
+      "Formed another band after a quartet split",
+      "Born in Europe",
+      "Birthplace in present-day England",
+      "Born in 1942"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Paul_McCartney"
+  },
+  {
+    "name": "Bob Marley",
+    "category": "Music",
+    "born": 1945,
+    "birthplace": "Jamaica",
+    "region": "North America",
+    "clues": [
+      "Rhythm",
+      "Social commentary",
+      "Kingston",
+      "Recorded with a vocal group",
+      "Worked with producer Lee Perry",
+      "Born in North America",
+      "Birthplace in present-day Jamaica",
+      "Born in 1945"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bob_Marley"
+  },
+  {
+    "name": "Édith Piaf",
+    "category": "Music",
+    "born": 1915,
+    "birthplace": "France",
+    "region": "Europe",
+    "clues": [
+      "Street singing",
+      "Paris",
+      "Chanson",
+      "Sang in cabarets",
+      "Toured the United States",
+      "Born in Europe",
+      "Birthplace in present-day France",
+      "Born in 1915"
+    ],
+    "source": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf"
+  }
+]

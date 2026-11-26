@@ -1,4 +1,5 @@
 import laureates from '../../data/people/laureates.json' with {type:'json'};
+import figures from '../../data/people/figures.json' with {type:'json'};
 import {rulers} from './rulers';
 export type Person = {
   name: string; category: string; region: string; birthplace: string; born: number;
@@ -7,38 +8,39 @@ export type Person = {
 
 // Regions follow continents of birth. Clues progress from broad associations to signature works.
 export const people: Person[] = [
+  ...figures,
   ...rulers,
   ...laureates,
   {name:'Frida Kahlo', category:'Visual arts', region:'North America', birthplace:'Coyoacán, Mexico', born:1907,
-    clues:['Oil paint','Self-portraits','A house turned museum','A childhood spent in Mexico','Monkeys in the frame','Married a muralist','The Blue House','The Two Fridas'],source:'Frida-Kahlo'},
+    clues:['Oil paint','Self-portraits','A house turned museum','A childhood spent in Mexico','Monkeys in the frame','Married a muralist','The Blue House','Painted while recovering from injuries'],source:'Frida-Kahlo'},
   {name:'Katsushika Hokusai', aliases:['Hokusai'],category:'Visual arts',region:'Asia',birthplace:'Edo, Japan',born:1760,
-    clues:['Ink drawings','Printed landscapes','An artist with many names','Woodblock prints','Edo street life','Thirty-six mountain views','Mount Fuji','The Great Wave off Kanagawa'],source:'Hokusai'},
+    clues:['Ink drawings','Printed landscapes','An artist with many names','Woodblock prints','Edo street life','Thirty-six mountain views','Mount Fuji','Sketched everyday trades'],source:'Hokusai'},
   {name:"Georgia O’Keeffe",category:'Visual arts',region:'North America',birthplace:'Wisconsin, United States',born:1887,
-    clues:['Oil paint','Close-up views','Wide open spaces','New York skyscrapers','Desert bones','A home in New Mexico','Oversized flowers','Black Iris'],source:'Georgia-OKeeffe'},
+    clues:['Oil paint','Close-up views','Wide open spaces','New York skyscrapers','Desert bones','A home in New Mexico','Oversized flowers','Worked in charcoal'],source:'Georgia-OKeeffe'},
   {name:'Vincent van Gogh',aliases:['Van Gogh'],category:'Visual arts',region:'Europe',birthplace:'Zundert, Netherlands',born:1853,
-    clues:['Oil paint','Self-portraits','Letters to a brother','A yellow house','Paintings made in Arles','A bedroom painted in blue','Sunflowers','The Starry Night'],source:'Vincent-van-Gogh'},
+    clues:['Oil paint','Self-portraits','Letters to a brother','A yellow house','Paintings made in Arles','A bedroom painted in blue','Trained in the Netherlands','Used thick ridges of paint'],source:'Vincent-van-Gogh'},
   {name:'Marie Curie',aliases:['Maria Skłodowska-Curie','Marie Skłodowska Curie'],category:'Science',region:'Europe',birthplace:'Warsaw, present-day Poland',born:1867,
     clues:['Laboratory notebooks','A family of scientists','Work in Paris','Pitchblende','Mobile X-ray units','Two Nobel disciplines','Polonium and radium','Research on radioactivity'],source:'Marie-Curie'},
   {name:'Galileo Galilei',aliases:['Galileo'],category:'Science',region:'Europe',birthplace:'Pisa, present-day Italy',born:1564,
-    clues:['Mathematics','Moving bodies','Inclined planes','A telescope turned skyward','Mountains on the Moon','Phases of Venus','Four moons of Jupiter','The Starry Messenger'],source:'Galileo-Galilei'},
+    clues:['Mathematics','Moving bodies','Inclined planes','A telescope turned skyward','Mountains on the Moon','Phases of Venus','Four moons of Jupiter','Built instruments in Padua'],source:'Galileo-Galilei'},
   {name:'C. V. Raman',aliases:['Chandrasekhara Venkata Raman','Raman'],category:'Science',region:'Asia',birthplace:'Tiruchirappalli, India',born:1888,
-    clues:['Physics','Musical instruments','Experiments with light','Research in Calcutta','Light passing through liquids','A shift in wavelength','Nobel Prize in Physics, 1930','The Raman effect'],source:'Chandrasekhara-Venkata-Raman'},
+    clues:['Physics','Musical instruments','Experiments with light','Research in Calcutta','Light passing through liquids','A shift in wavelength','Nobel Prize in Physics, 1930','Founded a research institute'],source:'Chandrasekhara-Venkata-Raman'},
   {name:'Wangari Maathai',category:'Science',region:'Africa',birthplace:'Nyeri, Kenya',born:1940,
     clues:['Biology','University teaching','Community organizing','Tree nurseries','Women planting trees','Forest conservation in Kenya','Nobel Peace Prize, 2004','The Green Belt Movement'],source:'Wangari-Maathai'},
   {name:'Jane Austen',category:'Literature',region:'Europe',birthplace:'Steventon, England',born:1775,
-    clues:['Novels','Social observation','Marriage proposals','English country houses','Published anonymously','The Bennet sisters','Sense and Sensibility','Pride and Prejudice'],source:'Jane-Austen'},
+    clues:['Novels','Social observation','Marriage proposals','English country houses','Published anonymously','A clergyman’s daughter','Worked on small sheets of paper','Revised manuscripts in Hampshire'],source:'Jane-Austen'},
   {name:'Chinua Achebe',category:'Literature',region:'Africa',birthplace:'Ogidi, Nigeria',born:1930,
-    clues:['Novels','Village life','Oral tradition','Stories written in English','Igbo proverbs','A character named Okonkwo','Arrow of God','Things Fall Apart'],source:'Chinua-Achebe'},
+    clues:['Novels','Village life','Oral tradition','Stories written in English','Igbo proverbs','Worked in broadcasting','Edited a series of African writers','Taught at American universities'],source:'Chinua-Achebe'},
   {name:'Rabindranath Tagore',aliases:['Tagore'],category:'Literature',region:'Asia',birthplace:'Calcutta, India',born:1861,
-    clues:['Poetry','Songs','Painting late in life','Writing in Bengali','A school at Santiniketan','Songs that became national anthems','Nobel Prize in Literature, 1913','Gitanjali'],source:'Rabindranath-Tagore'},
+    clues:['Poetry','Songs','Painting late in life','Writing in Bengali','A school at Santiniketan','Songs that became national anthems','Nobel Prize in Literature, 1913','Founded an experimental school'],source:'Rabindranath-Tagore'},
   {name:'Maya Angelou',category:'Literature',region:'North America',birthplace:'St. Louis, United States',born:1928,
-    clues:['Poetry','Stage performance','Autobiography','Childhood years in Arkansas','Civil rights activism','A presidential inauguration poem','Still I Rise','I Know Why the Caged Bird Sings'],source:'Maya-Angelou'},
+    clues:['Poetry','Stage performance','Autobiography','Childhood years in Arkansas','Civil rights activism','A presidential inauguration poem','Worked abroad as a journalist','Directed a feature film'],source:'Maya-Angelou'},
   {name:'Wolfgang Amadeus Mozart',aliases:['Mozart'],category:'Music',region:'Europe',birthplace:'Salzburg, present-day Austria',born:1756,
-    clues:['Keyboards','Concert tours','Opera','A performing sister','A childhood in Salzburg','Don Giovanni','The Magic Flute','Eine kleine Nachtmusik'],source:'Wolfgang-Amadeus-Mozart'},
+    clues:['Keyboards','Concert tours','Opera','A performing sister','A childhood in Salzburg','Played the violin','Worked for an archbishop','Settled in Vienna'],source:'Wolfgang-Amadeus-Mozart'},
   {name:'Ludwig van Beethoven',aliases:['Beethoven'],category:'Music',region:'Europe',birthplace:'Bonn, present-day Germany',born:1770,
-    clues:['Piano','String quartets','Symphonies','A move to Vienna','Progressive hearing loss','Fidelio','The Eroica Symphony','Ode to Joy in the Ninth'],source:'Ludwig-van-Beethoven'},
+    clues:['Piano','String quartets','Symphonies','A move to Vienna','Progressive hearing loss','Used conversation books','Studied with Haydn','Added voices to a symphony'],source:'Ludwig-van-Beethoven'},
   {name:'Duke Ellington',aliases:['Edward Kennedy Ellington'],category:'Music',region:'North America',birthplace:'Washington, D.C., United States',born:1899,
-    clues:['Piano','Dance bands','Orchestral suites','Jazz in Harlem','The Cotton Club','A partnership with Billy Strayhorn','Mood Indigo','It Don’t Mean a Thing'],source:'Duke-Ellington'},
+    clues:['Piano','Dance bands','Orchestral suites','Jazz in Harlem','The Cotton Club','A partnership with Billy Strayhorn','Toured with his own orchestra','Wrote for individual soloists'],source:'Duke-Ellington'},
   {name:'Ravi Shankar',category:'Music',region:'Asia',birthplace:'Varanasi, India',born:1920,
     clues:['Strings','International tours','A childhood on stage','Hindustani classical music','Music for Satyajit Ray','A teacher to George Harrison','The Concert for Bangladesh','The sitar'],source:'Ravi-Shankar'},
 ];

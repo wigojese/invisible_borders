@@ -9,7 +9,7 @@ test('People opens from navigation, adds clues for new guesses and restores the 
   await expect(clues).toHaveCount(3);
   const start=await clues.allTextContents();
   const answer=people.find(p=>p.clues.slice(0,3).join('|')===start.join('|'))!;
-  await expect(page.locator('.person-meta strong')).toHaveText(answer.category);
+  await expect(page.locator('.person-meta strong')).toHaveText(`Category · ${answer.category}`);
   const others=people.filter(p=>p!==answer);
   const input=page.getByLabel('Who is it?');
   const guess=async(name:string)=>{await input.fill(name);await input.press('Enter');};
@@ -47,8 +47,8 @@ test('suggestions wait for typing, allow keyboard selection and respect dismissa
   await input.press('Enter');
   await expect(input).toHaveValue('Wolfgang Amadeus Mozart');
   await expect(page.getByRole('listbox')).toHaveCount(0);
-  await page.getByLabel('Play category').selectOption('Rulers');
-  await expect(page.locator('.person-meta strong')).toHaveText('Rulers');
+  await expect(page.getByLabel('Play category')).toHaveCount(0);
+  const category=await page.locator('.person-meta strong').innerText();
   await page.reload();
-  await expect(page.getByLabel('Play category')).toHaveValue('Rulers');
+  await expect(page.locator('.person-meta strong')).toHaveText(category,{useInnerText:true});
 });
